@@ -126,70 +126,78 @@ X-Generator: Launchpad (build Unknown)
 <context>
     <name>unetbootin</name>
     <message>
-        <location filename="unetbootin.cpp" line="191"/>
-        <location filename="unetbootin.cpp" line="263"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="331"/>
-        <location filename="unetbootin.cpp" line="453"/>
-        <location filename="unetbootin.cpp" line="546"/>
-        <location filename="unetbootin.cpp" line="3209"/>
-        <location filename="unetbootin.cpp" line="3222"/>
-        <location filename="unetbootin.cpp" line="3384"/>
-        <location filename="unetbootin.cpp" line="3867"/>
+        <location filename="unetbootin.cpp" line="188"/>
+        <location filename="unetbootin.cpp" line="261"/>
+        <location filename="unetbootin.cpp" line="262"/>
+        <location filename="unetbootin.cpp" line="329"/>
+        <location filename="unetbootin.cpp" line="451"/>
+        <location filename="unetbootin.cpp" line="544"/>
+        <location filename="unetbootin.cpp" line="3226"/>
+        <location filename="unetbootin.cpp" line="3239"/>
+        <location filename="unetbootin.cpp" line="3403"/>
+        <location filename="unetbootin.cpp" line="3886"/>
         <source>Hard Disk</source>
         <translation>Disco ríxido</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="192"/>
-        <location filename="unetbootin.cpp" line="246"/>
-        <location filename="unetbootin.cpp" line="260"/>
-        <location filename="unetbootin.cpp" line="261"/>
-        <location filename="unetbootin.cpp" line="333"/>
-        <location filename="unetbootin.cpp" line="457"/>
-        <location filename="unetbootin.cpp" line="551"/>
-        <location filename="unetbootin.cpp" line="843"/>
-        <location filename="unetbootin.cpp" line="859"/>
-        <location filename="unetbootin.cpp" line="1113"/>
-        <location filename="unetbootin.cpp" line="1644"/>
-        <location filename="unetbootin.cpp" line="1706"/>
-        <location filename="unetbootin.cpp" line="2532"/>
-        <location filename="unetbootin.cpp" line="2574"/>
-        <location filename="unetbootin.cpp" line="3213"/>
-        <location filename="unetbootin.cpp" line="3238"/>
-        <location filename="unetbootin.cpp" line="3388"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="189"/>
+        <location filename="unetbootin.cpp" line="244"/>
+        <location filename="unetbootin.cpp" line="258"/>
+        <location filename="unetbootin.cpp" line="259"/>
+        <location filename="unetbootin.cpp" line="331"/>
+        <location filename="unetbootin.cpp" line="455"/>
+        <location filename="unetbootin.cpp" line="549"/>
+        <location filename="unetbootin.cpp" line="855"/>
+        <location filename="unetbootin.cpp" line="871"/>
+        <location filename="unetbootin.cpp" line="1125"/>
+        <location filename="unetbootin.cpp" line="1656"/>
+        <location filename="unetbootin.cpp" line="1718"/>
+        <location filename="unetbootin.cpp" line="2549"/>
+        <location filename="unetbootin.cpp" line="2591"/>
+        <location filename="unetbootin.cpp" line="3230"/>
+        <location filename="unetbootin.cpp" line="3255"/>
+        <location filename="unetbootin.cpp" line="3407"/>
+        <location filename="unetbootin.cpp" line="3890"/>
         <source>USB Drive</source>
         <translation>Unidade USB</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="193"/>
-        <location filename="unetbootin.cpp" line="210"/>
-        <location filename="unetbootin.cpp" line="211"/>
-        <location filename="unetbootin.cpp" line="299"/>
+        <location filename="unetbootin.cpp" line="190"/>
+        <location filename="unetbootin.cpp" line="208"/>
+        <location filename="unetbootin.cpp" line="209"/>
+        <location filename="unetbootin.cpp" line="297"/>
         <location filename="unetbootin.cpp" line="574"/>
-        <location filename="unetbootin.cpp" line="575"/>
-        <location filename="unetbootin.cpp" line="3286"/>
+        <location filename="unetbootin.cpp" line="576"/>
+        <location filename="unetbootin.cpp" line="3303"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="194"/>
-        <location filename="unetbootin.cpp" line="206"/>
-        <location filename="unetbootin.cpp" line="207"/>
-        <location filename="unetbootin.cpp" line="304"/>
-        <location filename="unetbootin.cpp" line="579"/>
-        <location filename="unetbootin.cpp" line="580"/>
-        <location filename="unetbootin.cpp" line="3278"/>
+        <location filename="unetbootin.cpp" line="191"/>
+        <location filename="unetbootin.cpp" line="581"/>
+        <location filename="unetbootin.cpp" line="583"/>
+        <location filename="unetbootin.cpp" line="3303"/>
+        <source>7zs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="192"/>
+        <location filename="unetbootin.cpp" line="204"/>
+        <location filename="unetbootin.cpp" line="205"/>
+        <location filename="unetbootin.cpp" line="302"/>
+        <location filename="unetbootin.cpp" line="588"/>
+        <location filename="unetbootin.cpp" line="589"/>
+        <location filename="unetbootin.cpp" line="3295"/>
         <source>Floppy</source>
         <translation>Disquete</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="224"/>
-        <location filename="unetbootin.cpp" line="228"/>
-        <location filename="unetbootin.cpp" line="232"/>
-        <location filename="unetbootin.cpp" line="236"/>
-        <location filename="unetbootin.cpp" line="242"/>
-        <location filename="unetbootin.cpp" line="254"/>
+        <location filename="unetbootin.cpp" line="222"/>
+        <location filename="unetbootin.cpp" line="226"/>
+        <location filename="unetbootin.cpp" line="230"/>
+        <location filename="unetbootin.cpp" line="234"/>
+        <location filename="unetbootin.cpp" line="240"/>
+        <location filename="unetbootin.cpp" line="252"/>
         <source>either</source>
         <translation>calquera</translation>
     </message>
@@ -200,297 +208,307 @@ X-Generator: Launchpad (build Unknown)
     </message>
     <message>
         <location filename="unetbootin.cpp" line="571"/>
-        <location filename="unetbootin.cpp" line="589"/>
-        <location filename="unetbootin.cpp" line="597"/>
-        <location filename="unetbootin.cpp" line="605"/>
+        <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="598"/>
+        <location filename="unetbootin.cpp" line="606"/>
+        <location filename="unetbootin.cpp" line="614"/>
+        <location filename="unetbootin.cpp" line="1726"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="589"/>
+        <location filename="unetbootin.cpp" line="598"/>
         <source>Open Kernel File</source>
         <translation>Abrir o ficheiro do kernel</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="597"/>
+        <location filename="unetbootin.cpp" line="606"/>
         <source>Open Initrd File</source>
         <translation>Abrir o ficheiro initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="605"/>
+        <location filename="unetbootin.cpp" line="614"/>
         <source>Open Bootloader Config File</source>
         <translation>Abrir o ficheiro de configuración do cargador de arranque</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="847"/>
+        <location filename="unetbootin.cpp" line="859"/>
         <source>Insert a USB flash drive</source>
         <translation>Insira unha unidade flash USB</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="848"/>
+        <location filename="unetbootin.cpp" line="860"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Non se atoparon unidades USB, se xa inseriu unha unidade USB, tente formatala como FAT32.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="863"/>
+        <location filename="unetbootin.cpp" line="875"/>
         <source>%1 not mounted</source>
         <translation>%1 non esta montada</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="864"/>
+        <location filename="unetbootin.cpp" line="876"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>En primeiro lugar, debe montar a unidade USB %1 nun punto de montaxe. A maioría das distribucións farao automaticamente despois de quitar e volver a inserir a unidade USB.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="879"/>
+        <location filename="unetbootin.cpp" line="891"/>
         <source>Select a distro</source>
         <translation>Escolla a distribución</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="880"/>
+        <location filename="unetbootin.cpp" line="892"/>
         <source>You must select a distribution to load.</source>
         <translation>Debe escoller unha distribución a cargar</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="894"/>
+        <location filename="unetbootin.cpp" line="906"/>
         <source>Select a disk image file</source>
         <translation>Escolla o ficheiro de imaxe de disco</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="895"/>
+        <location filename="unetbootin.cpp" line="907"/>
         <source>You must select a disk image file to load.</source>
         <translation>Debe escoller un ficheiro de imaxe de disco a cargar</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="909"/>
+        <location filename="unetbootin.cpp" line="921"/>
         <source>Select a kernel and/or initrd file</source>
         <translation>Escolla o kernel e/ou un ficheiro initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="910"/>
+        <location filename="unetbootin.cpp" line="922"/>
         <source>You must select a kernel and/or initrd file to load.</source>
         <translation>Debe escoller un kernel e/ou un ficheiro initrd a cargar.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="924"/>
+        <location filename="unetbootin.cpp" line="936"/>
         <source>Diskimage file not found</source>
         <translation>Non se atopa o ficheiro de imaxe de disco</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="925"/>
+        <location filename="unetbootin.cpp" line="937"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>O ficheiro de imaxe de disco %1 non existe.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="939"/>
+        <location filename="unetbootin.cpp" line="951"/>
         <source>Kernel file not found</source>
         <translation>Non se atopa o ficheiro de kernel</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="940"/>
+        <location filename="unetbootin.cpp" line="952"/>
         <source>The specified kernel file %1 does not exist.</source>
         <translation>O ficheiro de kernel %1 non existe.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="954"/>
+        <location filename="unetbootin.cpp" line="966"/>
         <source>Initrd file not found</source>
         <translation>Non se atopa o ficheiro initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="955"/>
+        <location filename="unetbootin.cpp" line="967"/>
         <source>The specified initrd file %1 does not exist.</source>
         <translation>O ficheiro initrd %1 non existe.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1059"/>
+        <location filename="unetbootin.cpp" line="1071"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 xa existe, sobrescribilo?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1060"/>
+        <location filename="unetbootin.cpp" line="1072"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>O ficheiro %1 xa existe. Prema «Si a todo» para sobrescribilo e que non sexa  solicitado de novo, «Si» para sobrescribir os ficheiros de forma individual, e «Non» para conservar a versión existente. En caso de dubida, prema «Si a todo».</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1086"/>
+        <location filename="unetbootin.cpp" line="1098"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 non dispon de espazo, cancelar a instalación?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1087"/>
+        <location filename="unetbootin.cpp" line="1099"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>O directorio %1 non dispon de espazo. Prema «Sí» para interrumpir a instalación, «Non» para ignorar este erro e tratar de continuar a instalación, e «Non a todos» para facer caso omiso de todas as mensaxes de erro sobre o espazo dispoñible.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1181"/>
+        <location filename="unetbootin.cpp" line="1193"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1222"/>
+        <location filename="unetbootin.cpp" line="1234"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1228"/>
+        <location filename="unetbootin.cpp" line="1240"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1269"/>
+        <location filename="unetbootin.cpp" line="1281"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1275"/>
-        <location filename="unetbootin.cpp" line="1335"/>
+        <location filename="unetbootin.cpp" line="1287"/>
+        <location filename="unetbootin.cpp" line="1347"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1550"/>
-        <location filename="unetbootin.cpp" line="1576"/>
+        <location filename="unetbootin.cpp" line="1562"/>
+        <location filename="unetbootin.cpp" line="1588"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Extraendo iso comprimida:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1808"/>
+        <location filename="unetbootin.cpp" line="1726"/>
+        <source>Save ISO File to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="1825"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1811"/>
+        <location filename="unetbootin.cpp" line="1828"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2626"/>
+        <location filename="unetbootin.cpp" line="2643"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3696"/>
+        <location filename="unetbootin.cpp" line="3715"/>
         <source>Running special %1 on %2</source>
         <oldsource>Running CDG %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3699"/>
+        <location filename="unetbootin.cpp" line="3718"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1849"/>
+        <location filename="unetbootin.cpp" line="1866"/>
         <source>Extracting files, please wait...</source>
         <translation>Extraendo ficheiros, agarde...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1850"/>
+        <location filename="unetbootin.cpp" line="1867"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archivo:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1851"/>
+        <location filename="unetbootin.cpp" line="1868"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Orixe:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1852"/>
+        <location filename="unetbootin.cpp" line="1869"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1853"/>
+        <location filename="unetbootin.cpp" line="1870"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Extraido:&lt;/b&gt; 0 de %1 ficheiros</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1856"/>
+        <location filename="unetbootin.cpp" line="1873"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Orixe:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1857"/>
+        <location filename="unetbootin.cpp" line="1874"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1858"/>
+        <location filename="unetbootin.cpp" line="1875"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Extraido:&lt;/b&gt; %1 de %2 ficheiros</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2516"/>
+        <location filename="unetbootin.cpp" line="2533"/>
         <source>Downloading files, please wait...</source>
         <translation>Descargando ficheiros, agarde...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1809"/>
-        <location filename="unetbootin.cpp" line="2517"/>
+        <location filename="unetbootin.cpp" line="1826"/>
+        <location filename="unetbootin.cpp" line="2534"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Orixe:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1810"/>
-        <location filename="unetbootin.cpp" line="2518"/>
+        <location filename="unetbootin.cpp" line="1827"/>
+        <location filename="unetbootin.cpp" line="2535"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2519"/>
+        <location filename="unetbootin.cpp" line="2536"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Descargados:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2596"/>
-        <location filename="unetbootin.cpp" line="2611"/>
+        <location filename="unetbootin.cpp" line="2613"/>
+        <location filename="unetbootin.cpp" line="2628"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Descargados:&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2702"/>
+        <location filename="unetbootin.cpp" line="2719"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Buscando en &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2706"/>
+        <location filename="unetbootin.cpp" line="2723"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 coincidencias en &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2891"/>
+        <location filename="unetbootin.cpp" line="2908"/>
         <source>%1 not found</source>
         <translation>%1 non atopado</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2892"/>
+        <location filename="unetbootin.cpp" line="2909"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 non atopado. É preciso para instalar en modo  %2.
 Instale o paquete «%3»  ou o equivalente na sua distribución.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3191"/>
+        <location filename="unetbootin.cpp" line="3208"/>
         <source>(Current)</source>
         <translation>(Actual)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3192"/>
+        <location filename="unetbootin.cpp" line="3209"/>
         <source>(Done)</source>
         <translation>(Feito)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3463"/>
+        <location filename="unetbootin.cpp" line="3482"/>
         <source>Configuring grub2 on %1</source>
         <translation>Configurando grub2 en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3475"/>
+        <location filename="unetbootin.cpp" line="3494"/>
         <source>Configuring grldr on %1</source>
         <translation>Configurando grldr en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3503"/>
+        <location filename="unetbootin.cpp" line="3522"/>
         <source>Configuring grub on %1</source>
         <translation>Configurando grub en %1</translation>
     </message>
@@ -499,28 +517,28 @@ Instale o paquete «%3»  ou o equivalente na sua distribución.</translation>
         <translation type="obsolete">Instalando syslinux en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3733"/>
+        <location filename="unetbootin.cpp" line="3752"/>
         <source>Installing extlinux to %1</source>
         <translation>Instalando extlinux en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3743"/>
+        <location filename="unetbootin.cpp" line="3762"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3857"/>
+        <location filename="unetbootin.cpp" line="3876"/>
         <source>Syncing filesystems</source>
         <translation>Sincronizando o sistema de ficheiros</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3869"/>
+        <location filename="unetbootin.cpp" line="3888"/>
         <source>After rebooting, select the </source>
         <translation>Despois de reiniciar, elixa o </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3873"/>
+        <location filename="unetbootin.cpp" line="3892"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Despois de reiniciar, elixa a opción de arranque desde USB  no menú de arranque da BIOS.%1
@@ -576,7 +594,7 @@ Reiniciar agora?</translation>
 *IMPORTANTE* Despois de reiniciar, ignore calqueira mensaxe de erro e escolla novamente se llo piden un CD, vaia entón ao menú principal, escolla a opción &quot;Iniciar a instalación&quot; elixa &quot;Rede&quot; como a orixe, elixa como protocolo: &quot;HTTP&quot;, escriba &quot;download.opensuse.org&quot; cando lle pregunten por un servidor, e poña &quot;/distribution/%1/repo/oss&quot; cuando lle pregunten polo directorio.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="875"/>
+        <location filename="unetbootin.cpp" line="887"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -834,6 +852,16 @@ MEPIS é unha distribución baseada en Debian. SimplyMEPIS é unha opción fáci
     </message>
     <message>
         <location filename="unetbootin.ui" line="443"/>
+        <source>save iso file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="446"/>
+        <source>Save ISO file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="453"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -845,79 +873,79 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Esta opción &lt;span style=&quot; font-weight:600;&quot;&gt;potencialmente perigosa&lt;/span&gt; formatara a unidade escollida, borrando todos os datos que nela existan. Esta opción non debería ser precisa se vostede está a utilizar unha unidade USB estándar.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="450"/>
+        <location filename="unetbootin.ui" line="460"/>
         <source>&amp;Format Drive (Wipes Out Data)</source>
         <translation>&amp;Formatar unidade (destrúe os datos)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="513"/>
+        <location filename="unetbootin.ui" line="523"/>
         <source>OK</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="516"/>
+        <location filename="unetbootin.ui" line="526"/>
         <source>Return</source>
         <translation>Volver</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="523"/>
+        <location filename="unetbootin.ui" line="533"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="526"/>
+        <location filename="unetbootin.ui" line="536"/>
         <source>Esc</source>
         <translation>Escape</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="571"/>
+        <location filename="unetbootin.ui" line="581"/>
         <source>Reboot Now</source>
         <translation>Reiniciar agora</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="578"/>
+        <location filename="unetbootin.ui" line="588"/>
         <source>Exit</source>
         <translation>Saír</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="670"/>
+        <location filename="unetbootin.ui" line="680"/>
         <source>1. Downloading Files</source>
         <translation>1. Descargando os ficheiros</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="677"/>
+        <location filename="unetbootin.ui" line="687"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Extraendo e copiando os ficheiros</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="684"/>
+        <location filename="unetbootin.ui" line="694"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Instalando o cargador de arranque</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="691"/>
+        <location filename="unetbootin.ui" line="701"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Completouse a instalación, reinicie</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="487"/>
-        <location filename="unetbootin.ui" line="506"/>
+        <location filename="unetbootin.ui" line="497"/>
+        <location filename="unetbootin.ui" line="516"/>
         <source>Select the target drive to install to</source>
         <translation>Escolla a unidade de destino onde instalar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="490"/>
+        <location filename="unetbootin.ui" line="500"/>
         <source>Dri&amp;ve:</source>
         <translation>&amp;Unidade:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="461"/>
-        <location filename="unetbootin.ui" line="480"/>
+        <location filename="unetbootin.ui" line="471"/>
+        <location filename="unetbootin.ui" line="490"/>
         <source>Select the installation target type</source>
         <translation>Escolla o tipo de instalación de destino</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="464"/>
+        <location filename="unetbootin.ui" line="474"/>
         <source>&amp;Type:</source>
         <translation>&amp;Tipo:</translation>
     </message>

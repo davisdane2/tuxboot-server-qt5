@@ -6,10 +6,7 @@ This program is free software: you can redistribute it and/or modify it under th
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
-#include <iostream>
 #include "unetbootin.h"
-
-using namespace std;
 
 static const QList<QRegExp> ignoredtypesbothRL = QList<QRegExp>()
 << QRegExp("isolinux.bin$", Qt::CaseInsensitive)
@@ -191,6 +188,7 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	typeselect->addItem(tr("Hard Disk"));
 	typeselect->addItem(tr("USB Drive"));
 	diskimagetypeselect->addItem(tr("ISO"));
+	diskimagetypeselect->addItem(tr("7zs"));
 	diskimagetypeselect->addItem(tr("Floppy"));
 	bool hideCustom = true;
 	#ifdef NOEXTERN
@@ -568,11 +566,22 @@ void unetbootin::on_diskimagetypeselect_currentIndexChanged()
 
 void unetbootin::on_FloppyFileSelector_clicked()
 {
-	QString nameFloppy = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Disk Image File"), QDir::homePath(), tr("All Files (*)")));
+	QStringList SevnzSuffix;
+	SevnzSuffix << "7z" << "zip" << "gz" << "bz2" << "tar" << "Z" << "lzh" << "lzma" << "rar";
+	QString nameFloppy = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Disk Image File"), QDir::homePath(), tr("All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)")));
 	if (QFileInfo(nameFloppy).completeSuffix().contains("iso", Qt::CaseInsensitive))
 	{
 		if (diskimagetypeselect->findText(tr("ISO")) != -1)
+		{
 			diskimagetypeselect->setCurrentIndex(diskimagetypeselect->findText(tr("ISO")));
+		}
+	}
+	if (SevnzSuffix.contains(QFileInfo(nameFloppy).suffix(), Qt::CaseInsensitive))
+	{
+		if (diskimagetypeselect->findText(tr("7zs")) != -1)
+		{
+			diskimagetypeselect->setCurrentIndex(diskimagetypeselect->findText(tr("7zs")));
+		}
 	}
 	if (QFileInfo(nameFloppy).completeSuffix().contains("img", Qt::CaseInsensitive) || QFileInfo(nameFloppy).completeSuffix().contains("flp", Qt::CaseInsensitive))
 	{
@@ -705,6 +714,7 @@ QString unetbootin::update_dist_version()
     QStringList allfiles;
     QStringList laestver_file;
     QString laestver;
+    QString defaultver;
     QStringList updateInfo;
 
     /*
@@ -761,6 +771,8 @@ QString unetbootin::update_dist_version()
 	}
 	laestver = latest_version(newversion, token, pattern);
 	laestver_file = allfiles.filter(laestver);
+	if (defaultver.isEmpty())
+	    defaultver = laestver_file[0];
 
 	for (int i = 0; i<laestver_file.size(); ++i){
 	    //dverselect->insertItem(0, laestver_file[i]);//update menu
@@ -770,8 +782,8 @@ QString unetbootin::update_dist_version()
     distroselect->removeItem(distroIndex);
     distroselect->insertItem(distroIndex, nameDistro, dverL);
     distroselect->setCurrentIndex(distroselect->findText(nameDistro));
-    dverselect->setCurrentIndex(dverselect->findText(laestver_file[0]));
-    return laestver_file[0];
+    dverselect->setCurrentIndex(dverselect->findText(defaultver));
+    return defaultver;
 
 }
 
@@ -1709,8 +1721,13 @@ void unetbootin::extractiso(QString isofile, QString exoutputdir)
 		rmFile(QString("%1ubnpathl.txt").arg(exoutputdir));
 	}
 #endif
-	if (radioDistro->isChecked())
-	    rmFile(isofile);
+	if (radioDistro->isChecked()){
+	    if(saveisocheckbox->isChecked()){
+		QString nameIsoFile = QDir::toNativeSeparators(QFileDialog::getSaveFileName(this, tr("Save ISO File to"), QString("%1/%2-%3.iso").arg(QDir::homePath()).arg(distroselect->currentText()).arg(dverselect->currentText()), tr("All Files (*)")));
+		mvFile(isofile, nameIsoFile);
+	    } else 
+		rmFile(isofile);
+	}
 }
 
 void unetbootin::extractiso_krd10(QString isofile, QString exoutputdir)
@@ -3283,7 +3300,7 @@ void unetbootin::runinst()
 			else
 				downloadfile(FloppyPath->text(), QString("%1ubninit").arg(targetPath));
 		}
-		if (diskimagetypeselect->currentIndex() == diskimagetypeselect->findText(tr("ISO")))
+		if ((diskimagetypeselect->currentIndex() == diskimagetypeselect->findText(tr("ISO"))) || (diskimagetypeselect->currentIndex() == diskimagetypeselect->findText(tr("7zs"))))
 		{
 			if (!FloppyPath->text().startsWith("http://") && !FloppyPath->text().startsWith("ftp://"))
 				extractiso(FloppyPath->text(), targetPath);
@@ -3321,6 +3338,8 @@ void unetbootin::runinst()
 		if (nameVersion == "current")
 		{
 		    nameVersion = update_dist_version();
+		    dverselect->addItem(nameVersion);
+		    dverselect->setCurrentIndex(dverselect->findText(nameVersion));
 		}
 		if (nameVersion.contains("_Live"))
 		{

@@ -438,6 +438,16 @@ p, li { white-space: pre-wrap; }
          </widget>
         </item>
         <item>
+         <widget class="QCheckBox" name="saveisocheckbox">
+          <property name="toolTip">
+           <string>save iso file</string>
+          </property>
+	  <property name="text">
+	   <string>Save ISO file</string>
+	  </property>
+	 </widget>
+        </item>
+        <item>
          <widget class="QCheckBox" name="formatdrivecheckbox">
           <property name="toolTip">
            <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
@@ -723,6 +733,7 @@ p, li { white-space: pre-wrap; }
   <tabstop>OptionEnter</tabstop>
   <tabstop>CfgFileSelector</tabstop>
   <tabstop>showalldrivescheckbox</tabstop>
+  <tabstop>saveisocheckbox</tabstop>
   <tabstop>formatdrivecheckbox</tabstop>
   <tabstop>typeselect</tabstop>
   <tabstop>driveselect</tabstop>

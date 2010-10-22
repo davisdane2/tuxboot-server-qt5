@@ -1,7 +1,7 @@
 /********************************************************************************
 ** Form generated from reading ui file 'unetbootin.ui'
 **
-** Created: Fri Oct 22 11:51:07 2010
+** Created: Sat Oct 23 01:04:36 2010
 **      by: Qt User Interface Compiler version 4.5.0
 **
 ** WARNING! All changes made in this file will be lost when recompiling ui file!
@@ -68,6 +68,7 @@ public:
     QPushButton *CfgFileSelector;
     QHBoxLayout *drivelayout;
     QCheckBox *showalldrivescheckbox;
+    QCheckBox *saveisocheckbox;
     QCheckBox *formatdrivecheckbox;
     QHBoxLayout *targetlayout;
     QLabel *labeltype;
@@ -329,6 +330,11 @@ public:
 
         drivelayout->addWidget(showalldrivescheckbox);
 
+        saveisocheckbox = new QCheckBox(firstlayer);
+        saveisocheckbox->setObjectName(QString::fromUtf8("saveisocheckbox"));
+
+        drivelayout->addWidget(saveisocheckbox);
+
         formatdrivecheckbox = new QCheckBox(firstlayer);
         formatdrivecheckbox->setObjectName(QString::fromUtf8("formatdrivecheckbox"));
 
@@ -522,7 +528,8 @@ public:
         QWidget::setTabOrder(InitrdFileSelector, OptionEnter);
         QWidget::setTabOrder(OptionEnter, CfgFileSelector);
         QWidget::setTabOrder(CfgFileSelector, showalldrivescheckbox);
-        QWidget::setTabOrder(showalldrivescheckbox, formatdrivecheckbox);
+        QWidget::setTabOrder(showalldrivescheckbox, saveisocheckbox);
+        QWidget::setTabOrder(saveisocheckbox, formatdrivecheckbox);
         QWidget::setTabOrder(formatdrivecheckbox, typeselect);
         QWidget::setTabOrder(typeselect, driveselect);
         QWidget::setTabOrder(driveselect, okbutton);
@@ -618,6 +625,10 @@ public:
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">This <span style=\" font-weight:600;\">potentially dangerous</span> option will show all drives in the drop-down box titled \"Drives\". Enable this only if you know what you're doing; if you use this option, the installation will likely fail, or can lead to system boot issues.</p></body></html>", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
         showalldrivescheckbox->setText(QApplication::translate("unetbootinui", "Show &All Drives (Use with Care)", 0, QApplication::UnicodeUTF8));
+#ifndef QT_NO_TOOLTIP
+        saveisocheckbox->setToolTip(QApplication::translate("unetbootinui", "save iso file", 0, QApplication::UnicodeUTF8));
+#endif // QT_NO_TOOLTIP
+        saveisocheckbox->setText(QApplication::translate("unetbootinui", "Save ISO file", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         formatdrivecheckbox->setToolTip(QApplication::translate("unetbootinui", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
