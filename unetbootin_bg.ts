@@ -831,22 +831,22 @@ p, li { white-space: pre-wrap; }
         <translation>%1 беше премахнато.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="318"/>
+        <location filename="main.cpp" line="324"/>
         <source>Must run as root</source>
         <translation>Трябва да стартирате като root</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="320"/>
+        <location filename="main.cpp" line="326"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="main.cpp" line="342"/>
+        <location filename="main.cpp" line="348"/>
         <source>%1 Uninstaller</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="349"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation></translation>
     </message>

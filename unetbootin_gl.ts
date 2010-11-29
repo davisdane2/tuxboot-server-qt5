@@ -1057,22 +1057,22 @@ p, li { white-space: pre-wrap; }
         <translation>%1 foi correctamente desinstalado.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="318"/>
+        <location filename="main.cpp" line="324"/>
         <source>Must run as root</source>
         <translation>Debe executarse como administrador</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="320"/>
+        <location filename="main.cpp" line="326"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 debe ser executado como administrador. Pécheo, e volva a executar usando:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;ou:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="342"/>
+        <location filename="main.cpp" line="348"/>
         <source>%1 Uninstaller</source>
         <translation>Desinstalar %1</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="349"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>Actualmente está instalado %1. Eliminar a versión existente?</translation>
     </message>

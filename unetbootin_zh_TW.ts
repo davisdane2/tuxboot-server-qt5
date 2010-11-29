@@ -1096,22 +1096,22 @@ p, li { white-space: pre-wrap; }
         <translation>%1 已經移除。</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="318"/>
+        <location filename="main.cpp" line="324"/>
         <source>Must run as root</source>
         <translation>必須以root角色執行</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="320"/>
+        <location filename="main.cpp" line="326"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 必須以 root 權限執行。關閉他並用以下方式執行：&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;或是：&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="342"/>
+        <location filename="main.cpp" line="348"/>
         <source>%1 Uninstaller</source>
         <translation>移除 %1</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="349"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>%1 已安裝。要移除現有版本？</translation>
     </message>

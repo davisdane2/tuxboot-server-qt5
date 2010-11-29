@@ -200,6 +200,10 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	radioManual->hide();
 	intromessage->resize(intromessage->width(), intromessage->height() + 135);
 	#endif
+	#ifdef CLONEZILLA
+	if (diskimagetypeselect->findText(tr("Floppy")) != -1)
+		diskimagetypeselect->removeItem(diskimagetypeselect->findText(tr("Floppy")));
+	#endif
 	#ifdef NOFLOPPY
 	if (diskimagetypeselect->findText(tr("Floppy")) != -1)
 		diskimagetypeselect->removeItem(diskimagetypeselect->findText(tr("Floppy")));
@@ -569,6 +573,7 @@ void unetbootin::on_FloppyFileSelector_clicked()
 	QStringList SevnzSuffix;
 	SevnzSuffix << "7z" << "zip" << "gz" << "bz2" << "tar" << "Z" << "lzh" << "lzma" << "rar";
 	QString nameFloppy = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Disk Image File"), QDir::homePath(), tr("All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)")));
+
 	if (QFileInfo(nameFloppy).completeSuffix().contains("iso", Qt::CaseInsensitive))
 	{
 		if (diskimagetypeselect->findText(tr("ISO")) != -1)
@@ -965,6 +970,21 @@ void unetbootin::on_okbutton_clicked()
 		ifnotexistsmsgb.setIcon(QMessageBox::Information);
 		ifnotexistsmsgb.setWindowTitle(tr("Initrd file not found"));
 		ifnotexistsmsgb.setText(tr("The specified initrd file %1 does not exist.").arg(InitrdPath->text()));
+		ifnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
+		switch (ifnotexistsmsgb.exec())
+		{
+			case QMessageBox::Ok:
+				break;
+			default:
+				break;
+		}
+	}
+	else if (sevzcommand == "7z")
+	{
+		QMessageBox ifnotexistsmsgb;
+		ifnotexistsmsgb.setIcon(QMessageBox::Information);
+		ifnotexistsmsgb.setWindowTitle(tr("7z command not found"));
+		ifnotexistsmsgb.setText(tr("Please Install p7zip-full first!"));
 		ifnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
 		switch (ifnotexistsmsgb.exec())
 		{
@@ -1725,8 +1745,9 @@ void unetbootin::extractiso(QString isofile, QString exoutputdir)
 	    if(saveisocheckbox->isChecked()){
 		QString nameIsoFile = QDir::toNativeSeparators(QFileDialog::getSaveFileName(this, tr("Save ISO File to"), QString("%1/%2-%3.iso").arg(QDir::homePath()).arg(distroselect->currentText()).arg(dverselect->currentText()), tr("All Files (*)")));
 		mvFile(isofile, nameIsoFile);
-	    } else 
+	    } else {
 		rmFile(isofile);
+	    }
 	}
 }
 

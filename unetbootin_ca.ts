@@ -1147,22 +1147,22 @@ p, li { white-space: pre-wrap; }
         <translation>%1 s&apos;ha desinstal·lat.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="318"/>
+        <location filename="main.cpp" line="324"/>
         <source>Must run as root</source>
         <translation>S&apos;ha d&apos;executar com a root</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="320"/>
+        <location filename="main.cpp" line="326"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 s&apos;ha d&apos;executar com a root. Tanqueu-lo, i torneu-lo a executar usant:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;o:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="342"/>
+        <location filename="main.cpp" line="348"/>
         <source>%1 Uninstaller</source>
         <translation>%1 Desinstal·lador</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="349"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>%1 actualment està instal·lat. Voleu desinstal·lar la versió actual?</translation>
     </message>

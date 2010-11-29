@@ -1185,22 +1185,22 @@ p, li { white-space: pre-wrap; }
         <translation>%1 foi desinstalado.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="318"/>
+        <location filename="main.cpp" line="324"/>
         <source>Must run as root</source>
         <translation>Deve ser executado pelo root</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="320"/>
+        <location filename="main.cpp" line="326"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 Deve ser executado pelo root. Feche, e re-execute usando: &lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;ou:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="342"/>
+        <location filename="main.cpp" line="348"/>
         <source>%1 Uninstaller</source>
         <translation>%1 Desinstalador</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="349"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>%1 atualmente está instalado. Remover a versão que existe?</translation>
     </message>

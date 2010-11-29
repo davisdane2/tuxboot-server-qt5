@@ -289,16 +289,11 @@ int main(int argc, char **argv)
 				argsconc += QString("\"%1\" ").arg(allappargs.at(i));
 			}
 			argsconc += "'rootcheck=no'";
-			QString gksudolocation = checkforgraphicalsu("gksudo");
-			if (gksudolocation != "REQCNOTFOUND")
-			{
-				QProcess::startDetached(QString("%1 %2 %3").arg(gksudolocation).arg(app.applicationFilePath()).arg(argsconc));
-				return 0;
-			}
 			QString gksulocation = checkforgraphicalsu("gksu");
 			if (gksulocation != "REQCNOTFOUND")
 			{
-				QProcess::startDetached(QString("%1 %2 %3").arg(gksulocation).arg(app.applicationFilePath()).arg(argsconc));
+				QString suOption = "-k";
+				QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksulocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
 				return 0;
 			}
 			QString kdesulocation = checkforgraphicalsu("kdesu");
