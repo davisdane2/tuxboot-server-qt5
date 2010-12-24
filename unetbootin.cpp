@@ -6,6 +6,7 @@ This program is free software: you can redistribute it and/or modify it under th
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
+#include <stdio.h>
 #include "unetbootin.h"
 
 static const QList<QRegExp> ignoredtypesbothRL = QList<QRegExp>()
@@ -662,45 +663,45 @@ QStringList unetbootin::update_info(){
     QString regexp;
 
     if (nameDistro == "clonezilla_live_stable"){
-	fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = "clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
     }else if (nameDistro == "clonezilla_live_testing"){
-	fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = "clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
     }else if (nameDistro == "clonezilla_live_alternative"){
-	fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/alternative/stable/");
 	token = "";
 	pattern = "";
-	regexp = "clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_alternative_testing"){
-	fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/alternative/testing/");
 	token = "";
 	pattern = "";
-	regexp = "clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "gparted-live-stable"){
-	fileurl = QString("http://sourceforge.net/projects/gparted/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/gparted-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = "gparted-live-(.*).iso</a>";
+	regexp = ">gparted-live-(.*).iso</a>";
 /*    }else if (nameDistro == "gparted-live-testing"){
 	fileurl = QString("http://sourceforge.net/projects/gparted/files/%1").arg(nameDistro);
 	token = "..-";
 	pattern = "";
 	regexp = "gparted-live-(.*).iso</a>";*/
     }else if (nameDistro == "drbl_live_stable"){
-	fileurl = QString("http://sourceforge.net/projects/drbl/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = "drbl-live-xfce-(.*).iso</a>";
+	regexp = ">drbl-live-xfce-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_testing"){
-	fileurl = QString("http://sourceforge.net/projects/drbl/files/%1").arg(nameDistro);
+	fileurl = QString("http://free.nchc.org.tw/drbl-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = "drbl-live-xfce-(.*)-(.*).iso</a>";
+	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
 /*    }else{
 	fileurl = "";
 	token = "";
@@ -718,9 +719,11 @@ QString unetbootin::update_dist_version()
     QStringList newversion;
     QStringList allfiles;
     QStringList laestver_file;
+    QStringList default_arch_files;
     QString laestver;
     QString defaultver;
     QStringList updateInfo;
+    QString default_arch = QString("686");
 
     /*
     ex:
@@ -740,7 +743,7 @@ QString unetbootin::update_dist_version()
     QFile file(targetfile);
     if(!file.open(QIODevice::ReadOnly|QIODevice::Text))
     {
-	return QString("Could not update!");		
+	return QString("Could not update!");
     }
 
     while(!file.atEnd()){
@@ -776,8 +779,13 @@ QString unetbootin::update_dist_version()
 	}
 	laestver = latest_version(newversion, token, pattern);
 	laestver_file = allfiles.filter(laestver);
-	if (defaultver.isEmpty())
-	    defaultver = laestver_file[0];
+	if (defaultver.isEmpty()){
+	    if (laestver_file.count() > 1){
+		default_arch_files = laestver_file.filter(default_arch);
+		defaultver = default_arch_files[0];
+	    }else
+		defaultver = laestver_file[0];
+	}
 
 	for (int i = 0; i<laestver_file.size(); ++i){
 	    //dverselect->insertItem(0, laestver_file[i]);//update menu
@@ -1730,6 +1738,15 @@ void unetbootin::extractiso(QString isofile, QString exoutputdir)
 		ubnfilelS << extractedfiles.at(i) << endl;
 	}
 	ubnfilelF.close();
+#ifdef CLONEZILLA
+	if (installType == tr("USB Drive"))
+	{
+		rmFile(QString("%1ubnfilel.txt").arg(exoutputdir));
+		rmFile(QString("%1ubnpathl.txt").arg(exoutputdir));
+		rmFile(QString("%1ubninit").arg(exoutputdir));
+		rmFile(QString("%1ubnkern").arg(exoutputdir));
+	}
+#endif
 #ifdef XPUD
 	rmFile(QString("%1boot.cat").arg(exoutputdir));
 	rmFile(QString("%1isolinux.bin").arg(exoutputdir));

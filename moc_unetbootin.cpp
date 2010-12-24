@@ -1,7 +1,7 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'unetbootin.h'
 **
-** Created: Mon Nov 29 16:59:53 2010
+** Created: Fri Dec 24 09:18:37 2010
 **      by: The Qt Meta Object Compiler version 61 (Qt 4.5.0)
 **
 ** WARNING! All changes made in this file will be lost!
