@@ -7,4 +7,8 @@ sevenzip-extra.7z
 sevenzip.exe
 sevnz.dll
 sevnz.exe
-
+Makefile
+Makefile.Debug
+Makefile.Release
+*.o
+release

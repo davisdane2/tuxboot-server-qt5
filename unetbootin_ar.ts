@@ -267,16 +267,15 @@ Reboot now?</source>
 <context>
     <name>unetbootin</name>
     <message>
-        <location filename="unetbootin.cpp" line="189"/>
         <location filename="unetbootin.cpp" line="266"/>
         <location filename="unetbootin.cpp" line="267"/>
         <location filename="unetbootin.cpp" line="334"/>
         <location filename="unetbootin.cpp" line="456"/>
         <location filename="unetbootin.cpp" line="549"/>
-        <location filename="unetbootin.cpp" line="3264"/>
-        <location filename="unetbootin.cpp" line="3277"/>
-        <location filename="unetbootin.cpp" line="3441"/>
-        <location filename="unetbootin.cpp" line="3924"/>
+        <location filename="unetbootin.cpp" line="3271"/>
+        <location filename="unetbootin.cpp" line="3299"/>
+        <location filename="unetbootin.cpp" line="3447"/>
+        <location filename="unetbootin.cpp" line="3938"/>
         <source>Hard Disk</source>
         <translation>القرص الصلب</translation>
     </message>
@@ -296,10 +295,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="1755"/>
         <location filename="unetbootin.cpp" line="2587"/>
         <location filename="unetbootin.cpp" line="2629"/>
-        <location filename="unetbootin.cpp" line="3268"/>
-        <location filename="unetbootin.cpp" line="3293"/>
-        <location filename="unetbootin.cpp" line="3445"/>
-        <location filename="unetbootin.cpp" line="3928"/>
+        <location filename="unetbootin.cpp" line="3271"/>
+        <location filename="unetbootin.cpp" line="3299"/>
+        <location filename="unetbootin.cpp" line="3452"/>
+        <location filename="unetbootin.cpp" line="3938"/>
         <source>USB Drive</source>
         <translation>مشغل USB</translation>
     </message>
@@ -310,7 +309,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="302"/>
         <location filename="unetbootin.cpp" line="580"/>
         <location filename="unetbootin.cpp" line="582"/>
-        <location filename="unetbootin.cpp" line="3341"/>
+        <location filename="unetbootin.cpp" line="3347"/>
         <source>ISO</source>
         <translation>ملف ISO</translation>
     </message>
@@ -318,7 +317,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="192"/>
         <location filename="unetbootin.cpp" line="587"/>
         <location filename="unetbootin.cpp" line="589"/>
-        <location filename="unetbootin.cpp" line="3341"/>
+        <location filename="unetbootin.cpp" line="3347"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -331,7 +330,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="307"/>
         <location filename="unetbootin.cpp" line="594"/>
         <location filename="unetbootin.cpp" line="595"/>
-        <location filename="unetbootin.cpp" line="3333"/>
+        <location filename="unetbootin.cpp" line="3339"/>
         <source>Floppy</source>
         <translation>قرص مرن</translation>
     </message>
@@ -541,13 +540,12 @@ Reboot now?</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3753"/>
+        <location filename="unetbootin.cpp" line="3760"/>
         <source>Running special %1 on %2</source>
-        <oldsource>Running CDG %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3756"/>
+        <location filename="unetbootin.cpp" line="3763"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -651,17 +649,17 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation>(أنتهى)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3520"/>
+        <location filename="unetbootin.cpp" line="3527"/>
         <source>Configuring grub2 on %1</source>
         <translation>يضبط جرب ٢ في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3532"/>
+        <location filename="unetbootin.cpp" line="3539"/>
         <source>Configuring grldr on %1</source>
         <translation>يضبط grldr في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3560"/>
+        <location filename="unetbootin.cpp" line="3567"/>
         <source>Configuring grub on %1</source>
         <translation>يضبط جرب في %1</translation>
     </message>
@@ -670,28 +668,27 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">يثبت syslinux في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3790"/>
+        <location filename="unetbootin.cpp" line="3797"/>
         <source>Installing extlinux to %1</source>
         <translation>يثبت extlinux في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3800"/>
+        <location filename="unetbootin.cpp" line="3807"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3914"/>
+        <location filename="unetbootin.cpp" line="3921"/>
         <source>Syncing filesystems</source>
         <translation>يزامن أنظمة الملفات</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3926"/>
         <source>After rebooting, select the </source>
-        <translation>بعد إعادة التشغيل قم بإختيار </translation>
+        <translation type="obsolete">بعد إعادة التشغيل قم بإختيار </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3930"/>
+        <location filename="unetbootin.cpp" line="3940"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>بعد إعادة التشغيل قم بإختيار خيار الإقلاع من ذاكرة اليو إس بي في قائمة الإقلاع الموجودة في نظام الادخال و الاخراج الأساسي (البيوس).%1
@@ -924,10 +921,19 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrover.cpp" line="45"/>
+        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <oldsource>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</oldsource>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="distrover.cpp" line="51"/>
+        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="distrover.cpp" line="57"/>
         <location filename="distrover.cpp" line="63"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

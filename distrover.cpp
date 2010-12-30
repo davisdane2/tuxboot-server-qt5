@@ -43,25 +43,25 @@ unetbootin::tr("<b>Homepage:</b> <a href=\"http://www.centos.org/\">http://www.c
 */
 distroselect->addItem("clonezilla_live_stable", (QStringList() << "current" <<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://clonezilla.org/\">http://clonezilla.org/</a><br/>"
-	"<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging.<br/>"
+	"<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian<br/>"
 	"<b>Install Notes:</b> CloneZilla live is booted and run in live mode; no installation is required to use it.") <<
 "current"));
 
 distroselect->addItem("clonezilla_live_testing",(QStringList() << "current"<<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://clonezilla.org/\">http://clonezilla.org/</a><br/>"
-        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging.<br/>"
+        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian<br/>"
         "<b>Install Notes:</b> CloneZilla live is booted and run in live mode; no installation is required to use it.") <<
 "current"));
 
 distroselect->addItem("clonezilla_live_alternative",(QStringList() << "current"<<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://clonezilla.org/\">http://clonezilla.org/</a><br/>"
-        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging.<br/>"
+        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu<br/>"
         "<b>Install Notes:</b> CloneZilla live is booted and run in live mode; no installation is required to use it.") <<
 "current"));
 
 distroselect->addItem("clonezilla_live_alternative_testing",(QStringList() << "current"<<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://clonezilla.org/\">http://clonezilla.org/</a><br/>"
-        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging.<br/>"
+        "<b>Description:</b> CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu<br/>"
         "<b>Install Notes:</b> CloneZilla live is booted and run in live mode; no installation is required to use it.") <<
 "current"));
 

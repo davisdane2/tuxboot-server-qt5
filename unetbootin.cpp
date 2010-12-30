@@ -3261,11 +3261,14 @@ void unetbootin::runinst()
 	QString installDir;
 	QString isotmpf = randtmpfile::getrandfilename(ubntmpf, "iso");
 	#ifdef Q_OS_WIN32
+	/*
 	if (installType == tr("Hard Disk"))
 	{
 		ginstallDir = "unetbtin/";
 	}
 	if (installType == tr("USB Drive"))
+*/
+	if ((installType == tr("USB Drive")) || (installType == tr("Hard Disk")))
 	{
 		ginstallDir = "";
 	}
@@ -3274,6 +3277,7 @@ void unetbootin::runinst()
 	rawtargetDev = targetDev;
 	#endif
 	#ifdef Q_OS_UNIX
+	/* disable hard disk install
 	if (installType == tr("Hard Disk"))
 	{
 		QString devnboot = locatedevicenode("/boot");
@@ -3291,6 +3295,8 @@ void unetbootin::runinst()
 		}
 	}
 	if (installType == tr("USB Drive"))
+	*/
+	if ((installType == tr("USB Drive")) || ((installType == tr("Hard Disk"))))
 	{
 		targetDev = driveselect->currentText();
 		ginstallDir = "";
@@ -3440,7 +3446,8 @@ void unetbootin::instDetType()
 {
 	if (installType == tr("Hard Disk"))
 	{
-		runinsthdd();
+		//runinsthdd();
+		runinstusb();
 	}
 	if (installType == tr("USB Drive"))
 	{
@@ -3755,7 +3762,7 @@ void unetbootin::runinstusb()
 	sysltfloc = instTempfl("syslinux.exe", "exe");
 	pdesc1->setText(tr("Running syslinux %1 on %2").arg(sysltfloc).arg(targetDev));
 	#endif
-	callexternapp(sysltfloc, QString("-ma %1").arg(targetDev));
+	callexternapp(sysltfloc, QString("-mafi %1").arg(targetDev));
 	//rmFile(sysltfloc);
 	#endif
 	#ifdef STATICLINUX
@@ -3921,11 +3928,14 @@ void unetbootin::fininstall()
 	rebootlayer->show();
 	sdesc3->setText(QString(sdesc3->text()).remove("<b>").replace(trcurrent+"</b>", trdone));
 	sdesc4->setText(QString("<b>%1 (Current)</b>").arg(sdesc4->text()));
+	/*
 	if (installType == tr("Hard Disk"))
 	{
 		rebootmsgtext->setText(tr("After rebooting, select the "UNETBOOTINB" menu entry to boot.%1\nReboot now?").arg(postinstmsg));
 	}
 	if (installType == tr("USB Drive"))
+	*/
+	if ((installType == tr("USB Drive")) || ((installType == tr("Hard Disk"))))
 	{
 		rebootmsgtext->setText(tr("After rebooting, select the USB boot option in the BIOS boot menu.%1\nReboot now?").arg(postinstmsg));
 	}
