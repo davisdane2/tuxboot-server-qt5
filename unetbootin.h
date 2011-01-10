@@ -99,7 +99,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #endif
 
 #ifndef UNETBOOTINB
-#define UNETBOOTINB "UNetbootin"
+#define UNETBOOTINB "Tuxboot"
 #define STDUNETBOOTIN
 //#define USBINSTALL
 #endif
@@ -178,6 +178,7 @@ public:
 	QString ubntmpf;
 	QString nameDistro;
 	QString nameVersion;
+        QString userhomeDir;
 	bool isarch64;
 	bool islivecd;
 	bool isnetinstall;

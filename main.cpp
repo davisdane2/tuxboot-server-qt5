@@ -66,8 +66,8 @@ void ubnUninst()
 {
 	#ifdef Q_OS_UNIX
 	QSettings chkinstL(QSettings::SystemScope, "UNetbootin");
-	QString uninstPath = "/";
-	QString uninstsubDir = QDir::toNativeSeparators(QString("%1boot/").arg(uninstPath));
+        QString uninstPath = "/";
+        QString uninstsubDir = QDir::toNativeSeparators(QString("%1boot/").arg(uninstPath));
 	if (QFile::exists(QString("%1ubninit").arg(uninstsubDir)))
 		QFile::remove(QString("%1ubninit").arg(uninstsubDir));
 	if (QFile::exists(QString("%1ubnkern").arg(uninstsubDir)))
@@ -185,8 +185,10 @@ int main(int argc, char **argv)
 	QString tnapplang;
 	QString tnappcoun;
 	QString clangcode = "";
-	QStringList allappargs = app.arguments();
+        QStringList allappargs = app.arguments();
+        QString current_home_path;
 	QList<QPair<QString, QString> > oppairs;
+
 	for (QList<QString>::const_iterator i = allappargs.constBegin(); i < allappargs.constEnd(); ++i)
 	{
 		if (i->count('=') == 1)
@@ -265,6 +267,16 @@ int main(int argc, char **argv)
 	app.installTranslator(&translator);
 	if (QObject::tr("LeftToRight") == "RightToLeft")
 		app.setLayoutDirection(Qt::RightToLeft);
+        if (current_home_path.isEmpty()){
+            current_home_path = QDir::homePath();
+        }
+        for (QList<QPair<QString, QString> >::const_iterator i = oppairs.constBegin(); i < oppairs.constEnd(); ++i)
+        {
+            if (i->first.contains("homepath", Qt::CaseInsensitive)){
+                current_home_path = i->second;
+                break;
+            }
+        }
 	#ifdef Q_OS_UNIX
 	bool disabledrootcheck = false;
 	for (QList<QPair<QString, QString> >::const_iterator i = oppairs.constBegin(); i < oppairs.constEnd(); ++i)
@@ -288,12 +300,15 @@ int main(int argc, char **argv)
 			{
 				argsconc += QString("\"%1\" ").arg(allappargs.at(i));
 			}
-			argsconc += "'rootcheck=no'";
+                        argsconc += "'rootcheck=no' ";
+                        argsconc += QString("\"homepath=%1\" ").arg(current_home_path);
 			QString gksulocation = checkforgraphicalsu("gksu");
 			if (gksulocation != "REQCNOTFOUND")
 			{
-				QString suOption = "-k";
-				QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksulocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
+                                //note: disable -k option for bug with ubuntu 10.10.; get HOME before su to avoid HOME path changed
+                                //QString suOption = "-k";
+                                //QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksulocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
+                                QProcess::startDetached(QString("%1 %2 %3").arg(gksulocation).arg(app.applicationFilePath()).arg(argsconc));
 				return 0;
 			}
 			QString kdesulocation = checkforgraphicalsu("kdesu");
@@ -360,6 +375,7 @@ int main(int argc, char **argv)
 	unetbootin.appNlang = tnapplang;
 	unetbootin.appDir = QDir::toNativeSeparators(QString("%1/").arg(app.applicationDirPath()));
 	unetbootin.appLoc = app.applicationFilePath();
+        unetbootin.userhomeDir = current_home_path;
 	bool automate = unetbootin.ubninitialize(oppairs);
 	unetbootin.show();
 	if (automate)

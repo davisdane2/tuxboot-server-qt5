@@ -573,7 +573,7 @@ void unetbootin::on_FloppyFileSelector_clicked()
 {
 	QStringList SevnzSuffix;
 	SevnzSuffix << "7z" << "zip" << "gz" << "bz2" << "tar" << "Z" << "lzh" << "lzma" << "rar";
-	QString nameFloppy = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Disk Image File"), QDir::homePath(), tr("All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)")));
+        QString nameFloppy = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Disk Image File"), userhomeDir, tr("All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)")));
 
 	if (QFileInfo(nameFloppy).completeSuffix().contains("iso", Qt::CaseInsensitive))
 	{
@@ -601,7 +601,7 @@ void unetbootin::on_FloppyFileSelector_clicked()
 
 void unetbootin::on_KernelFileSelector_clicked()
 {
-	QString nameKernel = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Kernel File"), QDir::homePath(), tr("All Files (*)")));
+        QString nameKernel = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Kernel File"), userhomeDir, tr("All Files (*)")));
 	KernelPath->clear();
 	KernelPath->insert(nameKernel);
 	radioManual->setChecked(true);
@@ -609,7 +609,7 @@ void unetbootin::on_KernelFileSelector_clicked()
 
 void unetbootin::on_InitrdFileSelector_clicked()
 {
-	QString nameInitrd = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Initrd File"), QDir::homePath(), tr("All Files (*)")));
+        QString nameInitrd = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Initrd File"), userhomeDir, tr("All Files (*)")));
 	InitrdPath->clear();
 	InitrdPath->insert(nameInitrd);
 	radioManual->setChecked(true);
@@ -617,7 +617,7 @@ void unetbootin::on_InitrdFileSelector_clicked()
 
 void unetbootin::on_CfgFileSelector_clicked()
 {
-	QString nameCfg = QFileDialog::getOpenFileName(this, tr("Open Bootloader Config File"), QDir::homePath(), tr("All Files (*)"));
+        QString nameCfg = QFileDialog::getOpenFileName(this, tr("Open Bootloader Config File"), userhomeDir, tr("All Files (*)"));
 	OptionEnter->clear();
 	QString cfgoptstxt = getcfgkernargs(nameCfg, "", QStringList(), QStringList());
 	if (cfgoptstxt.isEmpty())
@@ -1760,7 +1760,7 @@ void unetbootin::extractiso(QString isofile, QString exoutputdir)
 #endif
 	if (radioDistro->isChecked()){
 	    if(saveisocheckbox->isChecked()){
-		QString nameIsoFile = QDir::toNativeSeparators(QFileDialog::getSaveFileName(this, tr("Save ISO File to"), QString("%1/%2-%3.iso").arg(QDir::homePath()).arg(distroselect->currentText()).arg(dverselect->currentText()), tr("All Files (*)")));
+                QString nameIsoFile = QDir::toNativeSeparators(QFileDialog::getSaveFileName(this, tr("Save ISO File to"), QString("%1/%2-%3.iso").arg(userhomeDir).arg(distroselect->currentText()).arg(dverselect->currentText()), tr("All Files (*)")));
 		mvFile(isofile, nameIsoFile);
 	    } else {
 		rmFile(isofile);
