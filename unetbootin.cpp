@@ -184,8 +184,6 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	firstlayer->show();
 	this->setWindowTitle("Tuxboot");
 	overwriteall = false;
-	formatdrivecheckbox->setEnabled(false);
-	formatdrivecheckbox->hide();
 	typeselect->addItem(tr("Hard Disk"));
 	typeselect->addItem(tr("USB Drive"));
 	diskimagetypeselect->addItem(tr("ISO"));
@@ -276,8 +274,6 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 				this->radioDistro->setChecked(true);
 			else if (psecond.contains("diskimage", Qt::CaseInsensitive))
 				this->radioFloppy->setChecked(true);
-			else if (psecond.contains("custom", Qt::CaseInsensitive))
-				this->radioManual->setChecked(true);
 		}
 		else if (pfirst.contains("distribution", Qt::CaseInsensitive))
 		{
@@ -306,27 +302,6 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 		{
 			this->diskimagetypeselect->setCurrentIndex(diskimagetypeselect->findText(tr("Floppy")));
 			this->FloppyPath->setText(psecond);
-		}
-		else if (pfirst.contains("kernelfile", Qt::CaseInsensitive))
-		{
-			this->KernelPath->setText(psecond);
-		}
-		else if (pfirst.contains("initrdfile", Qt::CaseInsensitive))
-		{
-			this->InitrdPath->setText(psecond);
-		}
-		else if (pfirst.contains("cfgfile", Qt::CaseInsensitive))
-		{
-			QString cfgoptstxt = getcfgkernargs(psecond, "", QStringList(), QStringList());
-			if (cfgoptstxt.isEmpty())
-			{
-				cfgoptstxt = getgrubcfgargs(psecond);
-			}
-			this->OptionEnter->setText(cfgoptstxt);
-		}
-		else if (pfirst.contains("kernelopts", Qt::CaseInsensitive))
-		{
-			this->OptionEnter->setText(psecond);
 		}
 		else if (pfirst.contains("installtype", Qt::CaseInsensitive))
 		{
@@ -373,34 +348,6 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 			if (psecond.contains('y', Qt::CaseInsensitive))
 				return true;
 		}
-	}
-	if (hideCustom)
-	{
-		radioManual->setEnabled(false);
-		radioManual->hide();
-		labelkernel->setEnabled(false);
-		labelkernel->hide();
-		labelinitrd->setEnabled(false);
-		labelinitrd->hide();
-		labeloption->setEnabled(false);
-		labeloption->hide();
-		KernelFileSelector->setEnabled(false);
-		KernelFileSelector->hide();
-		InitrdFileSelector->setEnabled(false);
-		InitrdFileSelector->hide();
-		CfgFileSelector->setEnabled(false);
-		CfgFileSelector->hide();
-		OptionEnter->setEnabled(false);
-		OptionEnter->hide();
-		KernelPath->setEnabled(false);
-		KernelPath->hide();
-		InitrdPath->setEnabled(false);
-		InitrdPath->hide();
-		KernelFileSelector->setEnabled(false);
-		KernelFileSelector->hide();
-		InitrdFileSelector->setEnabled(false);
-		InitrdFileSelector->hide();
-		radioLayout->removeItem(verticalSpacer);
 	}
 	return false;
 }
@@ -545,16 +492,13 @@ QStringList unetbootin::listalldrives()
 void unetbootin::on_typeselect_currentIndexChanged(int typeselectIndex)
 {
 	showalldrivescheckbox->setChecked(false);
-	formatdrivecheckbox->setChecked(false);
 	if (typeselectIndex == typeselect->findText(tr("Hard Disk")))
 	{
 		showalldrivescheckbox->setEnabled(false);
-		formatdrivecheckbox->setEnabled(false);
 	}
 	if (typeselectIndex == typeselect->findText(tr("USB Drive")))
 	{
 		showalldrivescheckbox->setEnabled(true);
-//		formatdrivecheckbox->setEnabled(true);
 	}
 	refreshdriveslist();
 }
@@ -597,35 +541,6 @@ void unetbootin::on_FloppyFileSelector_clicked()
 	FloppyPath->clear();
 	FloppyPath->insert(nameFloppy);
 	radioFloppy->setChecked(true);
-}
-
-void unetbootin::on_KernelFileSelector_clicked()
-{
-        QString nameKernel = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Kernel File"), userhomeDir, tr("All Files (*)")));
-	KernelPath->clear();
-	KernelPath->insert(nameKernel);
-	radioManual->setChecked(true);
-}
-
-void unetbootin::on_InitrdFileSelector_clicked()
-{
-        QString nameInitrd = QDir::toNativeSeparators(QFileDialog::getOpenFileName(this, tr("Open Initrd File"), userhomeDir, tr("All Files (*)")));
-	InitrdPath->clear();
-	InitrdPath->insert(nameInitrd);
-	radioManual->setChecked(true);
-}
-
-void unetbootin::on_CfgFileSelector_clicked()
-{
-        QString nameCfg = QFileDialog::getOpenFileName(this, tr("Open Bootloader Config File"), userhomeDir, tr("All Files (*)"));
-	OptionEnter->clear();
-	QString cfgoptstxt = getcfgkernargs(nameCfg, "", QStringList(), QStringList());
-	if (cfgoptstxt.isEmpty())
-	{
-		cfgoptstxt = getgrubcfgargs(nameCfg);
-	}
-	OptionEnter->insert(cfgoptstxt);
-	radioManual->setChecked(true);
 }
 
 bool unetbootin::on_updatebutton_clicked()
@@ -927,21 +842,6 @@ void unetbootin::on_okbutton_clicked()
 				break;
 		}
 	}
-	else if (radioManual->isChecked() && KernelPath->text().isEmpty())
-	{
-		QMessageBox knotenoughinputmsgb;
-		knotenoughinputmsgb.setIcon(QMessageBox::Information);
-		knotenoughinputmsgb.setWindowTitle(tr("Select a kernel and/or initrd file"));
-		knotenoughinputmsgb.setText(tr("You must select a kernel and/or initrd file to load."));
-		knotenoughinputmsgb.setStandardButtons(QMessageBox::Ok);
-		switch (knotenoughinputmsgb.exec())
-		{
-			case QMessageBox::Ok:
-				break;
-			default:
-				break;
-		}
-	}
 	else if (radioFloppy->isChecked() && !QFile::exists(FloppyPath->text()) && !FloppyPath->text().startsWith("http://") && !FloppyPath->text().startsWith("ftp://"))
 	{
 		QMessageBox ffnotexistsmsgb;
@@ -950,36 +850,6 @@ void unetbootin::on_okbutton_clicked()
 		ffnotexistsmsgb.setText(tr("The specified diskimage file %1 does not exist.").arg(FloppyPath->text()));
 		ffnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
 		switch (ffnotexistsmsgb.exec())
-		{
-			case QMessageBox::Ok:
-				break;
-			default:
-				break;
-		}
-	}
-	else if (radioManual->isChecked() && !QFile::exists(KernelPath->text()) && !KernelPath->text().startsWith("http://") && !KernelPath->text().startsWith("ftp://"))
-	{
-		QMessageBox kfnotexistsmsgb;
-		kfnotexistsmsgb.setIcon(QMessageBox::Information);
-		kfnotexistsmsgb.setWindowTitle(tr("Kernel file not found"));
-		kfnotexistsmsgb.setText(tr("The specified kernel file %1 does not exist.").arg(KernelPath->text()));
-		kfnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
-		switch (kfnotexistsmsgb.exec())
-		{
-			case QMessageBox::Ok:
-				break;
-			default:
-				break;
-		}
-	}
-	else if (radioManual->isChecked() && InitrdPath->text().trimmed() != "" && !QFile::exists(InitrdPath->text())  && !InitrdPath->text().startsWith("http://") && !InitrdPath->text().startsWith("ftp://"))
-	{
-		QMessageBox ifnotexistsmsgb;
-		ifnotexistsmsgb.setIcon(QMessageBox::Information);
-		ifnotexistsmsgb.setWindowTitle(tr("Initrd file not found"));
-		ifnotexistsmsgb.setText(tr("The specified initrd file %1 does not exist.").arg(InitrdPath->text()));
-		ifnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
-		switch (ifnotexistsmsgb.exec())
 		{
 			case QMessageBox::Ok:
 				break;
@@ -3362,18 +3232,6 @@ void unetbootin::runinst()
 				rmFile(QString("%1\\7z.dll").arg(ubntmpf));
 			}
 		}
-	}
-	else if (radioManual->isChecked())
-	{
-		if (!KernelPath->text().startsWith("http://") && !KernelPath->text().startsWith("ftp://"))
-			QFile::copy(KernelPath->text(), QString("%1ubnkern").arg(targetPath));
-		else
-			downloadfile(KernelPath->text(), QString("%1ubnkern").arg(targetPath));
-		if (!InitrdPath->text().startsWith("http://") && !InitrdPath->text().startsWith("ftp://"))
-			QFile::copy(InitrdPath->text(), QString("%1ubninit").arg(targetPath));
-		else
-			downloadfile(InitrdPath->text(), QString("%1ubninit").arg(targetPath));
-		kernelOpts = OptionEnter->text();
 	}
 	else if (radioDistro->isChecked())
 	{

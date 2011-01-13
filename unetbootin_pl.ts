@@ -110,7 +110,7 @@ X-Generator: Launchpad (build Unknown)
 <context>
     <name>QObject</name>
     <message>
-        <location filename="main.cpp" line="266"/>
+        <location filename="main.cpp" line="267"/>
         <source>LeftToRight</source>
         <translation>od lewej do prawej</translation>
     </message>
@@ -118,400 +118,389 @@ X-Generator: Launchpad (build Unknown)
 <context>
     <name>unetbootin</name>
     <message>
-        <location filename="unetbootin.cpp" line="266"/>
-        <location filename="unetbootin.cpp" line="267"/>
-        <location filename="unetbootin.cpp" line="334"/>
-        <location filename="unetbootin.cpp" line="456"/>
-        <location filename="unetbootin.cpp" line="549"/>
-        <location filename="unetbootin.cpp" line="3271"/>
-        <location filename="unetbootin.cpp" line="3299"/>
-        <location filename="unetbootin.cpp" line="3447"/>
-        <location filename="unetbootin.cpp" line="3938"/>
+        <location filename="unetbootin.cpp" line="187"/>
+        <location filename="unetbootin.cpp" line="264"/>
+        <location filename="unetbootin.cpp" line="265"/>
+        <location filename="unetbootin.cpp" line="309"/>
+        <location filename="unetbootin.cpp" line="403"/>
+        <location filename="unetbootin.cpp" line="495"/>
+        <location filename="unetbootin.cpp" line="3141"/>
+        <location filename="unetbootin.cpp" line="3169"/>
+        <location filename="unetbootin.cpp" line="3305"/>
+        <location filename="unetbootin.cpp" line="3796"/>
         <source>Hard Disk</source>
         <translation>Dysk twardy</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="249"/>
-        <location filename="unetbootin.cpp" line="263"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="336"/>
-        <location filename="unetbootin.cpp" line="460"/>
-        <location filename="unetbootin.cpp" line="554"/>
-        <location filename="unetbootin.cpp" line="868"/>
-        <location filename="unetbootin.cpp" line="884"/>
-        <location filename="unetbootin.cpp" line="1153"/>
-        <location filename="unetbootin.cpp" line="1684"/>
-        <location filename="unetbootin.cpp" line="1742"/>
-        <location filename="unetbootin.cpp" line="1755"/>
-        <location filename="unetbootin.cpp" line="2587"/>
-        <location filename="unetbootin.cpp" line="2629"/>
-        <location filename="unetbootin.cpp" line="3271"/>
-        <location filename="unetbootin.cpp" line="3299"/>
-        <location filename="unetbootin.cpp" line="3452"/>
-        <location filename="unetbootin.cpp" line="3938"/>
+        <location filename="unetbootin.cpp" line="188"/>
+        <location filename="unetbootin.cpp" line="247"/>
+        <location filename="unetbootin.cpp" line="261"/>
+        <location filename="unetbootin.cpp" line="262"/>
+        <location filename="unetbootin.cpp" line="311"/>
+        <location filename="unetbootin.cpp" line="407"/>
+        <location filename="unetbootin.cpp" line="499"/>
+        <location filename="unetbootin.cpp" line="783"/>
+        <location filename="unetbootin.cpp" line="799"/>
+        <location filename="unetbootin.cpp" line="1023"/>
+        <location filename="unetbootin.cpp" line="1554"/>
+        <location filename="unetbootin.cpp" line="1612"/>
+        <location filename="unetbootin.cpp" line="1625"/>
+        <location filename="unetbootin.cpp" line="2457"/>
+        <location filename="unetbootin.cpp" line="2499"/>
+        <location filename="unetbootin.cpp" line="3141"/>
+        <location filename="unetbootin.cpp" line="3169"/>
+        <location filename="unetbootin.cpp" line="3310"/>
+        <location filename="unetbootin.cpp" line="3796"/>
         <source>USB Drive</source>
         <translation>Napęd USB</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="191"/>
-        <location filename="unetbootin.cpp" line="213"/>
-        <location filename="unetbootin.cpp" line="214"/>
-        <location filename="unetbootin.cpp" line="302"/>
-        <location filename="unetbootin.cpp" line="580"/>
-        <location filename="unetbootin.cpp" line="582"/>
-        <location filename="unetbootin.cpp" line="3347"/>
+        <location filename="unetbootin.cpp" line="189"/>
+        <location filename="unetbootin.cpp" line="211"/>
+        <location filename="unetbootin.cpp" line="212"/>
+        <location filename="unetbootin.cpp" line="298"/>
+        <location filename="unetbootin.cpp" line="524"/>
+        <location filename="unetbootin.cpp" line="526"/>
+        <location filename="unetbootin.cpp" line="3217"/>
         <source>ISO</source>
         <translation>Plik ISO</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="192"/>
-        <location filename="unetbootin.cpp" line="587"/>
-        <location filename="unetbootin.cpp" line="589"/>
-        <location filename="unetbootin.cpp" line="3347"/>
+        <location filename="unetbootin.cpp" line="190"/>
+        <location filename="unetbootin.cpp" line="531"/>
+        <location filename="unetbootin.cpp" line="533"/>
+        <location filename="unetbootin.cpp" line="3217"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="193"/>
-        <location filename="unetbootin.cpp" line="205"/>
-        <location filename="unetbootin.cpp" line="206"/>
-        <location filename="unetbootin.cpp" line="209"/>
-        <location filename="unetbootin.cpp" line="210"/>
-        <location filename="unetbootin.cpp" line="307"/>
-        <location filename="unetbootin.cpp" line="594"/>
-        <location filename="unetbootin.cpp" line="595"/>
-        <location filename="unetbootin.cpp" line="3339"/>
+        <location filename="unetbootin.cpp" line="191"/>
+        <location filename="unetbootin.cpp" line="203"/>
+        <location filename="unetbootin.cpp" line="204"/>
+        <location filename="unetbootin.cpp" line="207"/>
+        <location filename="unetbootin.cpp" line="208"/>
+        <location filename="unetbootin.cpp" line="303"/>
+        <location filename="unetbootin.cpp" line="538"/>
+        <location filename="unetbootin.cpp" line="539"/>
+        <location filename="unetbootin.cpp" line="3209"/>
         <source>Floppy</source>
         <translation>Dyskietka</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="227"/>
-        <location filename="unetbootin.cpp" line="231"/>
-        <location filename="unetbootin.cpp" line="235"/>
-        <location filename="unetbootin.cpp" line="239"/>
-        <location filename="unetbootin.cpp" line="245"/>
-        <location filename="unetbootin.cpp" line="257"/>
+        <location filename="unetbootin.cpp" line="225"/>
+        <location filename="unetbootin.cpp" line="229"/>
+        <location filename="unetbootin.cpp" line="233"/>
+        <location filename="unetbootin.cpp" line="237"/>
+        <location filename="unetbootin.cpp" line="243"/>
+        <location filename="unetbootin.cpp" line="255"/>
         <source>either</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="576"/>
+        <location filename="unetbootin.cpp" line="520"/>
         <source>Open Disk Image File</source>
         <translation>Otwórz plik obrazu dysku</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="576"/>
+        <location filename="unetbootin.cpp" line="520"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="604"/>
-        <location filename="unetbootin.cpp" line="612"/>
-        <location filename="unetbootin.cpp" line="620"/>
-        <location filename="unetbootin.cpp" line="1763"/>
+        <location filename="unetbootin.cpp" line="1633"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="604"/>
         <source>Open Kernel File</source>
-        <translation>Otwórz plik jądra</translation>
+        <translation type="obsolete">Otwórz plik jądra</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="612"/>
         <source>Open Initrd File</source>
-        <translation>Otwórz plik initrd</translation>
+        <translation type="obsolete">Otwórz plik initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="620"/>
         <source>Open Bootloader Config File</source>
-        <translation>Otwórz plik konfiguracyjny bootloadera</translation>
+        <translation type="obsolete">Otwórz plik konfiguracyjny bootloadera</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="872"/>
+        <location filename="unetbootin.cpp" line="787"/>
         <source>Insert a USB flash drive</source>
         <translation>Włóż napęd flash USB</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="873"/>
+        <location filename="unetbootin.cpp" line="788"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Nie znaleziono napędu flash USB. Jeśli już włożyłeś napęd USB spróbuj sformatować go w systemie plików FAT32.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="888"/>
+        <location filename="unetbootin.cpp" line="803"/>
         <source>%1 not mounted</source>
         <translation>%1 nie został zamontowany</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="889"/>
+        <location filename="unetbootin.cpp" line="804"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Najpierw musisz zamontować dysk USB %1 w punkcie montowania. Większość dystrybucji robi to automatycznie po odłączeniu i podłączeniu dysku USB.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="904"/>
+        <location filename="unetbootin.cpp" line="819"/>
         <source>Select a distro</source>
         <translation>Wybierz dystrybucję</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="905"/>
+        <location filename="unetbootin.cpp" line="820"/>
         <source>You must select a distribution to load.</source>
         <translation>Wybierz dystrybucję do załadowania.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="919"/>
+        <location filename="unetbootin.cpp" line="834"/>
         <source>Select a disk image file</source>
         <translation>Wybierz plik obrazu dysku</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="920"/>
+        <location filename="unetbootin.cpp" line="835"/>
         <source>You must select a disk image file to load.</source>
         <translation>Wybierz plik obrazu dysku do załadowania.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="934"/>
         <source>Select a kernel and/or initrd file</source>
-        <translation>Wybierz plik jądra i/lub initrd</translation>
+        <translation type="obsolete">Wybierz plik jądra i/lub initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="935"/>
         <source>You must select a kernel and/or initrd file to load.</source>
-        <translation>Wybierz jądro i/lub plik initrd do załadowania.</translation>
+        <translation type="obsolete">Wybierz jądro i/lub plik initrd do załadowania.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="949"/>
+        <location filename="unetbootin.cpp" line="849"/>
         <source>Diskimage file not found</source>
         <translation>Plik obrazu dysku nie został znaleziony</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="950"/>
+        <location filename="unetbootin.cpp" line="850"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>Wskazany plik obrazu dysku %1 nie istnieje.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="964"/>
         <source>Kernel file not found</source>
-        <translation>Plik jądra nie został znaleziony</translation>
+        <translation type="obsolete">Plik jądra nie został znaleziony</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="965"/>
         <source>The specified kernel file %1 does not exist.</source>
-        <translation>Wybrany plik jądra %1 nie istnieje.</translation>
+        <translation type="obsolete">Wybrany plik jądra %1 nie istnieje.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="979"/>
         <source>Initrd file not found</source>
-        <translation>Plik initrd nie został znaleziony</translation>
+        <translation type="obsolete">Plik initrd nie został znaleziony</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="980"/>
         <source>The specified initrd file %1 does not exist.</source>
-        <translation>Wybrany plik initrd %1 nie istnieje.</translation>
+        <translation type="obsolete">Wybrany plik initrd %1 nie istnieje.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="994"/>
+        <location filename="unetbootin.cpp" line="864"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="995"/>
+        <location filename="unetbootin.cpp" line="865"/>
         <source>Please Install p7zip-full first!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1099"/>
+        <location filename="unetbootin.cpp" line="969"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 istnieje. Nadpisać?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1100"/>
+        <location filename="unetbootin.cpp" line="970"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>Plik  %1 już istnieje. Naciśnij &quot;Tak dla wszystkich&quot;, aby go nadpisać i nie być pytanym przy następnych. Naciśnij &quot;Tak&quot;, aby być każdorazowo pytanym o nadpisanie pliku. Naciśnij &quot;Nie&quot;, aby zachować istniejącą wersję pliku. W razie wątpliwości naciśnij &quot;Tak dla wszystkich&quot;.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1126"/>
+        <location filename="unetbootin.cpp" line="996"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>Na %1 zabrakło miejsca. Przerwać instalację?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1127"/>
+        <location filename="unetbootin.cpp" line="997"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>W katalogu %1 zabrakło miejsca. Naciśnij &quot;Tak&quot;, aby przerwać instalację; &quot;Nie&quot;, aby zignorować ten błąd i spróbować kontynuować instalację; &quot;Nie dla wszystkich&quot;, aby zignorować wszystkie komunikaty o braku miejsca.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1221"/>
+        <location filename="unetbootin.cpp" line="1091"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1262"/>
+        <location filename="unetbootin.cpp" line="1132"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1268"/>
+        <location filename="unetbootin.cpp" line="1138"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1309"/>
+        <location filename="unetbootin.cpp" line="1179"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1315"/>
-        <location filename="unetbootin.cpp" line="1375"/>
+        <location filename="unetbootin.cpp" line="1185"/>
+        <location filename="unetbootin.cpp" line="1245"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1590"/>
-        <location filename="unetbootin.cpp" line="1616"/>
+        <location filename="unetbootin.cpp" line="1460"/>
+        <location filename="unetbootin.cpp" line="1486"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Rozpakowuję spakowane iso:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1763"/>
+        <location filename="unetbootin.cpp" line="1633"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1863"/>
+        <location filename="unetbootin.cpp" line="1733"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1866"/>
+        <location filename="unetbootin.cpp" line="1736"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2681"/>
+        <location filename="unetbootin.cpp" line="2551"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3760"/>
+        <location filename="unetbootin.cpp" line="3618"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3763"/>
+        <location filename="unetbootin.cpp" line="3621"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1904"/>
+        <location filename="unetbootin.cpp" line="1774"/>
         <source>Extracting files, please wait...</source>
         <translation>Rozpakowuję pliki, proszę czekać...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1905"/>
+        <location filename="unetbootin.cpp" line="1775"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archiwum:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1906"/>
+        <location filename="unetbootin.cpp" line="1776"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Źródło:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1907"/>
+        <location filename="unetbootin.cpp" line="1777"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Miejsce docelowe:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1908"/>
+        <location filename="unetbootin.cpp" line="1778"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Rozpakowano:&lt;/b&gt; 0 z %1 plików</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1911"/>
+        <location filename="unetbootin.cpp" line="1781"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Źródło:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1912"/>
+        <location filename="unetbootin.cpp" line="1782"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Miejsce docelowe:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1913"/>
+        <location filename="unetbootin.cpp" line="1783"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Rozpakowano:&lt;/b&gt; %1 z %2 plików</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2571"/>
+        <location filename="unetbootin.cpp" line="2441"/>
         <source>Downloading files, please wait...</source>
         <translation>Pobieram pliki, proszę czekać...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1864"/>
-        <location filename="unetbootin.cpp" line="2572"/>
+        <location filename="unetbootin.cpp" line="1734"/>
+        <location filename="unetbootin.cpp" line="2442"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Źródło:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1865"/>
-        <location filename="unetbootin.cpp" line="2573"/>
+        <location filename="unetbootin.cpp" line="1735"/>
+        <location filename="unetbootin.cpp" line="2443"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Miejsce docelowe:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2574"/>
+        <location filename="unetbootin.cpp" line="2444"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Pobrano:&lt;/b&gt; 0 bajtów</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2651"/>
-        <location filename="unetbootin.cpp" line="2666"/>
+        <location filename="unetbootin.cpp" line="2521"/>
+        <location filename="unetbootin.cpp" line="2536"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Pobrano:&lt;/b&gt; %1 z %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2757"/>
+        <location filename="unetbootin.cpp" line="2627"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Szukam w &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2761"/>
+        <location filename="unetbootin.cpp" line="2631"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 pasuje w &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2946"/>
+        <location filename="unetbootin.cpp" line="2816"/>
         <source>%1 not found</source>
         <translation>Nie znaleziono %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2947"/>
+        <location filename="unetbootin.cpp" line="2817"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 nie znaleziono. Wymagane, gdy tryb instalacji to: %2.
 Zainstaluj pakiet &quot;%3&quot; lub odpowiednik dla Twojej dystrybucji.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3246"/>
+        <location filename="unetbootin.cpp" line="3116"/>
         <source>(Current)</source>
         <translation>(Bieżący)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3247"/>
+        <location filename="unetbootin.cpp" line="3117"/>
         <source>(Done)</source>
         <translation>(Zrobiony)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3527"/>
+        <location filename="unetbootin.cpp" line="3385"/>
         <source>Configuring grub2 on %1</source>
         <translation>Konfiguruję grub2 na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3539"/>
+        <location filename="unetbootin.cpp" line="3397"/>
         <source>Configuring grldr on %1</source>
         <translation>Konfiguruję grldr na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3567"/>
+        <location filename="unetbootin.cpp" line="3425"/>
         <source>Configuring grub on %1</source>
         <translation>Konfiguruję grub na %1</translation>
     </message>
@@ -520,18 +509,18 @@ Zainstaluj pakiet &quot;%3&quot; lub odpowiednik dla Twojej dystrybucji.</transl
         <translation type="obsolete">Instaluję syslinux na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3797"/>
+        <location filename="unetbootin.cpp" line="3655"/>
         <source>Installing extlinux to %1</source>
         <translation>Instaluję extlinux na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3807"/>
+        <location filename="unetbootin.cpp" line="3665"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3921"/>
+        <location filename="unetbootin.cpp" line="3779"/>
         <source>Syncing filesystems</source>
         <translation>Synchronizacja systemów plików</translation>
     </message>
@@ -540,7 +529,7 @@ Zainstaluj pakiet &quot;%3&quot; lub odpowiednik dla Twojej dystrybucji.</transl
         <translation type="obsolete">Po ponownym uruchomieniu komputera wybierz </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3940"/>
+        <location filename="unetbootin.cpp" line="3798"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Po ponownym uruchomieniu komputera wybierz opcję bootowania z USB w menu bootowania znajdującym się w BIOSie.%1
@@ -550,51 +539,51 @@ Uruchomić ponownie komputer?</translation>
         <location filename="distrolst.cpp" line="27"/>
         <source>
 *IMPORTANT* Before rebooting, place an Ubuntu alternate (not desktop) install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.ubuntu.com</source>
-        <translation></translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="214"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;mirrors.kernel.org&apos; when prompted for a server, and enter &apos;/centos/%1/os/%2&apos; when asked for the folder.</source>
-        <translation>
+        <translation type="unfinished">
 *WAŻNE* Po restarcie zignoruj wszystkie komunikaty błędów i wybierz powrót jeśli pojawi się pytanie o płytę CD. Później przejdź do głównego menu, wybierz opcję &apos;Uruchom instalację&apos;, wybierz &apos;Sieć&apos; jako źródło, wybierz &apos;HTTP&apos; jako protokół, wpisz &apos;mirrors.kernel.org&apos; przy pytaniu o serwer oraz wpisz &apos;/centos/%1/os/%2&apos; gdy zostaniesz zapytany o katalog.</translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="291"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
-        <translation></translation>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="375"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
-        <translation>
+        <translation type="unfinished">
 *WAŻNE* Po restarcie zignoruj wszystkie komunikaty błędów i wybierz powrót jeśli pojawi się pytanie o płytę CD. Później przejdź do głównego menu, wybierz opcję &apos;Uruchom instalację&apos;, wybierz &apos;Sieć&apos; jako źródło, wybierz &apos;HTTP&apos; jako protokół, wpisz &apos;download.fedora.redhat.com&apos; przy pytaniu o serwer oraz wpisz &apos;/pub/fedora/linux/development/%1/os&apos; gdy zostaniesz zapytany o katalog.</translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="381"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
-        <translation>
+        <translation type="unfinished">
 *WAŻNE* Po restarcie zignoruj wszystkie komunikaty błędów i wybierz powrót jeśli pojawi się pytanie o płytę CD. Później przejdź do głównego menu, wybierz opcję &apos;Uruchom instalację&apos;, wybierz &apos;Sieć&apos; jako źródło, wybierz &apos;HTTP&apos; jako protokół, wpisz &apos;download.fedora.redhat.com&apos;&apos; przy pytaniu o serwer oraz wpisz &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; gdy zostaniesz zapytany o katalog.</translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="741"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
-        <translation>
+        <translation type="unfinished">
 *WAŻNE* Po restarcie zignoruj wszystkie komunikaty błędów i wybierz powrót jeśli pojawi się pytanie o płytę CD. Później przejdź do głównego menu, wybierz opcję &apos;Uruchom instalację&apos;, wybierz &apos;Sieć&apos; jako źródło, wybierz &apos;HTTP&apos; jako protokół, wpisz &apos;download.opensuse.org&apos;&apos; przy pytaniu o serwer oraz wpisz &apos;/factory/repo/oss&apos; gdy zostaniesz zapytany o katalog.</translation>
     </message>
     <message>
         <location filename="distrolst.cpp" line="747"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
-        <translation>
+        <translation type="unfinished">
 *WAŻNE* Po restarcie zignoruj wszystkie komunikaty błędów i wybierz powrót jeśli pojawi się pytanie o płytę CD. Później przejdź do głównego menu, wybierz opcję &apos;Uruchom instalację&apos;, wybierz &apos;Sieć&apos; jako źródło, wybierz &apos;HTTP&apos; jako protokół, wpisz &apos;download.opensuse.org&apos;&apos; przy pytaniu o serwer oraz wpisz &apos;/distribution/%1/repo/oss&apos; gdy zostaniesz zapytany o katalog.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="900"/>
+        <location filename="unetbootin.cpp" line="815"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -721,7 +710,7 @@ Uruchomić ponownie komputer?</translation>
     <message>
         <location filename="distrovercust.cpp" line="12"/>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Super Grub Disk is a bootloader which can perform a variety of MBR and bootloader recovery tasks.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; SGD simply boots and runs; no installation is required to use it.</source>
-        <translation>&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Super Grub Disk jest bootloaderem, który służy do wykonania wielu zadań przy odzyskiwaniu MBR oraz bootloadera.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; SGD się po prostu uruchamia; do jego użycia nie jest wymagana instalacja.</translation>
+        <translation type="unfinished">&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Super Grub Disk jest bootloaderem, który służy do wykonania wielu zadań przy odzyskiwaniu MBR oraz bootloadera.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; SGD się po prostu uruchamia; do jego użycia nie jest wymagana instalacja.</translation>
     </message>
     <message>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.sysresccd.org&quot;&gt;http://www.sysresccd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SystemRescueCD includes various partition management and data recovery and backup tools.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; SystemRescueCD is booted and run in live mode; no installation is required to use it.</source>
@@ -738,27 +727,27 @@ Uruchomić ponownie komputer?</translation>
     <message>
         <location filename="distrovercust.cpp" line="33"/>
         <source>&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; EeePCLinuxOS is a user-friendly PCLinuxOS based distribution for the EeePC.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation>&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; EeePCLinuxOS jest przyjazną użytkownikowi, opartą na  PCLinuxOS dystrybucją przeznaczoną dla komputerów EeePC.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Zanim zaczniesz instalację upewnij się, że napęd docelowy jest pusty i sformatowany.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; EeePCLinuxOS jest przyjazną użytkownikowi, opartą na  PCLinuxOS dystrybucją przeznaczoną dla komputerów EeePC.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Zanim zaczniesz instalację upewnij się, że napęd docelowy jest pusty i sformatowany.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="41"/>
         <source>&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Ubuntu Eee is not only Ubuntu optimized for the Asus Eee PC. It&apos;s an operating system, using the Netbook Remix interface, which favors the best software available instead of open source alternatives (ie. Skype instead of Ekiga).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation>&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Ubuntu Eee to nie tylko Ubuntu zoptymalizowane dla Asus&apos;a Eee PC. Jest to system operacyjny używający interfejsu Netbook Remix, który faworyzuje najlepsze dostępne oprogramowanie w miejscu alternatyw Open Source (np. Skype zamiast Ekiga).&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Zanim zaczniesz instalację upewnij się, że napęd docelowy jest pusty i sformatowany.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Ubuntu Eee to nie tylko Ubuntu zoptymalizowane dla Asus&apos;a Eee PC. Jest to system operacyjny używający interfejsu Netbook Remix, który faworyzuje najlepsze dostępne oprogramowanie w miejscu alternatyw Open Source (np. Skype zamiast Ekiga).&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Zanim zaczniesz instalację upewnij się, że napęd docelowy jest pusty i sformatowany.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="53"/>
         <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Elive jest dystrybucją opartą na systemie Debian działającą z menedżerem okien Enlightenment.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt;Wersja Live pozwala na bootowanie w trybie live, po czym pozwala na uruchomienie instalatora. Wersja niestabilna, nie &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;wersja stabilna&lt;/a&gt; jest instalowana. Instalator oparty jest na &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Elive jest dystrybucją opartą na systemie Debian działającą z menedżerem okien Enlightenment.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt;Wersja Live pozwala na bootowanie w trybie live, po czym pozwala na uruchomienie instalatora. Wersja niestabilna, nie &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;wersja stabilna&lt;/a&gt; jest instalowana. Instalator oparty jest na &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="61"/>
         <source>&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Kiwi Linux is an Ubuntu derivative primarily made for Romanian, Hungarian and English speaking users.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation>&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Kiwi Linux wywodzi się z Ubuntu i tworzony jest przede wszystkim dla rumuńsko-, węgiersko- i anglojęzycznych użytkowników&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Przed przystąpieniem do instalacji upewnij się, że partycja docelowa jest pusta i sformatowana.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; Kiwi Linux wywodzi się z Ubuntu i tworzony jest przede wszystkim dla rumuńsko-, węgiersko- i anglojęzycznych użytkowników&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Przed przystąpieniem do instalacji upewnij się, że partycja docelowa jest pusta i sformatowana.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="69"/>
         <source>&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; gNewSense is a high-quality GNU/Linux distribution that extends and improves Ubuntu to create a completely free operating system without any binary blobs or package trees that contain proprietary software.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation>&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; gNewSense jest wysokiej jakości dystrybucją GNU/Linux, rozbudowaną i ulepszoną w stosunku do Ubuntu, która jest całkowicie wolnym i darmowym systemem operacyjnym, wolnym kompletnie od własnościowego, zamkniętego kodu obecnego czy to w jądrze, czy też w drzewie pakietów.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Przed przystąpieniem do instalacji upewnij się, że partycja docelowa jest pusta i sformatowana.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; gNewSense jest wysokiej jakości dystrybucją GNU/Linux, rozbudowaną i ulepszoną w stosunku do Ubuntu, która jest całkowicie wolnym i darmowym systemem operacyjnym, wolnym kompletnie od własnościowego, zamkniętego kodu obecnego czy to w jądrze, czy też w drzewie pakietów.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Przed przystąpieniem do instalacji upewnij się, że partycja docelowa jest pusta i sformatowana.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="77"/>
@@ -768,17 +757,16 @@ Uruchomić ponownie komputer?</translation>
     <message>
         <location filename="distrovercust.cpp" line="85"/>
         <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; SliTaz jest lekką mikrodystrybucją przeznaczoną do komputerów biurkowych.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Wersja live ładuje się w całości do pamięci RAM i z niej się uruchamia, tak więc instalacja nie jest wymagana, chociaż jest możliwa. Ten instalator stworzony został na podstawie programu &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; SliTaz jest lekką mikrodystrybucją przeznaczoną do komputerów biurkowych.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Wersja live ładuje się w całości do pamięci RAM i z niej się uruchamia, tak więc instalacja nie jest wymagana, chociaż jest możliwa. Ten instalator stworzony został na podstawie programu &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="93"/>
         <source>&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; xPUD is a lightweight distribution featuring a simple kiosk-like interface with a web browser and media player.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory.</source>
-        <translation>&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; xPUD jest lekką dystrybucją z prostym interfejsem typu &quot;kiosk&quot;, zawierającą przeglądarkę internetową i odtwarzacz multimediów.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Wersja live ładuje się w całości do pamięci RAM i z niej się uruchamia.</translation>
+        <translation type="unfinished">&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Strona domowa:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Opis:&lt;/b&gt; xPUD jest lekką dystrybucją z prostym interfejsem typu &quot;kiosk&quot;, zawierającą przeglądarkę internetową i odtwarzacz multimediów.&lt;br/&gt;&lt;b&gt;Notka instalacyjna:&lt;/b&gt; Wersja live ładuje się w całości do pamięci RAM i z niej się uruchamia.</translation>
     </message>
     <message>
         <location filename="distrover.cpp" line="45"/>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
-        <oldsource>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -825,136 +813,134 @@ Uruchomić ponownie komputer?</translation>
     </message>
     <message>
         <location filename="unetbootin.ui" line="47"/>
-        <source>&amp;Distribution</source>
-        <translation>&amp;Dystrybucja</translation>
+        <source>&amp;OnLine Distribution</source>
+        <oldsource>&amp;Distribution</oldsource>
+        <translation type="unfinished">&amp;Dystrybucja</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="96"/>
+        <location filename="unetbootin.ui" line="100"/>
         <source>Update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="99"/>
+        <location filename="unetbootin.ui" line="97"/>
         <source>Update distro version list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="146"/>
+        <location filename="unetbootin.ui" line="147"/>
         <source>Specify a disk image file to load</source>
         <translation>Określ plik obrazu dysku do wczytania</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="149"/>
-        <source>Disk&amp;image</source>
-        <translation>Obraz dysku</translation>
+        <location filename="unetbootin.ui" line="150"/>
+        <source>Pre-Downloaded Disk&amp;image</source>
+        <oldsource>Disk&amp;image</oldsource>
+        <translation type="unfinished">Obraz dysku</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="162"/>
         <source>Manually specify a kernel and initrd to load</source>
-        <translation>Ręcznie określ jądro i initrd do wczytania</translation>
+        <translation type="obsolete">Ręcznie określ jądro i initrd do wczytania</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="165"/>
         <source>&amp;Custom</source>
-        <translation>&amp;Własny</translation>
+        <translation type="obsolete">&amp;Własny</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="443"/>
+        <location filename="unetbootin.ui" line="240"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="446"/>
+        <location filename="unetbootin.ui" line="243"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="453"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;This &lt;span style=&quot; font-weight:600;&quot;&gt;potentially dangerous&lt;/span&gt; option will format the selected drive, wiping out all data on it. It shouldn&apos;t be necessary if you&apos;re using a standard USB drive.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Ta &lt;span style=&quot; font-weight:600;&quot;&gt;potencjalnie niebezpieczna&lt;/span&gt; opcja sformatuje wybrany dysk, wymazując z niego wszystkie dane. Nie powinna być konieczna w przypadku standardowego dysku USB.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="460"/>
         <source>&amp;Format Drive (Wipes Out Data)</source>
-        <translation>&amp;Formatuj dysk (wymazuje wszystkie dane)</translation>
+        <translation type="obsolete">&amp;Formatuj dysk (wymazuje wszystkie dane)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="523"/>
+        <location filename="unetbootin.ui" line="306"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="526"/>
+        <location filename="unetbootin.ui" line="309"/>
         <source>Return</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="533"/>
+        <location filename="unetbootin.ui" line="316"/>
         <source>Cancel</source>
         <translation>Anuluj</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="536"/>
+        <location filename="unetbootin.ui" line="319"/>
         <source>Esc</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="581"/>
+        <location filename="unetbootin.ui" line="364"/>
         <source>Reboot Now</source>
         <translation>Uruchom ponownie</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="588"/>
+        <location filename="unetbootin.ui" line="371"/>
         <source>Exit</source>
         <translation>Zakończ</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="680"/>
+        <location filename="unetbootin.ui" line="463"/>
         <source>1. Downloading Files</source>
         <translation>1. Pobieranie plików</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="687"/>
+        <location filename="unetbootin.ui" line="470"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Rozpakowywanie i kopiowanie plików</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="694"/>
+        <location filename="unetbootin.ui" line="477"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Instalowanie bootloadera</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="701"/>
+        <location filename="unetbootin.ui" line="484"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Instalacja zakończona, ponowne uruchamianie</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="497"/>
-        <location filename="unetbootin.ui" line="516"/>
+        <location filename="unetbootin.ui" line="280"/>
+        <location filename="unetbootin.ui" line="299"/>
         <source>Select the target drive to install to</source>
         <translation>Wybierz docelowy napęd, na który nastąpi instalacja</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="500"/>
+        <location filename="unetbootin.ui" line="283"/>
         <source>Dri&amp;ve:</source>
         <translation>&amp;Napęd:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="471"/>
-        <location filename="unetbootin.ui" line="490"/>
+        <location filename="unetbootin.ui" line="254"/>
+        <location filename="unetbootin.ui" line="273"/>
         <source>Select the installation target type</source>
         <translation>Wybierz rodzaj miejsca docelowego instalacji</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="474"/>
+        <location filename="unetbootin.ui" line="257"/>
         <source>&amp;Type:</source>
         <translation>&amp;Typ:</translation>
     </message>
@@ -964,63 +950,51 @@ p, li { white-space: pre-wrap; }
         <translation>Wybierz wersję dystrybucji</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="362"/>
+        <location filename="unetbootin.ui" line="209"/>
         <source>Select disk image file</source>
         <translation>Wybierz plik obrazu dysku</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="301"/>
-        <location filename="unetbootin.ui" line="365"/>
-        <location filename="unetbootin.ui" line="390"/>
-        <location filename="unetbootin.ui" line="415"/>
+        <location filename="unetbootin.ui" line="212"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="203"/>
+        <location filename="unetbootin.ui" line="172"/>
         <source>Select the disk image type</source>
         <translation>Wybierz typ pliku obrazu</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="258"/>
+        <location filename="unetbootin.ui" line="183"/>
         <source>Specify a floppy/hard disk image, or CD image (ISO) file to load</source>
         <translation>Określ obraz dyskietki/dysku twardego lub plik obrazu płyty (ISO) do wczytania</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="222"/>
-        <location filename="unetbootin.ui" line="273"/>
         <source>Specify a kernel file to load</source>
-        <translation>Określ plik jądra do wczytania</translation>
+        <translation type="obsolete">Określ plik jądra do wczytania</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="298"/>
         <source>Select kernel file</source>
-        <translation>Wybierz plik jądra</translation>
+        <translation type="obsolete">Wybierz plik jądra</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="308"/>
-        <location filename="unetbootin.ui" line="327"/>
         <source>Specify an initrd file to load</source>
-        <translation>Wybierz plik initrd do wczytania</translation>
+        <translation type="obsolete">Wybierz plik initrd do wczytania</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="387"/>
         <source>Select initrd file</source>
-        <translation>Wskaż plik initrd</translation>
+        <translation type="obsolete">Wskaż plik initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="412"/>
         <source>Select syslinux.cfg or isolinux.cfg file</source>
-        <translation>Wskaż plik syslinux.cfg lub isolinux.cfg</translation>
+        <translation type="obsolete">Wskaż plik syslinux.cfg lub isolinux.cfg</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="241"/>
-        <location filename="unetbootin.ui" line="336"/>
         <source>Specify parameters and options to pass to the kernel</source>
-        <translation>Określ parametry i opcje dla jądra</translation>
+        <translation type="obsolete">Określ parametry i opcje dla jądra</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="429"/>
+        <location filename="unetbootin.ui" line="226"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1033,55 +1007,52 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Ta &lt;span style=&quot; font-weight:600;&quot;&gt;potencjalnie niebezpieczna&lt;/span&gt; opcja pokaże wszystkie napędy komputera w liście rozwijalnej &quot;Napędy&quot;. Włącz ją tylko wtedy jeśli wiesz co robisz; jeśli użyjesz tej opcji, instalacja prawdopodobnie się nie powiedzie lub też doprowadzi do problemów z uruchomieniem systemu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="436"/>
+        <location filename="unetbootin.ui" line="233"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>Pokaż &amp;wszystkie napędy (korzystaj z rozwagą)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="225"/>
         <source>&amp;Kernel:</source>
-        <translation>&amp;Jądro</translation>
+        <translation type="obsolete">&amp;Jądro</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="311"/>
         <source>Init&amp;rd:</source>
-        <translation>Init&amp;rd:</translation>
+        <translation type="obsolete">Init&amp;rd:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="244"/>
         <source>&amp;Options:</source>
-        <translation>&amp;Opcje:</translation>
+        <translation type="obsolete">&amp;Opcje:</translation>
     </message>
 </context>
 <context>
     <name>uninstaller</name>
     <message>
-        <location filename="main.cpp" line="156"/>
+        <location filename="main.cpp" line="155"/>
         <source>Uninstallation Complete</source>
         <translation>Proces odinstalowania zakończony</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="157"/>
+        <location filename="main.cpp" line="156"/>
         <source>%1 has been uninstalled.</source>
         <translation>%1 został odinstalowany.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="319"/>
+        <location filename="main.cpp" line="333"/>
         <source>Must run as root</source>
         <translation>Musi zostać uruchomione w trybie administratora</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="321"/>
+        <location filename="main.cpp" line="335"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 musi zostać uruchomiony w trybie administratora. Zamknij go i ponownie włącz używając albo:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;albo:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="343"/>
+        <location filename="main.cpp" line="357"/>
         <source>%1 Uninstaller</source>
         <translation>Odinstaluj %1</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="344"/>
+        <location filename="main.cpp" line="358"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>%1 jest obecnie zainstalowane. Usunąć istniejącą wersję?</translation>
     </message>

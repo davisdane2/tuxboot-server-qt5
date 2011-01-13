@@ -1,5 +1,5 @@
 <RCC>
-    <qresource prefix="/" >
+    <qresource prefix="/">
         <file>memdisk</file>
         <file>menu.c32</file>
         <file>unetbootin_am.qm</file>
@@ -45,5 +45,7 @@
         <file>unetbootin_vi.qm</file>
         <file>unetbootin_zh_CN.qm</file>
         <file>unetbootin_zh_TW.qm</file>
+        <file>clonezilla.png</file>
+        <file>drbl.png</file>
     </qresource>
 </RCC>
