@@ -73,18 +73,20 @@ unetbootin::tr("<img src=\":/clonezilla.png\"/><br/>"
 	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative_testing\">Clonezilla Live Alternative Testing at SourceForge</a>") <<
 "current"));
 
-distroselect->addItem("gparted-live-stable", (QStringList() << "current" <<
+distroselect->addItem("<img src=\":/gparted.png\"/><br/>"
+"gparted-live-stable", (QStringList() << "current" <<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://gparted.sf.net/\">http://gparted.sf.net/</a><br/>"
 	"<b>Description:</b> The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.<br/>"
-	"<b>Install Notes:</b> GParted live is booted and run in live mode; no installation is required to use it.") <<
+	"<b>Install Notes:</b> GParted live is booted and run in live mode; no installation is required to use it."
+	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/gparted/files/gparted-live-stable/\">GParted Live Stable at SourceForge</a>") <<
 "current"));
-/*
-distroselect->addItem("gparted-live-testing", (QStringList() << "current" <<
+distroselect->addItem("<img src=\":/gparted.png\"/><br/>"
+"gparted-live-testing", (QStringList() << "current" <<
 unetbootin::tr("<b>Homepage:</b> <a href=\"http://gparted.sf.net/\">http://gparted.sf.net/</a><br/>"
 	"<b>Description:</b> The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.<br/>"
-	"<b>Install Notes:</b> GParted live is booted and run in live mode; no installation is required to use it.") <<
+	"<b>Install Notes:</b> GParted live is booted and run in live mode; no installation is required to use it."
+	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/gparted/files/gparted-live-testing/\">GParted Live Testing at SourceForge</a>") <<
 "current"));
-*/
 distroselect->addItem("drbl_live_stable", (QStringList() << "current" <<
 unetbootin::tr("<img src=\":/drbl.png\"/><br/>"
 "<b>Homepage:</b> <a href=\"http://drbl.org/\">http://drbl.org/</a><br/>"
@@ -101,7 +103,8 @@ unetbootin::tr("<img src=\":/drbl.png\"/><br/>"
 "current"));
 
 distroselect->addItem("Tux2Live", (QStringList() << "custom" <<
-unetbootin::tr("<b>Homepage:</b> <a href=\"http://tux2live.org/\">http://tux2live.org/</a><br/>"
+unetbootin::tr("<img src=\":/tux2live.png\"/><br/>"
+"<b>Homepage:</b> <a href=\"http://tux2live.org/\">http://tux2live.org/</a><br/>"
 	"<b>Description:</b> Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it's easy to customize and configure.<br/>"
 	"<b>Install Notes:</b> Please click \"ok\" to select the iso file that you created via tux2live in file browser.<br/>") <<
 "custom"));

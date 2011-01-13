@@ -687,11 +687,11 @@ QStringList unetbootin::update_info(){
 	token = "..-";
 	pattern = "";
 	regexp = ">gparted-live-(.*).iso</a>";
-/*    }else if (nameDistro == "gparted-live-testing"){
-	fileurl = QString("http://sourceforge.net/projects/gparted/files/%1").arg(nameDistro);
+    }else if (nameDistro == "gparted-live-testing"){
+	fileurl = QString("http://free.nchc.org.tw/gparted-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = "gparted-live-(.*).iso</a>";*/
+	regexp = "gparted-live-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_stable"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
 	token = "..-";
