@@ -606,7 +606,7 @@ QStringList unetbootin::update_info(){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = "gparted-live-(.*).iso</a>";
+	regexp = ">gparted-live-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_stable"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
 	token = "..-";
@@ -862,7 +862,7 @@ void unetbootin::on_okbutton_clicked()
 		QMessageBox ifnotexistsmsgb;
 		ifnotexistsmsgb.setIcon(QMessageBox::Information);
 		ifnotexistsmsgb.setWindowTitle(tr("7z command not found"));
-		ifnotexistsmsgb.setText(tr("Please Install p7zip-full first!"));
+		ifnotexistsmsgb.setText(tr("Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!"));
 		ifnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
 		switch (ifnotexistsmsgb.exec())
 		{
@@ -877,7 +877,6 @@ void unetbootin::on_okbutton_clicked()
 		runinst();
 	}
 }
-
 void unetbootin::on_fexitbutton_clicked()
 {
 	close();

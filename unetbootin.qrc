@@ -47,5 +47,7 @@
         <file>unetbootin_zh_TW.qm</file>
         <file>clonezilla.png</file>
         <file>drbl.png</file>
+        <file>gparted.png</file>
+        <file>tux2live.png</file>
     </qresource>
 </RCC>

@@ -5,5 +5,6 @@
         <file>ubnldr</file>
         <file>ubnldr.exe</file>
         <file>ubnldr.mbr</file>
+        <file>md5sum.exe</file>
     </qresource>
 </RCC>
