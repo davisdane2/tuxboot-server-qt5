@@ -1,7 +1,7 @@
 /****************************************************************************
 ** Meta object code from reading C++ file 'unetbootin.h'
 **
-** Created: Thu Dec 30 15:18:33 2010
+** Created: Thu Jan 13 15:07:52 2011
 **      by: The Qt Meta Object Compiler version 61 (Qt 4.5.0)
 **
 ** WARNING! All changes made in this file will be lost!
@@ -232,7 +232,7 @@ static const uint qt_meta_data_unetbootin[] = {
        2,       // revision
        0,       // classname
        0,    0, // classinfo
-      17,   12, // methods
+      14,   12, // methods
        0,    0, // properties
        0,    0, // enums/sets
        0,    0, // constructors
@@ -245,16 +245,13 @@ static const uint qt_meta_data_unetbootin[] = {
      197,   11,   11,   11, 0x08,
      242,   11,   11,   11, 0x08,
      274,   11,   11,   11, 0x08,
-     306,   11,   11,   11, 0x08,
-     338,   11,   11,   11, 0x08,
-     367,   11,   11,   11, 0x08,
-     393,   11,   11,   11, 0x08,
-     420,   11,   11,   11, 0x08,
-     462,  445,   11,   11, 0x0a,
-     488,  445,   11,   11, 0x0a,
-     522,  445,   11,   11, 0x0a,
-     556,   11,   11,   11, 0x0a,
-     583,   11,  578,   11, 0x0a,
+     300,   11,   11,   11, 0x08,
+     327,   11,   11,   11, 0x08,
+     369,  352,   11,   11, 0x0a,
+     395,  352,   11,   11, 0x0a,
+     429,  352,   11,   11, 0x0a,
+     463,   11,   11,   11, 0x0a,
+     490,   11,  485,   11, 0x0a,
 
        0        // eod
 };
@@ -267,9 +264,6 @@ static const char qt_meta_stringdata_unetbootin[] = {
     "on_dverselect_currentIndexChanged()\0"
     "on_diskimagetypeselect_currentIndexChanged()\0"
     "on_FloppyFileSelector_clicked()\0"
-    "on_KernelFileSelector_clicked()\0"
-    "on_InitrdFileSelector_clicked()\0"
-    "on_CfgFileSelector_clicked()\0"
     "on_cancelbutton_clicked()\0"
     "on_frebootbutton_clicked()\0"
     "on_fexitbutton_clicked()\0dlbytes,maxbytes\0"
@@ -311,21 +305,18 @@ int unetbootin::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
         case 3: on_dverselect_currentIndexChanged(); break;
         case 4: on_diskimagetypeselect_currentIndexChanged(); break;
         case 5: on_FloppyFileSelector_clicked(); break;
-        case 6: on_KernelFileSelector_clicked(); break;
-        case 7: on_InitrdFileSelector_clicked(); break;
-        case 8: on_CfgFileSelector_clicked(); break;
-        case 9: on_cancelbutton_clicked(); break;
-        case 10: on_frebootbutton_clicked(); break;
-        case 11: on_fexitbutton_clicked(); break;
-        case 12: dlprogressupdate((*reinterpret_cast< int(*)>(_a[1])),(*reinterpret_cast< int(*)>(_a[2]))); break;
-        case 13: dlprogressupdate64((*reinterpret_cast< qint64(*)>(_a[1])),(*reinterpret_cast< qint64(*)>(_a[2]))); break;
-        case 14: cpprogressupdate64((*reinterpret_cast< qint64(*)>(_a[1])),(*reinterpret_cast< qint64(*)>(_a[2]))); break;
-        case 15: on_okbutton_clicked(); break;
-        case 16: { bool _r = on_updatebutton_clicked();
+        case 6: on_cancelbutton_clicked(); break;
+        case 7: on_frebootbutton_clicked(); break;
+        case 8: on_fexitbutton_clicked(); break;
+        case 9: dlprogressupdate((*reinterpret_cast< int(*)>(_a[1])),(*reinterpret_cast< int(*)>(_a[2]))); break;
+        case 10: dlprogressupdate64((*reinterpret_cast< qint64(*)>(_a[1])),(*reinterpret_cast< qint64(*)>(_a[2]))); break;
+        case 11: cpprogressupdate64((*reinterpret_cast< qint64(*)>(_a[1])),(*reinterpret_cast< qint64(*)>(_a[2]))); break;
+        case 12: on_okbutton_clicked(); break;
+        case 13: { bool _r = on_updatebutton_clicked();
             if (_a[0]) *reinterpret_cast< bool*>(_a[0]) = _r; }  break;
         default: ;
         }
-        _id -= 17;
+        _id -= 14;
     }
     return _id;
 }

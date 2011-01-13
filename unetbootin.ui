@@ -44,7 +44,7 @@
          <string>Select from a list of supported distributions</string>
         </property>
         <property name="text">
-         <string>&amp;Distribution</string>
+         <string>On-Line Distribution</string>
         </property>
         <property name="checked">
          <bool>true</bool>
@@ -147,7 +147,7 @@
              <string>Specify a disk image file to load</string>
             </property>
             <property name="text">
-             <string>Disk&amp;image</string>
+             <string>Pre Downloaded</string>
             </property>
            </widget>
           </item>
@@ -179,8 +179,17 @@
           <layout class="QVBoxLayout" name="inputlayout">
            <item>
             <widget class="QLineEdit" name="FloppyPath">
+             <property name="enabled">
+              <bool>false</bool>
+             </property>
              <property name="toolTip">
-              <string>Specify a floppy/hard disk image, or CD image (ISO) file to load</string>
+              <string>Specify a CD image (ISO or ZIP) file to load</string>
+             </property>
+             <property name="inputMask">
+              <string/>
+             </property>
+             <property name="text">
+              <string/>
              </property>
             </widget>
            </item>

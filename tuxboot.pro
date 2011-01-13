@@ -2,8 +2,7 @@ TEMPLATE = app
 TARGET = tuxboot
 DEPENDPATH += .
 INCLUDEPATH += .
-CONFIG += release \
-    static
+CONFIG += release static
 HEADERS += unetbootin.h
 FORMS += unetbootin.ui
 SOURCES += main.cpp \

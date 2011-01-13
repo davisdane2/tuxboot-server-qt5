@@ -1,7 +1,7 @@
 /********************************************************************************
 ** Form generated from reading ui file 'unetbootin.ui'
 **
-** Created: Thu Dec 30 15:18:05 2010
+** Created: Thu Jan 13 15:07:33 2011
 **      by: Qt User Interface Compiler version 4.5.0
 **
 ** WARNING! All changes made in this file will be lost when recompiling ui file!
@@ -24,7 +24,6 @@
 #include <QtGui/QProgressBar>
 #include <QtGui/QPushButton>
 #include <QtGui/QRadioButton>
-#include <QtGui/QSpacerItem>
 #include <QtGui/QTextBrowser>
 #include <QtGui/QVBoxLayout>
 #include <QtGui/QWidget>
@@ -46,30 +45,17 @@ public:
     QVBoxLayout *radioLayout;
     QVBoxLayout *radioButtonLayout;
     QRadioButton *radioFloppy;
-    QRadioButton *radioManual;
-    QSpacerItem *verticalSpacer;
     QWidget *optionslayer;
     QHBoxLayout *horizontalLayout;
     QVBoxLayout *labelslayout;
     QComboBox *diskimagetypeselect;
-    QLabel *labelkernel;
-    QLabel *labeloption;
     QVBoxLayout *inputlayout;
     QLineEdit *FloppyPath;
-    QHBoxLayout *kernellayout;
-    QLineEdit *KernelPath;
-    QPushButton *KernelFileSelector;
-    QLabel *labelinitrd;
-    QLineEdit *InitrdPath;
-    QLineEdit *OptionEnter;
     QVBoxLayout *buttonslayout;
     QPushButton *FloppyFileSelector;
-    QPushButton *InitrdFileSelector;
-    QPushButton *CfgFileSelector;
     QHBoxLayout *drivelayout;
     QCheckBox *showalldrivescheckbox;
     QCheckBox *saveisocheckbox;
-    QCheckBox *formatdrivecheckbox;
     QHBoxLayout *targetlayout;
     QLabel *labeltype;
     QComboBox *typeselect;
@@ -182,18 +168,8 @@ public:
 
         radioButtonLayout->addWidget(radioFloppy);
 
-        radioManual = new QRadioButton(firstlayer);
-        radioManual->setObjectName(QString::fromUtf8("radioManual"));
-        radioManual->setMinimumSize(QSize(0, 30));
-
-        radioButtonLayout->addWidget(radioManual);
-
 
         radioLayout->addLayout(radioButtonLayout);
-
-        verticalSpacer = new QSpacerItem(20, 28, QSizePolicy::Minimum, QSizePolicy::Preferred);
-
-        radioLayout->addItem(verticalSpacer);
 
 
         gridLayout_2->addLayout(radioLayout, 2, 0, 1, 1);
@@ -211,23 +187,6 @@ public:
 
         labelslayout->addWidget(diskimagetypeselect);
 
-        labelkernel = new QLabel(optionslayer);
-        labelkernel->setObjectName(QString::fromUtf8("labelkernel"));
-        QSizePolicy sizePolicy4(QSizePolicy::Preferred, QSizePolicy::Preferred);
-        sizePolicy4.setHorizontalStretch(0);
-        sizePolicy4.setVerticalStretch(0);
-        sizePolicy4.setHeightForWidth(labelkernel->sizePolicy().hasHeightForWidth());
-        labelkernel->setSizePolicy(sizePolicy4);
-        labelkernel->setMinimumSize(QSize(50, 0));
-
-        labelslayout->addWidget(labelkernel);
-
-        labeloption = new QLabel(optionslayer);
-        labeloption->setObjectName(QString::fromUtf8("labeloption"));
-        labeloption->setMinimumSize(QSize(50, 0));
-
-        labelslayout->addWidget(labeloption);
-
 
         horizontalLayout->addLayout(labelslayout);
 
@@ -235,55 +194,9 @@ public:
         inputlayout->setObjectName(QString::fromUtf8("inputlayout"));
         FloppyPath = new QLineEdit(optionslayer);
         FloppyPath->setObjectName(QString::fromUtf8("FloppyPath"));
+        FloppyPath->setEnabled(false);
 
         inputlayout->addWidget(FloppyPath);
-
-        kernellayout = new QHBoxLayout();
-        kernellayout->setObjectName(QString::fromUtf8("kernellayout"));
-        KernelPath = new QLineEdit(optionslayer);
-        KernelPath->setObjectName(QString::fromUtf8("KernelPath"));
-        QSizePolicy sizePolicy5(QSizePolicy::Expanding, QSizePolicy::Fixed);
-        sizePolicy5.setHorizontalStretch(0);
-        sizePolicy5.setVerticalStretch(0);
-        sizePolicy5.setHeightForWidth(KernelPath->sizePolicy().hasHeightForWidth());
-        KernelPath->setSizePolicy(sizePolicy5);
-
-        kernellayout->addWidget(KernelPath);
-
-        KernelFileSelector = new QPushButton(optionslayer);
-        KernelFileSelector->setObjectName(QString::fromUtf8("KernelFileSelector"));
-        QSizePolicy sizePolicy6(QSizePolicy::Fixed, QSizePolicy::Fixed);
-        sizePolicy6.setHorizontalStretch(25);
-        sizePolicy6.setVerticalStretch(25);
-        sizePolicy6.setHeightForWidth(KernelFileSelector->sizePolicy().hasHeightForWidth());
-        KernelFileSelector->setSizePolicy(sizePolicy6);
-        KernelFileSelector->setMinimumSize(QSize(25, 25));
-        KernelFileSelector->setAcceptDrops(false);
-
-        kernellayout->addWidget(KernelFileSelector);
-
-        labelinitrd = new QLabel(optionslayer);
-        labelinitrd->setObjectName(QString::fromUtf8("labelinitrd"));
-
-        kernellayout->addWidget(labelinitrd);
-
-        InitrdPath = new QLineEdit(optionslayer);
-        InitrdPath->setObjectName(QString::fromUtf8("InitrdPath"));
-        QSizePolicy sizePolicy7(QSizePolicy::Expanding, QSizePolicy::Fixed);
-        sizePolicy7.setHorizontalStretch(0);
-        sizePolicy7.setVerticalStretch(20);
-        sizePolicy7.setHeightForWidth(InitrdPath->sizePolicy().hasHeightForWidth());
-        InitrdPath->setSizePolicy(sizePolicy7);
-
-        kernellayout->addWidget(InitrdPath);
-
-
-        inputlayout->addLayout(kernellayout);
-
-        OptionEnter = new QLineEdit(optionslayer);
-        OptionEnter->setObjectName(QString::fromUtf8("OptionEnter"));
-
-        inputlayout->addWidget(OptionEnter);
 
 
         horizontalLayout->addLayout(inputlayout);
@@ -292,30 +205,15 @@ public:
         buttonslayout->setObjectName(QString::fromUtf8("buttonslayout"));
         FloppyFileSelector = new QPushButton(optionslayer);
         FloppyFileSelector->setObjectName(QString::fromUtf8("FloppyFileSelector"));
-        sizePolicy6.setHeightForWidth(FloppyFileSelector->sizePolicy().hasHeightForWidth());
-        FloppyFileSelector->setSizePolicy(sizePolicy6);
+        QSizePolicy sizePolicy4(QSizePolicy::Fixed, QSizePolicy::Fixed);
+        sizePolicy4.setHorizontalStretch(25);
+        sizePolicy4.setVerticalStretch(25);
+        sizePolicy4.setHeightForWidth(FloppyFileSelector->sizePolicy().hasHeightForWidth());
+        FloppyFileSelector->setSizePolicy(sizePolicy4);
         FloppyFileSelector->setMinimumSize(QSize(25, 25));
         FloppyFileSelector->setAcceptDrops(false);
 
         buttonslayout->addWidget(FloppyFileSelector);
-
-        InitrdFileSelector = new QPushButton(optionslayer);
-        InitrdFileSelector->setObjectName(QString::fromUtf8("InitrdFileSelector"));
-        sizePolicy6.setHeightForWidth(InitrdFileSelector->sizePolicy().hasHeightForWidth());
-        InitrdFileSelector->setSizePolicy(sizePolicy6);
-        InitrdFileSelector->setMinimumSize(QSize(25, 25));
-        InitrdFileSelector->setAcceptDrops(false);
-
-        buttonslayout->addWidget(InitrdFileSelector);
-
-        CfgFileSelector = new QPushButton(optionslayer);
-        CfgFileSelector->setObjectName(QString::fromUtf8("CfgFileSelector"));
-        sizePolicy6.setHeightForWidth(CfgFileSelector->sizePolicy().hasHeightForWidth());
-        CfgFileSelector->setSizePolicy(sizePolicy6);
-        CfgFileSelector->setMinimumSize(QSize(25, 25));
-        CfgFileSelector->setAcceptDrops(false);
-
-        buttonslayout->addWidget(CfgFileSelector);
 
 
         horizontalLayout->addLayout(buttonslayout);
@@ -334,11 +232,6 @@ public:
         saveisocheckbox->setObjectName(QString::fromUtf8("saveisocheckbox"));
 
         drivelayout->addWidget(saveisocheckbox);
-
-        formatdrivecheckbox = new QCheckBox(firstlayer);
-        formatdrivecheckbox->setObjectName(QString::fromUtf8("formatdrivecheckbox"));
-
-        drivelayout->addWidget(formatdrivecheckbox);
 
 
         gridLayout_2->addLayout(drivelayout, 3, 0, 1, 2);
@@ -460,11 +353,11 @@ public:
 
         tprogress = new QProgressBar(progresslayer);
         tprogress->setObjectName(QString::fromUtf8("tprogress"));
-        QSizePolicy sizePolicy8(QSizePolicy::Expanding, QSizePolicy::Preferred);
-        sizePolicy8.setHorizontalStretch(0);
-        sizePolicy8.setVerticalStretch(0);
-        sizePolicy8.setHeightForWidth(tprogress->sizePolicy().hasHeightForWidth());
-        tprogress->setSizePolicy(sizePolicy8);
+        QSizePolicy sizePolicy5(QSizePolicy::Expanding, QSizePolicy::Preferred);
+        sizePolicy5.setHorizontalStretch(0);
+        sizePolicy5.setVerticalStretch(0);
+        sizePolicy5.setHeightForWidth(tprogress->sizePolicy().hasHeightForWidth());
+        tprogress->setSizePolicy(sizePolicy5);
         tprogress->setMinimumSize(QSize(0, 20));
         tprogress->setValue(24);
 
@@ -507,9 +400,6 @@ public:
         gridLayout->addWidget(secondlayer, 0, 0, 2, 2);
 
 #ifndef QT_NO_SHORTCUT
-        labelkernel->setBuddy(KernelPath);
-        labeloption->setBuddy(OptionEnter);
-        labelinitrd->setBuddy(InitrdPath);
         labeltype->setBuddy(typeselect);
         labeldrive->setBuddy(driveselect);
 #endif // QT_NO_SHORTCUT
@@ -520,17 +410,9 @@ public:
         QWidget::setTabOrder(radioFloppy, diskimagetypeselect);
         QWidget::setTabOrder(diskimagetypeselect, FloppyPath);
         QWidget::setTabOrder(FloppyPath, FloppyFileSelector);
-        QWidget::setTabOrder(FloppyFileSelector, radioManual);
-        QWidget::setTabOrder(radioManual, KernelPath);
-        QWidget::setTabOrder(KernelPath, KernelFileSelector);
-        QWidget::setTabOrder(KernelFileSelector, InitrdPath);
-        QWidget::setTabOrder(InitrdPath, InitrdFileSelector);
-        QWidget::setTabOrder(InitrdFileSelector, OptionEnter);
-        QWidget::setTabOrder(OptionEnter, CfgFileSelector);
-        QWidget::setTabOrder(CfgFileSelector, showalldrivescheckbox);
+        QWidget::setTabOrder(FloppyFileSelector, showalldrivescheckbox);
         QWidget::setTabOrder(showalldrivescheckbox, saveisocheckbox);
-        QWidget::setTabOrder(saveisocheckbox, formatdrivecheckbox);
-        QWidget::setTabOrder(formatdrivecheckbox, typeselect);
+        QWidget::setTabOrder(saveisocheckbox, typeselect);
         QWidget::setTabOrder(typeselect, driveselect);
         QWidget::setTabOrder(driveselect, okbutton);
         QWidget::setTabOrder(okbutton, cancelbutton);
@@ -554,69 +436,33 @@ public:
 #ifndef QT_NO_TOOLTIP
         radioDistro->setToolTip(QApplication::translate("unetbootinui", "Select from a list of supported distributions", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
-        radioDistro->setText(QApplication::translate("unetbootinui", "&Distribution", 0, QApplication::UnicodeUTF8));
+        radioDistro->setText(QApplication::translate("unetbootinui", "On-Line Distribution", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         distroselect->setToolTip(QApplication::translate("unetbootinui", "Select from a list of supported distributions", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
 #ifndef QT_NO_TOOLTIP
         dverselect->setToolTip(QApplication::translate("unetbootinui", "Select the distribution version", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
-        updatebutton->setText(QApplication::translate("unetbootinui", "Update", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         updatebutton->setToolTip(QApplication::translate("unetbootinui", "Update distro version list", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
+        updatebutton->setText(QApplication::translate("unetbootinui", "Update", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         radioFloppy->setToolTip(QApplication::translate("unetbootinui", "Specify a disk image file to load", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
-        radioFloppy->setText(QApplication::translate("unetbootinui", "Disk&image", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        radioManual->setToolTip(QApplication::translate("unetbootinui", "Manually specify a kernel and initrd to load", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        radioManual->setText(QApplication::translate("unetbootinui", "&Custom", 0, QApplication::UnicodeUTF8));
+        radioFloppy->setText(QApplication::translate("unetbootinui", "Pre Downloaded", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         diskimagetypeselect->setToolTip(QApplication::translate("unetbootinui", "Select the disk image type", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
 #ifndef QT_NO_TOOLTIP
-        labelkernel->setToolTip(QApplication::translate("unetbootinui", "Specify a kernel file to load", 0, QApplication::UnicodeUTF8));
+        FloppyPath->setToolTip(QApplication::translate("unetbootinui", "Specify a CD image (ISO or ZIP) file to load", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
-        labelkernel->setText(QApplication::translate("unetbootinui", "&Kernel:", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        labeloption->setToolTip(QApplication::translate("unetbootinui", "Specify parameters and options to pass to the kernel", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        labeloption->setText(QApplication::translate("unetbootinui", "&Options:", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        FloppyPath->setToolTip(QApplication::translate("unetbootinui", "Specify a floppy/hard disk image, or CD image (ISO) file to load", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-#ifndef QT_NO_TOOLTIP
-        KernelPath->setToolTip(QApplication::translate("unetbootinui", "Specify a kernel file to load", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        KernelPath->setText(QString());
-#ifndef QT_NO_TOOLTIP
-        KernelFileSelector->setToolTip(QApplication::translate("unetbootinui", "Select kernel file", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        KernelFileSelector->setText(QApplication::translate("unetbootinui", "...", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        labelinitrd->setToolTip(QApplication::translate("unetbootinui", "Specify an initrd file to load", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        labelinitrd->setText(QApplication::translate("unetbootinui", "Init&rd:", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        InitrdPath->setToolTip(QApplication::translate("unetbootinui", "Specify an initrd file to load", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-#ifndef QT_NO_TOOLTIP
-        OptionEnter->setToolTip(QApplication::translate("unetbootinui", "Specify parameters and options to pass to the kernel", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
+        FloppyPath->setInputMask(QString());
+        FloppyPath->setText(QString());
 #ifndef QT_NO_TOOLTIP
         FloppyFileSelector->setToolTip(QApplication::translate("unetbootinui", "Select disk image file", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
         FloppyFileSelector->setText(QApplication::translate("unetbootinui", "...", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        InitrdFileSelector->setToolTip(QApplication::translate("unetbootinui", "Select initrd file", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        InitrdFileSelector->setText(QApplication::translate("unetbootinui", "...", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        CfgFileSelector->setToolTip(QApplication::translate("unetbootinui", "Select syslinux.cfg or isolinux.cfg file", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        CfgFileSelector->setText(QApplication::translate("unetbootinui", "...", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         showalldrivescheckbox->setToolTip(QApplication::translate("unetbootinui", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
 "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
@@ -629,14 +475,6 @@ public:
         saveisocheckbox->setToolTip(QApplication::translate("unetbootinui", "save iso file", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
         saveisocheckbox->setText(QApplication::translate("unetbootinui", "Save ISO file", 0, QApplication::UnicodeUTF8));
-#ifndef QT_NO_TOOLTIP
-        formatdrivecheckbox->setToolTip(QApplication::translate("unetbootinui", "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
-"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
-"p, li { white-space: pre-wrap; }\n"
-"</style></head><body style=\" font-family:'Sans Serif'; font-size:10pt; font-weight:400; font-style:normal;\">\n"
-"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">This <span style=\" font-weight:600;\">potentially dangerous</span> option will format the selected drive, wiping out all data on it. It shouldn't be necessary if you're using a standard USB drive.</p></body></html>", 0, QApplication::UnicodeUTF8));
-#endif // QT_NO_TOOLTIP
-        formatdrivecheckbox->setText(QApplication::translate("unetbootinui", "&Format Drive (Wipes Out Data)", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         labeltype->setToolTip(QApplication::translate("unetbootinui", "Select the installation target type", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
