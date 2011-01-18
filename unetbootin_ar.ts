@@ -246,12 +246,12 @@ Reboot now?</source>
         <translation type="obsolete">قرص فلوبي</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="240"/>
+        <location filename="distrolst.cpp" line="241"/>
         <source>Open Tux2Live Image File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="240"/>
+        <location filename="distrolst.cpp" line="241"/>
         <source>All Files (*.iso)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -268,38 +268,38 @@ Reboot now?</source>
     <name>unetbootin</name>
     <message>
         <location filename="unetbootin.cpp" line="187"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="265"/>
-        <location filename="unetbootin.cpp" line="309"/>
-        <location filename="unetbootin.cpp" line="403"/>
-        <location filename="unetbootin.cpp" line="495"/>
-        <location filename="unetbootin.cpp" line="3141"/>
-        <location filename="unetbootin.cpp" line="3169"/>
-        <location filename="unetbootin.cpp" line="3305"/>
-        <location filename="unetbootin.cpp" line="3796"/>
+        <location filename="unetbootin.cpp" line="266"/>
+        <location filename="unetbootin.cpp" line="267"/>
+        <location filename="unetbootin.cpp" line="311"/>
+        <location filename="unetbootin.cpp" line="405"/>
+        <location filename="unetbootin.cpp" line="497"/>
+        <location filename="unetbootin.cpp" line="3216"/>
+        <location filename="unetbootin.cpp" line="3244"/>
+        <location filename="unetbootin.cpp" line="3380"/>
+        <location filename="unetbootin.cpp" line="3871"/>
         <source>Hard Disk</source>
         <translation>القرص الصلب</translation>
     </message>
     <message>
         <location filename="unetbootin.cpp" line="188"/>
         <location filename="unetbootin.cpp" line="247"/>
-        <location filename="unetbootin.cpp" line="261"/>
-        <location filename="unetbootin.cpp" line="262"/>
-        <location filename="unetbootin.cpp" line="311"/>
-        <location filename="unetbootin.cpp" line="407"/>
-        <location filename="unetbootin.cpp" line="499"/>
-        <location filename="unetbootin.cpp" line="783"/>
-        <location filename="unetbootin.cpp" line="799"/>
-        <location filename="unetbootin.cpp" line="1023"/>
-        <location filename="unetbootin.cpp" line="1554"/>
-        <location filename="unetbootin.cpp" line="1612"/>
-        <location filename="unetbootin.cpp" line="1625"/>
-        <location filename="unetbootin.cpp" line="2457"/>
-        <location filename="unetbootin.cpp" line="2499"/>
-        <location filename="unetbootin.cpp" line="3141"/>
-        <location filename="unetbootin.cpp" line="3169"/>
-        <location filename="unetbootin.cpp" line="3310"/>
-        <location filename="unetbootin.cpp" line="3796"/>
+        <location filename="unetbootin.cpp" line="263"/>
+        <location filename="unetbootin.cpp" line="264"/>
+        <location filename="unetbootin.cpp" line="313"/>
+        <location filename="unetbootin.cpp" line="409"/>
+        <location filename="unetbootin.cpp" line="501"/>
+        <location filename="unetbootin.cpp" line="785"/>
+        <location filename="unetbootin.cpp" line="801"/>
+        <location filename="unetbootin.cpp" line="1024"/>
+        <location filename="unetbootin.cpp" line="1555"/>
+        <location filename="unetbootin.cpp" line="1613"/>
+        <location filename="unetbootin.cpp" line="1626"/>
+        <location filename="unetbootin.cpp" line="2458"/>
+        <location filename="unetbootin.cpp" line="2500"/>
+        <location filename="unetbootin.cpp" line="3216"/>
+        <location filename="unetbootin.cpp" line="3244"/>
+        <location filename="unetbootin.cpp" line="3385"/>
+        <location filename="unetbootin.cpp" line="3871"/>
         <source>USB Drive</source>
         <translation>مشغل USB</translation>
     </message>
@@ -307,18 +307,18 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="189"/>
         <location filename="unetbootin.cpp" line="211"/>
         <location filename="unetbootin.cpp" line="212"/>
-        <location filename="unetbootin.cpp" line="298"/>
-        <location filename="unetbootin.cpp" line="524"/>
+        <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
-        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="528"/>
+        <location filename="unetbootin.cpp" line="3292"/>
         <source>ISO</source>
         <translation>ملف ISO</translation>
     </message>
     <message>
         <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="531"/>
         <location filename="unetbootin.cpp" line="533"/>
-        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="535"/>
+        <location filename="unetbootin.cpp" line="3292"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -328,10 +328,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="204"/>
         <location filename="unetbootin.cpp" line="207"/>
         <location filename="unetbootin.cpp" line="208"/>
-        <location filename="unetbootin.cpp" line="303"/>
-        <location filename="unetbootin.cpp" line="538"/>
-        <location filename="unetbootin.cpp" line="539"/>
-        <location filename="unetbootin.cpp" line="3209"/>
+        <location filename="unetbootin.cpp" line="305"/>
+        <location filename="unetbootin.cpp" line="540"/>
+        <location filename="unetbootin.cpp" line="541"/>
+        <location filename="unetbootin.cpp" line="3284"/>
         <source>Floppy</source>
         <translation>قرص مرن</translation>
     </message>
@@ -342,21 +342,22 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="237"/>
         <location filename="unetbootin.cpp" line="243"/>
         <location filename="unetbootin.cpp" line="255"/>
+        <location filename="unetbootin.cpp" line="256"/>
         <source>either</source>
         <translation>احد الامرين</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="520"/>
+        <location filename="unetbootin.cpp" line="522"/>
         <source>Open Disk Image File</source>
         <translation>إفتح ملف صورة القرص</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="520"/>
+        <location filename="unetbootin.cpp" line="522"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1633"/>
+        <location filename="unetbootin.cpp" line="1634"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -373,42 +374,42 @@ Reboot now?</source>
         <translation type="obsolete">إفتح ملف تهيئة محمل الإقلاع</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="787"/>
+        <location filename="unetbootin.cpp" line="789"/>
         <source>Insert a USB flash drive</source>
         <translation>أدخل ذاكرة فلاش يو إس بي</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="788"/>
+        <location filename="unetbootin.cpp" line="790"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>لم يتم العثور على ذاكرة فلاش يو إس بي. إذا قمت بإدخال ذاكرة يو إس بي فقم بمحاولة إعادة تهيئتها إلى نوع ملفات FAT32.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="803"/>
+        <location filename="unetbootin.cpp" line="805"/>
         <source>%1 not mounted</source>
         <translation>%1 لم يركب</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="804"/>
+        <location filename="unetbootin.cpp" line="806"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>يجب عليك أولاً تركيب ذاكرة اليو إس بي %1 في نقطة ركوب, مع العلم أن معظم التوزيعات تقوم بفعل ذالك ألياً بعد إزالة وإعادة إدخال ذاكرة اليو إس بي.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="819"/>
+        <location filename="unetbootin.cpp" line="821"/>
         <source>Select a distro</source>
         <translation>إختر توزيعة</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="820"/>
+        <location filename="unetbootin.cpp" line="822"/>
         <source>You must select a distribution to load.</source>
         <translation>يجب عليك إختيار توزيعة ليتم تحميلها</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="834"/>
+        <location filename="unetbootin.cpp" line="836"/>
         <source>Select a disk image file</source>
         <translation>إختر ملف صورة القرص</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="835"/>
+        <location filename="unetbootin.cpp" line="837"/>
         <source>You must select a disk image file to load.</source>
         <translation>يجب عليك إختيار ملف صورة القرص ليتم تحميلها</translation>
     </message>
@@ -421,12 +422,12 @@ Reboot now?</source>
         <translation type="obsolete">يجب عليك إختيار ملف نواة و/أو ملف قرص الذاكرة العشوائية المبدئي (initrd) ليتم تحميلها.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="849"/>
+        <location filename="unetbootin.cpp" line="851"/>
         <source>Diskimage file not found</source>
         <translation>لم يتم العثور على ملف صورة القرص</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="850"/>
+        <location filename="unetbootin.cpp" line="852"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>ملف صورة القرص %1 اللذي تم تحديده غير موجود.</translation>
     </message>
@@ -447,208 +448,218 @@ Reboot now?</source>
         <translation type="obsolete">ملف قرص الذاكرة المؤقته المبدئية (initrd) %1 اللذي تم تحديده غير موجود.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="864"/>
+        <location filename="unetbootin.cpp" line="866"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="865"/>
-        <source>Please Install p7zip-full first!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="unetbootin.cpp" line="969"/>
+        <location filename="unetbootin.cpp" line="970"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 موجود, هل تريد إستبداله؟</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="970"/>
+        <location filename="unetbootin.cpp" line="971"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>الملف %1 موجود مسبقاً. قم بالضغط على &apos;نعم للجميع&apos; لكي يتم الكتابة فوقه ولكي لاتسئل عن مثله مرة أخرى, أو إضغط على &apos;نعم&apos; للكتابة فوق الملفات بصورة فردية, أو إضغط على &apos;لا&apos; إذا اردت الإحتفاظ بنسخة الملف الموجودة. وأما إذا كنت مرتاباً في ماتختار فقم بالضغط على &apos;نعم للجميع&apos;.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="996"/>
+        <location filename="unetbootin.cpp" line="997"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>نفذت مساحة %1، أجهِض التثبيت؟</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="997"/>
+        <location filename="unetbootin.cpp" line="998"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>نفذت مساحة دليل %1. أضغط &apos;نعم&apos; لإجهاض التثبيت، &apos;لا&apos; لتجاهل هذا الخطأ ومحاولة متابعة التثبيت، و &apos;لا للجميع&apos; لتجاهل جميع اخطأ المساحات النافذة.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1091"/>
+        <location filename="unetbootin.cpp" line="1092"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1132"/>
+        <location filename="unetbootin.cpp" line="1133"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1138"/>
+        <location filename="unetbootin.cpp" line="1139"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1179"/>
+        <location filename="unetbootin.cpp" line="1180"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1185"/>
-        <location filename="unetbootin.cpp" line="1245"/>
+        <location filename="unetbootin.cpp" line="1186"/>
+        <location filename="unetbootin.cpp" line="1246"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1460"/>
-        <location filename="unetbootin.cpp" line="1486"/>
+        <location filename="unetbootin.cpp" line="1461"/>
+        <location filename="unetbootin.cpp" line="1487"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;يتم إستخراج ملف الأي إس أو المضغوط:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1633"/>
+        <location filename="unetbootin.cpp" line="1634"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1733"/>
+        <location filename="unetbootin.cpp" line="1734"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1736"/>
+        <location filename="unetbootin.cpp" line="1737"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2551"/>
+        <location filename="unetbootin.cpp" line="2561"/>
+        <source>MD5 Checksum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="2562"/>
+        <source>md5 check error: %1 Faile! </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="2616"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3618"/>
+        <location filename="unetbootin.cpp" line="3693"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3621"/>
+        <location filename="unetbootin.cpp" line="3696"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1774"/>
+        <location filename="unetbootin.cpp" line="1775"/>
         <source>Extracting files, please wait...</source>
         <translation>يتم إستخراج الملفات, انتظر من فضلك...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1775"/>
+        <location filename="unetbootin.cpp" line="1776"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;الارشيف:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1776"/>
+        <location filename="unetbootin.cpp" line="1777"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;المصدر:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1777"/>
+        <location filename="unetbootin.cpp" line="1778"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;الوجهة:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="unetbootin.cpp" line="1779"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;تم إستخراج:&lt;/b&gt; 0 من ملفات %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1781"/>
+        <location filename="unetbootin.cpp" line="1782"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;المصدر:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="unetbootin.cpp" line="1783"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;الوجهة:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1783"/>
+        <location filename="unetbootin.cpp" line="1784"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;إستخراج:&lt;/b&gt; %1 من ملفات %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2441"/>
+        <location filename="unetbootin.cpp" line="2442"/>
         <source>Downloading files, please wait...</source>
         <translation>يتم تنزيل الملفات, إنتظر من فضلك...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1734"/>
-        <location filename="unetbootin.cpp" line="2442"/>
+        <location filename="unetbootin.cpp" line="1735"/>
+        <location filename="unetbootin.cpp" line="2443"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;المصدر:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1735"/>
-        <location filename="unetbootin.cpp" line="2443"/>
+        <location filename="unetbootin.cpp" line="867"/>
+        <source>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="1736"/>
+        <location filename="unetbootin.cpp" line="2444"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;الوجهة:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2444"/>
+        <location filename="unetbootin.cpp" line="2445"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;تم تنزيل:&lt;/b&gt; 0 بايت</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2521"/>
-        <location filename="unetbootin.cpp" line="2536"/>
+        <location filename="unetbootin.cpp" line="2586"/>
+        <location filename="unetbootin.cpp" line="2601"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;تمّ تحميل:&lt;/b&gt; %1 من %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2627"/>
+        <location filename="unetbootin.cpp" line="2692"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>يتم البحث في &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2631"/>
+        <location filename="unetbootin.cpp" line="2696"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 تطابق في &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2816"/>
+        <location filename="unetbootin.cpp" line="2881"/>
         <source>%1 not found</source>
         <translation>لم يتم العثور %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2817"/>
+        <location filename="unetbootin.cpp" line="2882"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>لم يتم العثور على %1. و ﻷنه مطلوب من إجل وضعية تنصيب %2 قم بتنصيب حزمة &quot;%3&quot; أو مايكافئها في توزيعتك.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3116"/>
+        <location filename="unetbootin.cpp" line="3191"/>
         <source>(Current)</source>
         <translation>(حالي)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3117"/>
+        <location filename="unetbootin.cpp" line="3192"/>
         <source>(Done)</source>
         <translation>(أنتهى)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3385"/>
+        <location filename="unetbootin.cpp" line="3460"/>
         <source>Configuring grub2 on %1</source>
         <translation>يضبط جرب ٢ في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3397"/>
+        <location filename="unetbootin.cpp" line="3472"/>
         <source>Configuring grldr on %1</source>
         <translation>يضبط grldr في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3425"/>
+        <location filename="unetbootin.cpp" line="3500"/>
         <source>Configuring grub on %1</source>
         <translation>يضبط جرب في %1</translation>
     </message>
@@ -657,18 +668,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">يثبت syslinux في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3655"/>
+        <location filename="unetbootin.cpp" line="3730"/>
         <source>Installing extlinux to %1</source>
         <translation>يثبت extlinux في %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3665"/>
+        <location filename="unetbootin.cpp" line="3740"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3779"/>
+        <location filename="unetbootin.cpp" line="3854"/>
         <source>Syncing filesystems</source>
         <translation>يزامن أنظمة الملفات</translation>
     </message>
@@ -677,7 +688,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">بعد إعادة التشغيل قم بإختيار </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3798"/>
+        <location filename="unetbootin.cpp" line="3873"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>بعد إعادة التشغيل قم بإختيار خيار الإقلاع من ذاكرة اليو إس بي في قائمة الإقلاع الموجودة في نظام الادخال و الاخراج الأساسي (البيوس).%1
@@ -697,41 +708,41 @@ Reboot now?</source>
 *IMPORTANT* بعد إعادة تشغيل الجهاز قم بتجاهل أي رسالة خطأ قد تظهر لك وقم بإختيار خيار الرجوع إذا طُولبت بإدخال إسطوانة سي دي ثم اذهب إلى القائمة الرئيسية وختر خيار &apos;إبدأ التثبيت&apos; ثم أختر &apos;شبكي&apos; ليكون مصدر التثبيت و أختر &apos;HTTP&apos; ليكون البروتوكول ثم قم بكتابة &apos;mirrors.kernel.org&apos; عندما تطالب بالمزود و &apos;/centos/%1/os/%2&apos; عندما تسئل عن المجلد.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="291"/>
+        <location filename="distrolst.cpp" line="292"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="375"/>
+        <location filename="distrolst.cpp" line="376"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANT* بعد إعادة تشغيل الجهاز قم بتجاهل أي رسالة خطأ قد تظهر لك وقم بإختيار خيار الرجوع إذا طُولبت بإدخال إسطوانة سي دي ثم اذهب إلى القائمة الرئيسية وختر خيار &apos;إبدأ التثبيت&apos; ثم أختر &apos;شبكي&apos; ليكون مصدر التثبيت و أختر &apos;HTTP&apos; ليكون البروتوكول ثم قم بكتابة &apos;download.fedora.redhat.com&apos; عندما تطالب بالمزود و &apos;/pub/fedora/linux/development/%1/os&apos; عندما تسئل عن المجلد.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="381"/>
+        <location filename="distrolst.cpp" line="382"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANT* بعد إعادة تشغيل الجهاز قم بتجاهل أي رسالة خطأ قد تظهر لك وقم بإختيار خيار الرجوع إذا طُولبت بإدخال إسطوانة سي دي ثم اذهب إلى القائمة الرئيسية وختر خيار &apos;إبدأ التثبيت&apos; ثم أختر &apos;شبكي&apos; ليكون مصدر التثبيت و أختر &apos;HTTP&apos; ليكون البروتوكول ثم قم بكتابة &apos;download.fedora.redhat.com&apos; عندما تطالب بالمزود و &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; عندما تسئل عن المجلد.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="741"/>
+        <location filename="distrolst.cpp" line="742"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
 بعد إعادة تشغيل الجهاز قم بتجاهل أي رسالة خطأ قد تظهر لك وقم بإختيار خيار الرجوع إذا طُولبت بإدخال إسطوانة سي دي ثم اذهب إلى القائمة الرئيسية وختر خيار &apos;إبدأ التثبيت&apos; ثم أختر &apos;شبكي&apos; ليكون مصدر التثبيت و أختر &apos;HTTP&apos; ليكون البروتوكول ثم قم بكتابة &apos;download.opensuse.org&apos; عندما تطالب بالمزود و &apos;/factory/repo/oss&apos; عندما تسئل عن المجلد.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="747"/>
+        <location filename="distrolst.cpp" line="748"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANT* بعد إعادة تشغيل الجهاز قم بتجاهل أي رسالة خطأ قد تظهر لك وقم بإختيار خيار الرجوع إذا طُولبت بإدخال إسطوانة سي دي ثم اذهب إلى القائمة الرئيسية وختر خيار &apos;إبدأ التثبيت&apos; ثم أختر &apos;شبكي&apos; ليكون مصدر التثبيت و أختر &apos;HTTP&apos; ليكون البروتوكول ثم قم بكتابة &apos;download.opensuse.org&apos; عندما تطالب بالمزود و &apos;/distribution/%1/repo/oss&apos; عندما تسئل عن المجلد.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="815"/>
+        <location filename="unetbootin.cpp" line="817"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -910,34 +921,48 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrover.cpp" line="45"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_stable&quot;&gt;Clonezilla Live Stable at SourceForge&lt;/a&gt;</source>
+        <oldsource>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="51"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="53"/>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_testing&quot;&gt;Clonezilla Live Testing at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="57"/>
-        <location filename="distrover.cpp" line="63"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="61"/>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative&quot;&gt;Clonezilla Live Alternative at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="distrover.cpp" line="69"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.</source>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative_testing&quot;&gt;Clonezilla Live Alternative Testing at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="81"/>
-        <location filename="distrover.cpp" line="86"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="77"/>
+        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-stable/&quot;&gt;GParted Live Stable at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="92"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://tux2live.org/&quot;&gt;http://tux2live.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it&apos;s easy to customize and configure.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Please click &quot;ok&quot; to select the iso file that you created via tux2live in file browser.&lt;br/&gt;</source>
+        <location filename="distrover.cpp" line="84"/>
+        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-testing/&quot;&gt;GParted Live Testing at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="91"/>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="98"/>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="106"/>
+        <source>&lt;img src=&quot;:/tux2live.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://tux2live.org/&quot;&gt;http://tux2live.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it&apos;s easy to customize and configure.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Please click &quot;ok&quot; to select the iso file that you created via tux2live in file browser.&lt;br/&gt;</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -957,8 +982,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="unetbootin.ui" line="47"/>
-        <source>&amp;OnLine Distribution</source>
-        <oldsource>&amp;Distribution</oldsource>
+        <source>On-Line Distribution</source>
+        <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -978,8 +1003,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="unetbootin.ui" line="150"/>
-        <source>Pre-Downloaded Disk&amp;image</source>
-        <oldsource>Disk&amp;image</oldsource>
+        <source>Pre Downloaded</source>
+        <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -987,12 +1012,12 @@ Reboot now?</source>
         <translation type="obsolete">حدد النواة وملف قرص الذاكرة المؤقته المبدئية (initrd) يديوياً ليتم تحميلهما</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="240"/>
+        <location filename="unetbootin.ui" line="249"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="243"/>
+        <location filename="unetbootin.ui" line="252"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1009,74 +1034,74 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;سيقوم خيار &lt;span style=&quot; font-weight:600;&quot;&gt;تنطوي على خطر&lt;/span&gt; بإعادة تهيئة السواقة المختارة ومحو كافة البيانات الموجودة فيها. لايوجد حاجة إلى هذا الخيار إذا كنت تستخدم ذاكرة اليو إس بي العادية.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="306"/>
+        <location filename="unetbootin.ui" line="315"/>
         <source>OK</source>
         <translation>موافق</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="309"/>
+        <location filename="unetbootin.ui" line="318"/>
         <source>Return</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="316"/>
+        <location filename="unetbootin.ui" line="325"/>
         <source>Cancel</source>
         <translation>إلغاء</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="319"/>
+        <location filename="unetbootin.ui" line="328"/>
         <source>Esc</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="364"/>
+        <location filename="unetbootin.ui" line="373"/>
         <source>Reboot Now</source>
         <translation>أعد التشغيل الأن</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="371"/>
+        <location filename="unetbootin.ui" line="380"/>
         <source>Exit</source>
         <translation>إخرج</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="463"/>
+        <location filename="unetbootin.ui" line="472"/>
         <source>1. Downloading Files</source>
         <translation>١. تنزيل الملفات</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="470"/>
+        <location filename="unetbootin.ui" line="479"/>
         <source>2. Extracting and Copying Files</source>
         <translation>٢. إستخراج ونسخ الملفات</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="477"/>
+        <location filename="unetbootin.ui" line="486"/>
         <source>3. Installing Bootloader</source>
         <translation>٣. تنصيب محمل الإقلاع</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="484"/>
+        <location filename="unetbootin.ui" line="493"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>٤. إكتملت عملية التنصيب, إعادة التشغيل</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="280"/>
-        <location filename="unetbootin.ui" line="299"/>
+        <location filename="unetbootin.ui" line="289"/>
+        <location filename="unetbootin.ui" line="308"/>
         <source>Select the target drive to install to</source>
         <translation>إختر السواقة الهدف ليتم التنصيب عليها</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="283"/>
+        <location filename="unetbootin.ui" line="292"/>
         <source>Dri&amp;ve:</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="254"/>
-        <location filename="unetbootin.ui" line="273"/>
+        <location filename="unetbootin.ui" line="263"/>
+        <location filename="unetbootin.ui" line="282"/>
         <source>Select the installation target type</source>
         <translation>إختر نوع هدف التنصيب</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="257"/>
+        <location filename="unetbootin.ui" line="266"/>
         <source>&amp;Type:</source>
         <translation></translation>
     </message>
@@ -1086,12 +1111,17 @@ p, li { white-space: pre-wrap; }
         <translation>إختر نسخة التوزيعة</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="209"/>
+        <location filename="unetbootin.ui" line="186"/>
+        <source>Specify a CD image (ISO or ZIP) file to load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>إختر ملف صورة القرص</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="212"/>
+        <location filename="unetbootin.ui" line="221"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -1101,9 +1131,8 @@ p, li { white-space: pre-wrap; }
         <translation>إختر نوع صورة القرص</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="183"/>
         <source>Specify a floppy/hard disk image, or CD image (ISO) file to load</source>
-        <translation>حدد صورة قرص فلوبي أو صلب أو صورة قرص إسطوانة سي دي (أي إس أو) ليتم تحميلها</translation>
+        <translation type="obsolete">حدد صورة قرص فلوبي أو صلب أو صورة قرص إسطوانة سي دي (أي إس أو) ليتم تحميلها</translation>
     </message>
     <message>
         <source>Specify a kernel file to load</source>
@@ -1130,7 +1159,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">حدد القيم والخيارات لجتياز النواة</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="226"/>
+        <location filename="unetbootin.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1143,7 +1172,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;سيقوم خيار &lt;span style=&quot; font-weight:600;&quot;&gt;منطوي على خطر&lt;/span&gt; بعرض كافة السواقات في الصندوق المنسدل المعنون بعنوان &quot;سواقات&quot;. قم بتفعيل هذا الخيار فقط إذا كنت على علم بما تفعل, لان إستخدام هذا الخيار قد يؤدي إلى فشل عملية التنصيب أو مشكلات في عملية إقلاع النظام.</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="233"/>
+        <location filename="unetbootin.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation></translation>
     </message>

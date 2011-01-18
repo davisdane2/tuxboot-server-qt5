@@ -219,6 +219,7 @@ if (nameDistro == "CentOS")
 if (nameDistro.startsWith("clonezilla_live"))
 {
 	downloadfile(QString("http://prdownloads.sourceforge.net/clonezilla/clonezilla-live-%1.iso").arg(relname), isotmpf);
+	checkisofile(QString("http://free.nchc.org.tw/clonezilla-live/stable/MD5SUMS"), isotmpf, QString("clonezilla-live-%1.iso").arg(relname));
 	extractiso(isotmpf, targetPath);
 }
 

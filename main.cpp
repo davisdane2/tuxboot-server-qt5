@@ -345,10 +345,10 @@ int main(int argc, char **argv)
 	}
 	#endif
 	#ifdef Q_OS_WIN32
-	QSettings chkinst("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UNetbootin", QSettings::NativeFormat);
+	QSettings chkinst("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Tuxboot\\Tuxboot", QSettings::NativeFormat);
 	#endif
 	#ifdef Q_OS_UNIX
-	QSettings chkinst(QSettings::SystemScope, "UNetbootin");
+	QSettings chkinst(QSettings::SystemScope, "Tuxboot");
 	#endif
 	if (chkinst.contains("Location"))
 	{

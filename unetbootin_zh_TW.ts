@@ -135,12 +135,12 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">&lt;b&gt;首頁：&lt;/b&gt; &lt;a href=&quot;http://www.kubuntu.org/&quot;&gt;http://www.kubuntu.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;簡介：&lt;/b&gt; Kubuntu is an official Ubuntu derivative featuring the KDE desktop.&lt;br/&gt;&lt;b&gt;安裝說明：&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The NetInstall version allows for installation over FTP, and can install Xubuntu and other official Ubuntu derivatives.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="240"/>
+        <location filename="distrolst.cpp" line="241"/>
         <source>Open Tux2Live Image File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="240"/>
+        <location filename="distrolst.cpp" line="241"/>
         <source>All Files (*.iso)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -157,38 +157,38 @@ X-Generator: Launchpad (build Unknown)
     <name>unetbootin</name>
     <message>
         <location filename="unetbootin.cpp" line="187"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="265"/>
-        <location filename="unetbootin.cpp" line="309"/>
-        <location filename="unetbootin.cpp" line="403"/>
-        <location filename="unetbootin.cpp" line="495"/>
-        <location filename="unetbootin.cpp" line="3141"/>
-        <location filename="unetbootin.cpp" line="3169"/>
-        <location filename="unetbootin.cpp" line="3305"/>
-        <location filename="unetbootin.cpp" line="3796"/>
+        <location filename="unetbootin.cpp" line="266"/>
+        <location filename="unetbootin.cpp" line="267"/>
+        <location filename="unetbootin.cpp" line="311"/>
+        <location filename="unetbootin.cpp" line="405"/>
+        <location filename="unetbootin.cpp" line="497"/>
+        <location filename="unetbootin.cpp" line="3216"/>
+        <location filename="unetbootin.cpp" line="3244"/>
+        <location filename="unetbootin.cpp" line="3380"/>
+        <location filename="unetbootin.cpp" line="3871"/>
         <source>Hard Disk</source>
         <translation>硬碟</translation>
     </message>
     <message>
         <location filename="unetbootin.cpp" line="188"/>
         <location filename="unetbootin.cpp" line="247"/>
-        <location filename="unetbootin.cpp" line="261"/>
-        <location filename="unetbootin.cpp" line="262"/>
-        <location filename="unetbootin.cpp" line="311"/>
-        <location filename="unetbootin.cpp" line="407"/>
-        <location filename="unetbootin.cpp" line="499"/>
-        <location filename="unetbootin.cpp" line="783"/>
-        <location filename="unetbootin.cpp" line="799"/>
-        <location filename="unetbootin.cpp" line="1023"/>
-        <location filename="unetbootin.cpp" line="1554"/>
-        <location filename="unetbootin.cpp" line="1612"/>
-        <location filename="unetbootin.cpp" line="1625"/>
-        <location filename="unetbootin.cpp" line="2457"/>
-        <location filename="unetbootin.cpp" line="2499"/>
-        <location filename="unetbootin.cpp" line="3141"/>
-        <location filename="unetbootin.cpp" line="3169"/>
-        <location filename="unetbootin.cpp" line="3310"/>
-        <location filename="unetbootin.cpp" line="3796"/>
+        <location filename="unetbootin.cpp" line="263"/>
+        <location filename="unetbootin.cpp" line="264"/>
+        <location filename="unetbootin.cpp" line="313"/>
+        <location filename="unetbootin.cpp" line="409"/>
+        <location filename="unetbootin.cpp" line="501"/>
+        <location filename="unetbootin.cpp" line="785"/>
+        <location filename="unetbootin.cpp" line="801"/>
+        <location filename="unetbootin.cpp" line="1024"/>
+        <location filename="unetbootin.cpp" line="1555"/>
+        <location filename="unetbootin.cpp" line="1613"/>
+        <location filename="unetbootin.cpp" line="1626"/>
+        <location filename="unetbootin.cpp" line="2458"/>
+        <location filename="unetbootin.cpp" line="2500"/>
+        <location filename="unetbootin.cpp" line="3216"/>
+        <location filename="unetbootin.cpp" line="3244"/>
+        <location filename="unetbootin.cpp" line="3385"/>
+        <location filename="unetbootin.cpp" line="3871"/>
         <source>USB Drive</source>
         <translation>USB 磁碟機</translation>
     </message>
@@ -196,10 +196,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="189"/>
         <location filename="unetbootin.cpp" line="211"/>
         <location filename="unetbootin.cpp" line="212"/>
-        <location filename="unetbootin.cpp" line="298"/>
-        <location filename="unetbootin.cpp" line="524"/>
+        <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
-        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="528"/>
+        <location filename="unetbootin.cpp" line="3292"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -209,10 +209,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="204"/>
         <location filename="unetbootin.cpp" line="207"/>
         <location filename="unetbootin.cpp" line="208"/>
-        <location filename="unetbootin.cpp" line="303"/>
-        <location filename="unetbootin.cpp" line="538"/>
-        <location filename="unetbootin.cpp" line="539"/>
-        <location filename="unetbootin.cpp" line="3209"/>
+        <location filename="unetbootin.cpp" line="305"/>
+        <location filename="unetbootin.cpp" line="540"/>
+        <location filename="unetbootin.cpp" line="541"/>
+        <location filename="unetbootin.cpp" line="3284"/>
         <source>Floppy</source>
         <translation>磁片</translation>
     </message>
@@ -223,16 +223,17 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="237"/>
         <location filename="unetbootin.cpp" line="243"/>
         <location filename="unetbootin.cpp" line="255"/>
+        <location filename="unetbootin.cpp" line="256"/>
         <source>either</source>
         <translation>或是</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="520"/>
+        <location filename="unetbootin.cpp" line="522"/>
         <source>Open Disk Image File</source>
         <translation>開啟映像檔</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1633"/>
+        <location filename="unetbootin.cpp" line="1634"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -258,42 +259,42 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">開始下載更新資訊  %1 </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="787"/>
+        <location filename="unetbootin.cpp" line="789"/>
         <source>Insert a USB flash drive</source>
         <translation>插入 USB 隨身碟</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="788"/>
+        <location filename="unetbootin.cpp" line="790"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>找不到 USB 隨身碟。如果已經插入，試著格式化成 FAT32 檔案系統。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="803"/>
+        <location filename="unetbootin.cpp" line="805"/>
         <source>%1 not mounted</source>
         <translation>%1 尚未掛載</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="804"/>
+        <location filename="unetbootin.cpp" line="806"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>你必須先將 USB 隨身碟 %1 掛載起來。大部分的系統會在你移除並重新插入 USB 隨身碟後自動掛載。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="819"/>
+        <location filename="unetbootin.cpp" line="821"/>
         <source>Select a distro</source>
         <translation>選擇一個發行套件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="820"/>
+        <location filename="unetbootin.cpp" line="822"/>
         <source>You must select a distribution to load.</source>
         <translation>你必須選擇一個發行套件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="834"/>
+        <location filename="unetbootin.cpp" line="836"/>
         <source>Select a disk image file</source>
         <translation>選擇一個映像檔</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="835"/>
+        <location filename="unetbootin.cpp" line="837"/>
         <source>You must select a disk image file to load.</source>
         <translation>你必須選擇一個映像檔</translation>
     </message>
@@ -306,12 +307,12 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">你必須選擇一個核心或 initrd 檔案</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="849"/>
+        <location filename="unetbootin.cpp" line="851"/>
         <source>Diskimage file not found</source>
         <translation>找不到映像檔</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="850"/>
+        <location filename="unetbootin.cpp" line="852"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>指定的映像檔 %1 不存在。</translation>
     </message>
@@ -332,222 +333,232 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">指定的 initrd 檔案 %1 不存在。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="864"/>
+        <location filename="unetbootin.cpp" line="866"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="865"/>
-        <source>Please Install p7zip-full first!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="unetbootin.cpp" line="969"/>
+        <location filename="unetbootin.cpp" line="970"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 已經存在，要覆寫嗎？</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="970"/>
+        <location filename="unetbootin.cpp" line="971"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>檔案 %1 已存在。請按下 &quot;全部皆是&quot; 以覆蓋該當案，並在之後再也不提示，或按下 &quot;是&quot; 只覆蓋這個檔案，或是 &quot;否&quot; 以保留目前的版本。如果你不知道怎麼做，請按 &quot;全部皆是&quot;。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="996"/>
+        <location filename="unetbootin.cpp" line="997"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 磁碟空間不足，是否要放棄安裝？</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="997"/>
+        <location filename="unetbootin.cpp" line="998"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>資料夾 %1 已經滿了。請按 &quot;是&quot; 以中止安裝，&quot;否&quot; 以跳過這個錯誤並嘗試繼續安裝過程，或按下 &quot;全部皆否&quot; 以忽略所有空間不族的訊息。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1091"/>
+        <location filename="unetbootin.cpp" line="1092"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1132"/>
+        <location filename="unetbootin.cpp" line="1133"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1138"/>
+        <location filename="unetbootin.cpp" line="1139"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1179"/>
+        <location filename="unetbootin.cpp" line="1180"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1185"/>
-        <location filename="unetbootin.cpp" line="1245"/>
+        <location filename="unetbootin.cpp" line="1186"/>
+        <location filename="unetbootin.cpp" line="1246"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1460"/>
-        <location filename="unetbootin.cpp" line="1486"/>
+        <location filename="unetbootin.cpp" line="1461"/>
+        <location filename="unetbootin.cpp" line="1487"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;自映象檔提取：&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1633"/>
+        <location filename="unetbootin.cpp" line="1634"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1733"/>
+        <location filename="unetbootin.cpp" line="1734"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1736"/>
+        <location filename="unetbootin.cpp" line="1737"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2551"/>
+        <location filename="unetbootin.cpp" line="2561"/>
+        <source>MD5 Checksum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="2562"/>
+        <source>md5 check error: %1 Faile! </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="2616"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3618"/>
+        <location filename="unetbootin.cpp" line="3693"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3621"/>
+        <location filename="unetbootin.cpp" line="3696"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1774"/>
+        <location filename="unetbootin.cpp" line="1775"/>
         <source>Extracting files, please wait...</source>
         <translation>提取檔案中，請稍後...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1775"/>
+        <location filename="unetbootin.cpp" line="1776"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archive:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1776"/>
+        <location filename="unetbootin.cpp" line="1777"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;來源：&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1777"/>
+        <location filename="unetbootin.cpp" line="1778"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;目的地：&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="unetbootin.cpp" line="1779"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;已提取：&lt;/b&gt; 0 of %1 檔案</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1781"/>
+        <location filename="unetbootin.cpp" line="1782"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;來源：&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="unetbootin.cpp" line="1783"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;目的地：&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1783"/>
+        <location filename="unetbootin.cpp" line="1784"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;已提取：&lt;/b&gt; %1 of %2 files</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2441"/>
+        <location filename="unetbootin.cpp" line="2442"/>
         <source>Downloading files, please wait...</source>
         <translation>檔案下載中，請稍後...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1734"/>
-        <location filename="unetbootin.cpp" line="2442"/>
+        <location filename="unetbootin.cpp" line="1735"/>
+        <location filename="unetbootin.cpp" line="2443"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;來源：&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="531"/>
         <location filename="unetbootin.cpp" line="533"/>
-        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="535"/>
+        <location filename="unetbootin.cpp" line="3292"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="520"/>
+        <location filename="unetbootin.cpp" line="522"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1735"/>
-        <location filename="unetbootin.cpp" line="2443"/>
+        <location filename="unetbootin.cpp" line="867"/>
+        <source>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.cpp" line="1736"/>
+        <location filename="unetbootin.cpp" line="2444"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;目的地：&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2444"/>
+        <location filename="unetbootin.cpp" line="2445"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;已下載：&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2521"/>
-        <location filename="unetbootin.cpp" line="2536"/>
+        <location filename="unetbootin.cpp" line="2586"/>
+        <location filename="unetbootin.cpp" line="2601"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;已下載：&lt;/b&gt; %1 of %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2627"/>
+        <location filename="unetbootin.cpp" line="2692"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>正在搜尋 &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2631"/>
+        <location filename="unetbootin.cpp" line="2696"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 個符合於 &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2816"/>
+        <location filename="unetbootin.cpp" line="2881"/>
         <source>%1 not found</source>
         <translation>找不到 %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2817"/>
+        <location filename="unetbootin.cpp" line="2882"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>找不到 %1。%2 安裝模式必須要使用它。
 請安裝 &quot;%3&quot; 軟體包或是您的發行版當中的類似程式。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3116"/>
+        <location filename="unetbootin.cpp" line="3191"/>
         <source>(Current)</source>
         <translation>(執行中)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3117"/>
+        <location filename="unetbootin.cpp" line="3192"/>
         <source>(Done)</source>
         <translation>(完成)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3385"/>
+        <location filename="unetbootin.cpp" line="3460"/>
         <source>Configuring grub2 on %1</source>
         <translation>正在設定 %1 上的 grub2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3397"/>
+        <location filename="unetbootin.cpp" line="3472"/>
         <source>Configuring grldr on %1</source>
         <translation>正在設定 %1 上的 grldr</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3425"/>
+        <location filename="unetbootin.cpp" line="3500"/>
         <source>Configuring grub on %1</source>
         <translation>正在設定 %1 上的 grub</translation>
     </message>
@@ -556,18 +567,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">安裝 syslinux 至 %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3655"/>
+        <location filename="unetbootin.cpp" line="3730"/>
         <source>Installing extlinux to %1</source>
         <translation>安裝 extlinux 至 %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3665"/>
+        <location filename="unetbootin.cpp" line="3740"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3779"/>
+        <location filename="unetbootin.cpp" line="3854"/>
         <source>Syncing filesystems</source>
         <translation>正在同步檔案系統</translation>
     </message>
@@ -576,7 +587,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">重開機後，請選擇 </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3798"/>
+        <location filename="unetbootin.cpp" line="3873"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>重開機後，請選擇 BIOS 開機選單當中的 USB 開機選項。%1
@@ -597,42 +608,42 @@ Reboot now?</source>
 *重要*重新開機後，忽略任何錯誤訊息， 如有提示需要光碟則選擇『返回』，之後進入主選單，選擇『開始安裝』選項，選擇『網路』作為來源，選擇『HTTP』協定，伺服器的提示輸入『mirrors.kernel.org』, 資料夾則輸入『/centos/%1/os/%2』。</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="291"/>
+        <location filename="distrolst.cpp" line="292"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
         <translation type="unfinished">
 *重要* 在重開機之前，請把 Debian 的安裝映像檔放到您的硬碟或 USB 磁碟機根目錄。這些檔案可以從 cdimage.debian.org 取得</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="375"/>
+        <location filename="distrolst.cpp" line="376"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *重要*重新開機後，忽略任何錯誤訊息， 如有提示需要光碟則選擇『返回』，之後進入主選單，選擇『開始安裝』選項，選擇『網路』作為來源，選擇『HTTP』協定，伺服器的提示輸入『download.fedora.redhat.com』, 資料夾則輸入『/pub/fedora/linux/development/%1/os』。</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="381"/>
+        <location filename="distrolst.cpp" line="382"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *重要*重新開機後，忽略任何錯誤訊息， 如有提示需要光碟則選擇『返回』，之後進入主選單，選擇『開始安裝』選項，選擇『網路』作為來源，選擇『HTTP』協定，伺服器的提示輸入『download.fedora.redhat.com』, 資料夾則輸入『/pub/fedora/linux/releases/%1/Fedora/%2/os』。</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="741"/>
+        <location filename="distrolst.cpp" line="742"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *重要*重新開機後，忽略任何錯誤訊息， 如有提示需要光碟則選擇『返回』，之後進入主選單，選擇『開始安裝』選項，選擇『網路』作為來源，選擇『HTTP』協定，伺服器的提示輸入『download.opensuse.org』, 資料夾則輸入『/factory/repo/oss』。</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="747"/>
+        <location filename="distrolst.cpp" line="748"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *重要*重新開機後，忽略任何錯誤訊息， 如有提示需要光碟則選擇『返回』，之後進入主選單，選擇『開始安裝』選項，選擇『網路』作為來源，選擇『HTTP』協定，伺服器的提示輸入『download.opensuse.org』, 資料夾則輸入『/distribution/%1/repo/oss』。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="815"/>
+        <location filename="unetbootin.cpp" line="817"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -815,34 +826,48 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrover.cpp" line="45"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_stable&quot;&gt;Clonezilla Live Stable at SourceForge&lt;/a&gt;</source>
+        <oldsource>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="51"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="53"/>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_testing&quot;&gt;Clonezilla Live Testing at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="57"/>
-        <location filename="distrover.cpp" line="63"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="61"/>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative&quot;&gt;Clonezilla Live Alternative at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="distrover.cpp" line="69"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.</source>
+        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative_testing&quot;&gt;Clonezilla Live Alternative Testing at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="81"/>
-        <location filename="distrover.cpp" line="86"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.</source>
+        <location filename="distrover.cpp" line="77"/>
+        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-stable/&quot;&gt;GParted Live Stable at SourceForge&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrover.cpp" line="92"/>
-        <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://tux2live.org/&quot;&gt;http://tux2live.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it&apos;s easy to customize and configure.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Please click &quot;ok&quot; to select the iso file that you created via tux2live in file browser.&lt;br/&gt;</source>
+        <location filename="distrover.cpp" line="84"/>
+        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-testing/&quot;&gt;GParted Live Testing at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="91"/>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="98"/>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="distrover.cpp" line="106"/>
+        <source>&lt;img src=&quot;:/tux2live.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://tux2live.org/&quot;&gt;http://tux2live.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it&apos;s easy to customize and configure.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Please click &quot;ok&quot; to select the iso file that you created via tux2live in file browser.&lt;br/&gt;</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -862,8 +887,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="unetbootin.ui" line="47"/>
-        <source>&amp;OnLine Distribution</source>
-        <oldsource>&amp;Distribution</oldsource>
+        <source>On-Line Distribution</source>
+        <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished">發行版(&amp;D)</translation>
     </message>
     <message>
@@ -883,8 +908,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="unetbootin.ui" line="150"/>
-        <source>Pre-Downloaded Disk&amp;image</source>
-        <oldsource>Disk&amp;image</oldsource>
+        <source>Pre Downloaded</source>
+        <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -896,12 +921,12 @@ Reboot now?</source>
         <translation type="obsolete">自訂(&amp;C)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="240"/>
+        <location filename="unetbootin.ui" line="249"/>
         <source>save iso file</source>
         <translation>另存ISO檔</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="243"/>
+        <location filename="unetbootin.ui" line="252"/>
         <source>Save ISO file</source>
         <translation>另存ISO檔</translation>
     </message>
@@ -922,74 +947,74 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">格式化磁碟機(將會清除資料) (&amp;F)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="306"/>
+        <location filename="unetbootin.ui" line="315"/>
         <source>OK</source>
         <translation>確定</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="309"/>
+        <location filename="unetbootin.ui" line="318"/>
         <source>Return</source>
         <translation>返回</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="316"/>
+        <location filename="unetbootin.ui" line="325"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="319"/>
+        <location filename="unetbootin.ui" line="328"/>
         <source>Esc</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="364"/>
+        <location filename="unetbootin.ui" line="373"/>
         <source>Reboot Now</source>
         <translation>現在重新開機</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="371"/>
+        <location filename="unetbootin.ui" line="380"/>
         <source>Exit</source>
         <translation>結束</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="463"/>
+        <location filename="unetbootin.ui" line="472"/>
         <source>1. Downloading Files</source>
         <translation>1. 檔案下載中</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="470"/>
+        <location filename="unetbootin.ui" line="479"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. 提取並複製檔案</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="477"/>
+        <location filename="unetbootin.ui" line="486"/>
         <source>3. Installing Bootloader</source>
         <translation>3. 安裝 Bootloader</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="484"/>
+        <location filename="unetbootin.ui" line="493"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. 安裝完成，重新開機</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="280"/>
-        <location filename="unetbootin.ui" line="299"/>
+        <location filename="unetbootin.ui" line="289"/>
+        <location filename="unetbootin.ui" line="308"/>
         <source>Select the target drive to install to</source>
         <translation>選擇安裝目標磁碟區</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="283"/>
+        <location filename="unetbootin.ui" line="292"/>
         <source>Dri&amp;ve:</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="254"/>
-        <location filename="unetbootin.ui" line="273"/>
+        <location filename="unetbootin.ui" line="263"/>
+        <location filename="unetbootin.ui" line="282"/>
         <source>Select the installation target type</source>
         <translation>選擇安裝目標形式</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="257"/>
+        <location filename="unetbootin.ui" line="266"/>
         <source>&amp;Type:</source>
         <translation>類型(&amp;T)：</translation>
     </message>
@@ -999,12 +1024,17 @@ p, li { white-space: pre-wrap; }
         <translation>選擇版本</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="209"/>
+        <location filename="unetbootin.ui" line="186"/>
+        <source>Specify a CD image (ISO or ZIP) file to load</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>選擇映象檔</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="212"/>
+        <location filename="unetbootin.ui" line="221"/>
         <source>...</source>
         <translation>…</translation>
     </message>
@@ -1014,9 +1044,8 @@ p, li { white-space: pre-wrap; }
         <translation>選擇映像檔格式</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="183"/>
         <source>Specify a floppy/hard disk image, or CD image (ISO) file to load</source>
-        <translation>指定映像檔 (ISO)進行裝載</translation>
+        <translation type="obsolete">指定映像檔 (ISO)進行裝載</translation>
     </message>
     <message>
         <source>Specify a kernel file to load</source>
@@ -1043,7 +1072,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">指定進入kernel的參數與選項</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="226"/>
+        <location filename="unetbootin.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1056,7 +1085,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;這個&lt;span style=&quot; font-weight:600;&quot;&gt;有潛在危險性&lt;/span&gt;的選項將會在&quot;分割區&quot;下拉選單內顯示所有的磁區。請確定你知道你在幹什麼之後再啟用這個選項，若您使用了這個選項，安裝過程將有可能失敗，亦有可能造成系統開機問題。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="233"/>
+        <location filename="unetbootin.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>顯示全部磁碟機(使用時請小心) (&amp;A)</translation>
     </message>

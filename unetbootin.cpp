@@ -253,10 +253,12 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	#endif
 //	syslinuxcommand = locatecommand("syslinux", tr("USB Drive"), "syslinux");
 	sevzcommand = locatecommand("7z", tr("either"), "p7zip-full");
+	md5sumcommand = locatecommand("md5sum", tr("either"), "md5sum");
 	ubntmpf = "/tmp/";
 	#endif
 	#ifdef Q_OS_WIN32
 	ubntmpf = QDir::toNativeSeparators(QString("%1/").arg(QDir::tempPath()));
+	installmd5sum();
 	#endif
 	if (typeselect->findText(tr("USB Drive")) != -1)
 		typeselect->setCurrentIndex(typeselect->findText(tr("USB Drive")));
@@ -2506,6 +2508,69 @@ void unetbootin::downloadfile(QString fileurl, QString targetfile)
 	tprogress->setValue(0);
 }
 
+void unetbootin::checkisofile(QString md5url, QString targetisofile, QString isoname)
+{
+    QString md5code;
+    bool md5checkrest;
+    QString md5filename = randtmpfile::getrandfilename(ubntmpf, "md5");
+    downloadfile(md5url, md5filename);
+    QFile md5file(md5filename);
+    
+    #ifdef Q_OS_UNIX
+    QString md5commandout = callexternapp(md5sumcommand, QString("%1").arg(targetisofile));
+    QTextStream md5S(&md5commandout);
+    #endif
+
+    #ifdef Q_OS_WIN32
+
+    randtmpfile tmplsF(ubntmpf, "md5log");
+    QString testcmd = QString("dir");
+    QDir dir;
+    QString path = ubntmpf;
+    dir.setCurrent(path);
+    //callexternapp(getenv("COMSPEC"), QString("/k \"%2 > %3 \"").arg(testcmd).arg(QFileInfo(tmplsF).absoluteFilePath()));
+    callexternapp(getenv("COMSPEC"), QString("/c \"%1 %2 > %3\"").arg(QFileInfo(md5sumcommand).absoluteFilePath()).arg(QFileInfo(targetisofile).absoluteFilePath()).arg(QFileInfo(tmplsF).absoluteFilePath()));
+    tmplsF.open(QIODevice::ReadOnly | QIODevice::Text);
+    QTextStream md5S(&tmplsF);
+    #endif
+
+    QString tmpmd5;
+    while (!md5S.atEnd())
+    {
+	tmpmd5 = md5S.readLine();
+	if (tmpmd5.length() > 32){
+	    md5code = tmpmd5.left(32);
+	    md5code=QString("%1  %2").arg(md5code).arg(isoname);
+	    break;
+	}
+    }
+    md5file.open(QIODevice::ReadOnly|QIODevice::Text);
+    QString eachmd5;
+    while (!md5file.atEnd()){
+	eachmd5 = md5file.readLine();
+	if (eachmd5.contains(md5code)){
+	    md5checkrest = true;
+	    break;
+	}else{
+	    md5checkrest = false;
+	}
+    }
+    //if (md5checkrest == false){
+	QMessageBox mcheck;
+	mcheck.setIcon(QMessageBox::Warning);
+	mcheck.setWindowTitle(QString(tr("MD5 Checksum"))); 
+	mcheck.setText(QString(tr("md5 check error: %1 Faile! ").arg(md5code.left(32))));
+	mcheck.setStandardButtons(QMessageBox::Ignore | QMessageBox::Cancel);
+	switch (mcheck.exec())
+	{
+	    case QMessageBox::Ignore:
+		break;
+	    case QMessageBox::Cancel:
+		QApplication::quit();
+	}
+    //}
+}
+
 void unetbootin::dlprogressupdate(int dlbytes, int maxbytes)
 {
  QTime time = QTime::currentTime();
@@ -2920,6 +2985,16 @@ int unetbootin::getPartitionNumber(QString devicenode)
 #endif
 
 #ifdef Q_OS_WIN32
+
+void unetbootin::installmd5sum()
+{
+	if (QFile::exists(QString("%1md5sum.exe").arg(ubntmpf)))
+	{
+		rmFile(QString("%1md5sum.exe").arg(ubntmpf));
+	}
+	instIndvfl("md5sum.exe", QString("%1md5sum.exe").arg(ubntmpf));
+	md5sumcommand = QString("%1md5sum.exe").arg(ubntmpf);
+}
 
 void unetbootin::installsvzip()
 {

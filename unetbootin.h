@@ -200,6 +200,7 @@ public:
 	QString kernelLine, kernelParam, kernelLoc, kernelOpts, initrdLine, initrdLoc, initrdOpts;
 	QString slinitrdLine;
 	QString sevzcommand;
+	QString md5sumcommand;
 	QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > extraoptionsPL;
 	QMap<QString, QString> grub2vars;
 	#ifdef Q_OS_UNIX
@@ -247,6 +248,7 @@ public:
 	QString searchforgrub2includesfile(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes);
 	QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > searchforgrub2includesfileL(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes);
 	void downloadfile(QString fileurl, QString targetfile);
+	void checkisofile(QString md5url, QString targetisofile, QString isoname);
 	QString downloadpagecontents(QString pageurl);
 	QStringList lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize);
 	QStringList lstHttpDirFiles(QString ldfDirStringUrl);
@@ -277,6 +279,7 @@ public:
 	#endif
 	#ifdef Q_OS_WIN32
 	void installsvzip();
+	void installmd5sum();
 	void configsysEdit();
 	void bootiniEdit();
 	void vistabcdEdit();
