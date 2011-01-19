@@ -2515,6 +2515,9 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
     QString md5filename = randtmpfile::getrandfilename(ubntmpf, "md5");
     downloadfile(md5url, md5filename);
     QFile md5file(md5filename);
+    if(!md5checkbox->isChecked()){
+	return;
+    }
     
     #ifdef Q_OS_UNIX
     QString md5commandout = callexternapp(md5sumcommand, QString("%1").arg(targetisofile));
@@ -2528,7 +2531,6 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
     QDir dir;
     QString path = ubntmpf;
     dir.setCurrent(path);
-    //callexternapp(getenv("COMSPEC"), QString("/k \"%2 > %3 \"").arg(testcmd).arg(QFileInfo(tmplsF).absoluteFilePath()));
     callexternapp(getenv("COMSPEC"), QString("/c \"%1 %2 > %3\"").arg(QFileInfo(md5sumcommand).absoluteFilePath()).arg(QFileInfo(targetisofile).absoluteFilePath()).arg(QFileInfo(tmplsF).absoluteFilePath()));
     tmplsF.open(QIODevice::ReadOnly | QIODevice::Text);
     QTextStream md5S(&tmplsF);
@@ -2555,7 +2557,7 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
 	    md5checkrest = false;
 	}
     }
-    //if (md5checkrest == false){
+    if (md5checkrest == false){
 	QMessageBox mcheck;
 	mcheck.setIcon(QMessageBox::Warning);
 	mcheck.setWindowTitle(QString(tr("MD5 Checksum"))); 
@@ -2568,7 +2570,7 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
 	    case QMessageBox::Cancel:
 		QApplication::quit();
 	}
-    //}
+    }
 }
 
 void unetbootin::dlprogressupdate(int dlbytes, int maxbytes)

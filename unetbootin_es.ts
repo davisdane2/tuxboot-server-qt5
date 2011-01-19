@@ -511,12 +511,12 @@ Reboot now?</source>
         <translation type="obsolete">Núcleo:</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>Open Tux2Live Image File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>All Files (*.iso)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -538,10 +538,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3380"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3381"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>Hard Disk</source>
         <translation>Disco duro</translation>
     </message>
@@ -561,10 +561,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="1626"/>
         <location filename="unetbootin.cpp" line="2458"/>
         <location filename="unetbootin.cpp" line="2500"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3385"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3386"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>USB Drive</source>
         <translation>Unidad USB</translation>
     </message>
@@ -575,7 +575,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -583,7 +583,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -596,7 +596,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3284"/>
+        <location filename="unetbootin.cpp" line="3285"/>
         <source>Floppy</source>
         <translation>Disquete</translation>
     </message>
@@ -785,27 +785,27 @@ Reboot now?</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2561"/>
+        <location filename="unetbootin.cpp" line="2563"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2562"/>
+        <location filename="unetbootin.cpp" line="2564"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2616"/>
+        <location filename="unetbootin.cpp" line="2617"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3693"/>
+        <location filename="unetbootin.cpp" line="3694"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3696"/>
+        <location filename="unetbootin.cpp" line="3697"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -877,55 +877,55 @@ Reboot now?</source>
         <translation>&lt;b&gt;Descargados:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2586"/>
-        <location filename="unetbootin.cpp" line="2601"/>
+        <location filename="unetbootin.cpp" line="2587"/>
+        <location filename="unetbootin.cpp" line="2602"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Descargado(s):&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2692"/>
+        <location filename="unetbootin.cpp" line="2693"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Buscando en &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2696"/>
+        <location filename="unetbootin.cpp" line="2697"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 coincidencias en &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2881"/>
+        <location filename="unetbootin.cpp" line="2882"/>
         <source>%1 not found</source>
         <translation>%1 no encontrado</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2882"/>
+        <location filename="unetbootin.cpp" line="2883"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 no encontrado. Es necesario para el modo de instalación %2.
 Instala el paquete «%3» o el equivalente en tu distribución.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3191"/>
+        <location filename="unetbootin.cpp" line="3192"/>
         <source>(Current)</source>
         <translation>(Actual)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3192"/>
+        <location filename="unetbootin.cpp" line="3193"/>
         <source>(Done)</source>
         <translation>(Hecho)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3460"/>
+        <location filename="unetbootin.cpp" line="3461"/>
         <source>Configuring grub2 on %1</source>
         <translation>Configurando grub2 en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3472"/>
+        <location filename="unetbootin.cpp" line="3473"/>
         <source>Configuring grldr on %1</source>
         <translation>Configurando grldr en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3500"/>
+        <location filename="unetbootin.cpp" line="3501"/>
         <source>Configuring grub on %1</source>
         <translation>Configurando grub en %1</translation>
     </message>
@@ -934,18 +934,18 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Instalando syslinux en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3730"/>
+        <location filename="unetbootin.cpp" line="3731"/>
         <source>Installing extlinux to %1</source>
         <translation>Instalando extlinux en %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3740"/>
+        <location filename="unetbootin.cpp" line="3741"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3854"/>
+        <location filename="unetbootin.cpp" line="3855"/>
         <source>Syncing filesystems</source>
         <translation>Sincronizando el sistema de archivos</translation>
     </message>
@@ -954,7 +954,7 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Después de reiniciar, seleccione el </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3873"/>
+        <location filename="unetbootin.cpp" line="3874"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Después de reiniciar, seleccionar la opción de arranque por USB en el menú de arranque de la BIOS.%1
@@ -975,35 +975,35 @@ Reboot now?</source>
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y escoja nuevamente si se lo piden un CD, vaya entonces al menú principal, escoja la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como el origen, elija como protocolo: &quot;HTTP&quot;, escriba «mirrors.kernel.org» cuando le pregunten por un servidor, y ponga «/centos/%1/os%2» cuando le pregunten por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="292"/>
+        <location filename="distrolst.cpp" line="308"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
         <translation type="unfinished">
 *IMPORTANTE* Antes de reiniciar, coloque una imagen ISO del instalador Debian en el directorio raíz de su disco duro o unidad USB. Éstas pueden obtenerse desde cdimage.debian.org</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="376"/>
+        <location filename="distrolst.cpp" line="392"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.fedora.redhat.com» cuando se le solicite un servidor, y escriba «/pub/fedora/linux/development/%1/os» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="382"/>
+        <location filename="distrolst.cpp" line="398"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.fedora.redhat.com» cuando se le solicite un servidor, y escriba «/pub/fedora/linux/releases/%1/Fedora/%2/os» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="742"/>
+        <location filename="distrolst.cpp" line="758"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.opensuse.org» cuando se le solicite un servidor, y escriba «/factory/repo/oss» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="748"/>
+        <location filename="distrolst.cpp" line="764"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished">
@@ -1355,74 +1355,84 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">&amp;Formatear Unidad (Borra los datos)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="315"/>
+        <location filename="unetbootin.ui" line="328"/>
         <source>OK</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="318"/>
+        <location filename="unetbootin.ui" line="331"/>
         <source>Return</source>
         <translation>Volver</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="325"/>
+        <location filename="unetbootin.ui" line="338"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="unetbootin.ui" line="341"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="373"/>
+        <location filename="unetbootin.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Reiniciar ahora</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="380"/>
+        <location filename="unetbootin.ui" line="393"/>
         <source>Exit</source>
         <translation>Salir</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="472"/>
+        <location filename="unetbootin.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. Descargando archivos</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="479"/>
+        <location filename="unetbootin.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Extrayendo y copiando archivos</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="486"/>
+        <location filename="unetbootin.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Instalando el cargador de arranque</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="493"/>
+        <location filename="unetbootin.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Se completó la instalación, reiniciar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="289"/>
-        <location filename="unetbootin.ui" line="308"/>
+        <location filename="unetbootin.ui" line="302"/>
+        <location filename="unetbootin.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Seleccionar la unidad de destino donde instalar</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="292"/>
+        <location filename="unetbootin.ui" line="259"/>
+        <source>check iso file with md5sum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="262"/>
+        <source>MD5 Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>Unidad:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="263"/>
-        <location filename="unetbootin.ui" line="282"/>
+        <location filename="unetbootin.ui" line="276"/>
+        <location filename="unetbootin.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Seleccione el tipo de instalación de destino</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="266"/>
+        <location filename="unetbootin.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>&amp;Tipo:</translation>
     </message>

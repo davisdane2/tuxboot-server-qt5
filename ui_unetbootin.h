@@ -1,7 +1,7 @@
 /********************************************************************************
 ** Form generated from reading ui file 'unetbootin.ui'
 **
-** Created: Fri Jan 14 17:31:03 2011
+** Created: Wed Jan 19 12:13:09 2011
 **      by: Qt User Interface Compiler version 4.5.0
 **
 ** WARNING! All changes made in this file will be lost when recompiling ui file!
@@ -56,6 +56,7 @@ public:
     QHBoxLayout *drivelayout;
     QCheckBox *showalldrivescheckbox;
     QCheckBox *saveisocheckbox;
+    QCheckBox *md5checkbox;
     QHBoxLayout *targetlayout;
     QLabel *labeltype;
     QComboBox *typeselect;
@@ -232,6 +233,12 @@ public:
         saveisocheckbox->setObjectName(QString::fromUtf8("saveisocheckbox"));
 
         drivelayout->addWidget(saveisocheckbox);
+
+        md5checkbox = new QCheckBox(firstlayer);
+        md5checkbox->setObjectName(QString::fromUtf8("md5checkbox"));
+        md5checkbox->setChecked(true);
+
+        drivelayout->addWidget(md5checkbox);
 
 
         gridLayout_2->addLayout(drivelayout, 3, 0, 1, 2);
@@ -475,6 +482,10 @@ public:
         saveisocheckbox->setToolTip(QApplication::translate("unetbootinui", "save iso file", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP
         saveisocheckbox->setText(QApplication::translate("unetbootinui", "Save ISO file", 0, QApplication::UnicodeUTF8));
+#ifndef QT_NO_TOOLTIP
+        md5checkbox->setToolTip(QApplication::translate("unetbootinui", "check iso file with md5sum", 0, QApplication::UnicodeUTF8));
+#endif // QT_NO_TOOLTIP
+        md5checkbox->setText(QApplication::translate("unetbootinui", "MD5 Check", 0, QApplication::UnicodeUTF8));
 #ifndef QT_NO_TOOLTIP
         labeltype->setToolTip(QApplication::translate("unetbootinui", "Select the installation target type", 0, QApplication::UnicodeUTF8));
 #endif // QT_NO_TOOLTIP

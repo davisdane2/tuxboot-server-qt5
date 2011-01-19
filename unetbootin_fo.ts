@@ -25,12 +25,12 @@ X-Generator: Launchpad (build Unknown)
 </translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>Open Tux2Live Image File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>All Files (*.iso)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -52,10 +52,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3380"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3381"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>Hard Disk</source>
         <translation>Harðdiskur</translation>
     </message>
@@ -75,10 +75,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="1626"/>
         <location filename="unetbootin.cpp" line="2458"/>
         <location filename="unetbootin.cpp" line="2500"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3385"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3386"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>USB Drive</source>
         <translation>Geymi</translation>
     </message>
@@ -89,7 +89,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -97,7 +97,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -110,7 +110,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3284"/>
+        <location filename="unetbootin.cpp" line="3285"/>
         <source>Floppy</source>
         <translation>Diskil</translation>
     </message>
@@ -299,27 +299,27 @@ X-Generator: Launchpad (build Unknown)
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2561"/>
+        <location filename="unetbootin.cpp" line="2563"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2562"/>
+        <location filename="unetbootin.cpp" line="2564"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2616"/>
+        <location filename="unetbootin.cpp" line="2617"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3693"/>
+        <location filename="unetbootin.cpp" line="3694"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3696"/>
+        <location filename="unetbootin.cpp" line="3697"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -391,54 +391,54 @@ X-Generator: Launchpad (build Unknown)
         <translation>&lt;b&gt;Niðurtikið:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2586"/>
-        <location filename="unetbootin.cpp" line="2601"/>
+        <location filename="unetbootin.cpp" line="2587"/>
+        <location filename="unetbootin.cpp" line="2602"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Niðurtikið:&lt;/b&gt; %1 of %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2692"/>
+        <location filename="unetbootin.cpp" line="2693"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Leiti í &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2696"/>
+        <location filename="unetbootin.cpp" line="2697"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 samsvar í &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2881"/>
+        <location filename="unetbootin.cpp" line="2882"/>
         <source>%1 not found</source>
         <translation>%1 ikki funnin</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2882"/>
+        <location filename="unetbootin.cpp" line="2883"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3191"/>
+        <location filename="unetbootin.cpp" line="3192"/>
         <source>(Current)</source>
         <translation>(Núverandi)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3192"/>
+        <location filename="unetbootin.cpp" line="3193"/>
         <source>(Done)</source>
         <translation>(Liðugt)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3460"/>
+        <location filename="unetbootin.cpp" line="3461"/>
         <source>Configuring grub2 on %1</source>
         <translation>Samanseti grub2 á %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3472"/>
+        <location filename="unetbootin.cpp" line="3473"/>
         <source>Configuring grldr on %1</source>
         <translation>Samanseti grldr á %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3500"/>
+        <location filename="unetbootin.cpp" line="3501"/>
         <source>Configuring grub on %1</source>
         <translation>Samanseti grub á %1</translation>
     </message>
@@ -447,18 +447,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Innleggi syslinux á %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3730"/>
+        <location filename="unetbootin.cpp" line="3731"/>
         <source>Installing extlinux to %1</source>
         <translation>Innleggi extlinux á %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3740"/>
+        <location filename="unetbootin.cpp" line="3741"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3854"/>
+        <location filename="unetbootin.cpp" line="3855"/>
         <source>Syncing filesystems</source>
         <translation>Stevjavni fílukervi</translation>
     </message>
@@ -467,7 +467,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Eftir endurbyrjan, vel </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3873"/>
+        <location filename="unetbootin.cpp" line="3874"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Eftir endurbyrjan, vel USB/geymu byrjanarkostin í BIOS byrjanarvalmyndini.%1</translation>
@@ -490,31 +490,31 @@ Reboot now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="292"/>
+        <location filename="distrolst.cpp" line="308"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="376"/>
+        <location filename="distrolst.cpp" line="392"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="382"/>
+        <location filename="distrolst.cpp" line="398"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="742"/>
+        <location filename="distrolst.cpp" line="758"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="748"/>
+        <location filename="distrolst.cpp" line="764"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
@@ -672,74 +672,84 @@ Reboot now?</source>
         <translation type="obsolete">&amp;Forsniða driv (slettar allar dátur)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="315"/>
+        <location filename="unetbootin.ui" line="328"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="318"/>
+        <location filename="unetbootin.ui" line="331"/>
         <source>Return</source>
         <translation>Vend aftur</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="325"/>
+        <location filename="unetbootin.ui" line="338"/>
         <source>Cancel</source>
         <translation>Ógilda</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="unetbootin.ui" line="341"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="373"/>
+        <location filename="unetbootin.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Endurbyrja nú</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="380"/>
+        <location filename="unetbootin.ui" line="393"/>
         <source>Exit</source>
         <translation>Far út</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="472"/>
+        <location filename="unetbootin.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. niðurtaki fílur</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="479"/>
+        <location filename="unetbootin.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Pakka út og avrita fílir</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="486"/>
+        <location filename="unetbootin.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Innleggi byrjunarløðara</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="493"/>
+        <location filename="unetbootin.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Innlegging liðug, endyrbyrja</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="289"/>
-        <location filename="unetbootin.ui" line="308"/>
+        <location filename="unetbootin.ui" line="302"/>
+        <location filename="unetbootin.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Vel máldrivuna at innleggja á</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="292"/>
+        <location filename="unetbootin.ui" line="259"/>
+        <source>check iso file with md5sum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="262"/>
+        <source>MD5 Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>Dri&amp;v:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="263"/>
-        <location filename="unetbootin.ui" line="282"/>
+        <location filename="unetbootin.ui" line="276"/>
+        <location filename="unetbootin.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Vel hvat miðlaslag ið tú vil skriva á</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="266"/>
+        <location filename="unetbootin.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>&amp;Slag:</translation>
     </message>

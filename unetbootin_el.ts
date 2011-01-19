@@ -198,12 +198,12 @@ Reboot now?</source>
         <translation type="obsolete">Διαμόρφωση Δίσκου (Διαγράφει Όλα τα Δεδομένα)</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>Open Tux2Live Image File</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="241"/>
+        <location filename="distrolst.cpp" line="257"/>
         <source>All Files (*.iso)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -225,10 +225,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3380"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3381"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>Hard Disk</source>
         <translation>Σκληρός Δίσκος</translation>
     </message>
@@ -248,10 +248,10 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="1626"/>
         <location filename="unetbootin.cpp" line="2458"/>
         <location filename="unetbootin.cpp" line="2500"/>
-        <location filename="unetbootin.cpp" line="3216"/>
-        <location filename="unetbootin.cpp" line="3244"/>
-        <location filename="unetbootin.cpp" line="3385"/>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="unetbootin.cpp" line="3217"/>
+        <location filename="unetbootin.cpp" line="3245"/>
+        <location filename="unetbootin.cpp" line="3386"/>
+        <location filename="unetbootin.cpp" line="3872"/>
         <source>USB Drive</source>
         <translation>Δισκος USB</translation>
     </message>
@@ -262,7 +262,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>ISO</source>
         <translation>Αρχείο εικόνας οπτικού δίσκου (ISO)</translation>
     </message>
@@ -270,7 +270,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3292"/>
+        <location filename="unetbootin.cpp" line="3293"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -283,7 +283,7 @@ Reboot now?</source>
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3284"/>
+        <location filename="unetbootin.cpp" line="3285"/>
         <source>Floppy</source>
         <translation>Δισκέτα</translation>
     </message>
@@ -472,27 +472,27 @@ Reboot now?</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2561"/>
+        <location filename="unetbootin.cpp" line="2563"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2562"/>
+        <location filename="unetbootin.cpp" line="2564"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2616"/>
+        <location filename="unetbootin.cpp" line="2617"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3693"/>
+        <location filename="unetbootin.cpp" line="3694"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3696"/>
+        <location filename="unetbootin.cpp" line="3697"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -564,54 +564,54 @@ Reboot now?</source>
         <translation>&lt;b&gt;Μεταφορτώθηκαν:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2586"/>
-        <location filename="unetbootin.cpp" line="2601"/>
+        <location filename="unetbootin.cpp" line="2587"/>
+        <location filename="unetbootin.cpp" line="2602"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Μεταφορτώθηκε:&lt;/b&gt; %1 of %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2692"/>
+        <location filename="unetbootin.cpp" line="2693"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Αναζήτηση στο &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2696"/>
+        <location filename="unetbootin.cpp" line="2697"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 είναι όμοια με το &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2881"/>
+        <location filename="unetbootin.cpp" line="2882"/>
         <source>%1 not found</source>
         <translation>%1 δεν βρέθηκε</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2882"/>
+        <location filename="unetbootin.cpp" line="2883"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 δεν βρέθηκε. Αυτό ειναι απαραίτητο για τον %2 τύπο εγκατάστασης.￼Εγκαταστήστε το πακετο &quot;%3&quot; ή το αντίστοιχο για την διανομή σας.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3191"/>
+        <location filename="unetbootin.cpp" line="3192"/>
         <source>(Current)</source>
         <translation>(Τρέχον)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3192"/>
+        <location filename="unetbootin.cpp" line="3193"/>
         <source>(Done)</source>
         <translation>(Ολοκληρώθηκε)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3460"/>
+        <location filename="unetbootin.cpp" line="3461"/>
         <source>Configuring grub2 on %1</source>
         <translation>Ρύθμιση grub2 στο %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3472"/>
+        <location filename="unetbootin.cpp" line="3473"/>
         <source>Configuring grldr on %1</source>
         <translation>Ρύθμιση grldr στο %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3500"/>
+        <location filename="unetbootin.cpp" line="3501"/>
         <source>Configuring grub on %1</source>
         <translation>Ρύθμιση grub στο %1</translation>
     </message>
@@ -620,18 +620,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Εγκατάσταση syslinux στο %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3730"/>
+        <location filename="unetbootin.cpp" line="3731"/>
         <source>Installing extlinux to %1</source>
         <translation>Εγκατάσταση extlinux στο %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3740"/>
+        <location filename="unetbootin.cpp" line="3741"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3854"/>
+        <location filename="unetbootin.cpp" line="3855"/>
         <source>Syncing filesystems</source>
         <translation>Συγχρονισμός συστημάτων αρχείων</translation>
     </message>
@@ -640,7 +640,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Μετά την επανεκκίνηση επιλέξετε το </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3873"/>
+        <location filename="unetbootin.cpp" line="3874"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Αφού γίνει επανεκκίνηση, επιλέξετε απο το BIOS του υπολογιστή σας να ξεκινήσει απο USB.%1￼Να γίνει επανεκκίνηση τωρα;</translation>
@@ -671,31 +671,31 @@ Reboot now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="292"/>
+        <location filename="distrolst.cpp" line="308"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="376"/>
+        <location filename="distrolst.cpp" line="392"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="382"/>
+        <location filename="distrolst.cpp" line="398"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="742"/>
+        <location filename="distrolst.cpp" line="758"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="748"/>
+        <location filename="distrolst.cpp" line="764"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
         <translation type="unfinished"></translation>
@@ -856,74 +856,84 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;￼&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;￼p, li { white-space: pre-wrap; }￼&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;￼&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Αυτή  η&lt;span style=&quot; font-weight:600;&quot;&gt; ,πιθανότατα επικίνδυνη, &lt;/span&gt; επιλογή θα διαμορφώσει τον επιλεγμένο δίσκο, διαγράφοντας ολα τα δεδομένα που έχει. Δεν ειναι απαραίτητη εφόσον χρησιμοποιείτε standard USB δίσκο.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="315"/>
+        <location filename="unetbootin.ui" line="328"/>
         <source>OK</source>
         <translation>Εντάξει</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="318"/>
+        <location filename="unetbootin.ui" line="331"/>
         <source>Return</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="325"/>
+        <location filename="unetbootin.ui" line="338"/>
         <source>Cancel</source>
         <translation>Ακύρωση</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="unetbootin.ui" line="341"/>
         <source>Esc</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="373"/>
+        <location filename="unetbootin.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Επανεκκίνηση Τώρα</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="380"/>
+        <location filename="unetbootin.ui" line="393"/>
         <source>Exit</source>
         <translation>Έξοδος</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="472"/>
+        <location filename="unetbootin.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. Μεταφόρτωση αρχείων</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="479"/>
+        <location filename="unetbootin.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Εξαγωγή και Αντιγραφή Αρχείων</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="486"/>
+        <location filename="unetbootin.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Εγκατάσταση Επιλογέα Εκκίνησης</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="493"/>
+        <location filename="unetbootin.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Η Εγκατάσταση Ολοκληρώθηκε, Επανεκκίνηση</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="289"/>
-        <location filename="unetbootin.ui" line="308"/>
+        <location filename="unetbootin.ui" line="302"/>
+        <location filename="unetbootin.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Επιλέξτε τον δίσκο στον οποίο θα γινει η εγκατάσταση</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="292"/>
+        <location filename="unetbootin.ui" line="259"/>
+        <source>check iso file with md5sum</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="262"/>
+        <source>MD5 Check</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="unetbootin.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="263"/>
-        <location filename="unetbootin.ui" line="282"/>
+        <location filename="unetbootin.ui" line="276"/>
+        <location filename="unetbootin.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Επιλέξτε το είδος δίσκου στον οποίο θα γίνει η εγκατάσταση</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="266"/>
+        <location filename="unetbootin.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation></translation>
     </message>

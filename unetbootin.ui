@@ -253,6 +253,19 @@ p, li { white-space: pre-wrap; }
           </property>
          </widget>
         </item>
+        <item>
+         <widget class="QCheckBox" name="md5checkbox">
+          <property name="toolTip">
+           <string>check iso file with md5sum</string>
+          </property>
+          <property name="text">
+           <string>MD5 Check</string>
+          </property>
+          <property name="checked">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
        </layout>
       </item>
       <item row="4" column="0" colspan="2">
