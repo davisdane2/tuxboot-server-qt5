@@ -93,3 +93,6 @@ To reduce file size, compress the executable using upx ( http://upx.sourceforge.
 ./upx --lzma ./unetbootin.exe
 
  rsync -e ssh release/* thomas_tsai,tuxboot@frs.sourceforge.net:/home/frs/project/t/tu/tuxboot/`date +%G%m%d`/
+
+git archive --format=tar --prefix=tuxboot-$ver/  HEAD | gzip > ../tuxboot-$ver.tar.gz
+

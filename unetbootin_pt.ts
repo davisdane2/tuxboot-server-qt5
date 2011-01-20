@@ -296,10 +296,10 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3217"/>
-        <location filename="unetbootin.cpp" line="3245"/>
-        <location filename="unetbootin.cpp" line="3381"/>
-        <location filename="unetbootin.cpp" line="3872"/>
+        <location filename="unetbootin.cpp" line="3220"/>
+        <location filename="unetbootin.cpp" line="3248"/>
+        <location filename="unetbootin.cpp" line="3384"/>
+        <location filename="unetbootin.cpp" line="3875"/>
         <source>Hard Disk</source>
         <translation>Disco Rígido</translation>
     </message>
@@ -319,10 +319,10 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <location filename="unetbootin.cpp" line="1626"/>
         <location filename="unetbootin.cpp" line="2458"/>
         <location filename="unetbootin.cpp" line="2500"/>
-        <location filename="unetbootin.cpp" line="3217"/>
-        <location filename="unetbootin.cpp" line="3245"/>
-        <location filename="unetbootin.cpp" line="3386"/>
-        <location filename="unetbootin.cpp" line="3872"/>
+        <location filename="unetbootin.cpp" line="3220"/>
+        <location filename="unetbootin.cpp" line="3248"/>
+        <location filename="unetbootin.cpp" line="3389"/>
+        <location filename="unetbootin.cpp" line="3875"/>
         <source>USB Drive</source>
         <translation>Disco USB</translation>
     </message>
@@ -333,7 +333,7 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3293"/>
+        <location filename="unetbootin.cpp" line="3296"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -341,7 +341,7 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3293"/>
+        <location filename="unetbootin.cpp" line="3296"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -354,7 +354,7 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3285"/>
+        <location filename="unetbootin.cpp" line="3288"/>
         <source>Floppy</source>
         <translation>Disquete</translation>
     </message>
@@ -558,12 +558,12 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3694"/>
+        <location filename="unetbootin.cpp" line="3697"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3697"/>
+        <location filename="unetbootin.cpp" line="3700"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -620,7 +620,8 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
     </message>
     <message>
         <location filename="unetbootin.cpp" line="867"/>
-        <source>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</source>
+        <source>Please Install p7zip-full or p7zip-plugins first!</source>
+        <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -663,27 +664,27 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
 Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição).</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3192"/>
+        <location filename="unetbootin.cpp" line="3195"/>
         <source>(Current)</source>
         <translation>(Atual)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3193"/>
+        <location filename="unetbootin.cpp" line="3196"/>
         <source>(Done)</source>
         <translation>(Terminado)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3461"/>
+        <location filename="unetbootin.cpp" line="3464"/>
         <source>Configuring grub2 on %1</source>
         <translation>Configurando grub2 em %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3473"/>
+        <location filename="unetbootin.cpp" line="3476"/>
         <source>Configuring grldr on %1</source>
         <translation>Configurando grldr em %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3501"/>
+        <location filename="unetbootin.cpp" line="3504"/>
         <source>Configuring grub on %1</source>
         <translation>Configurando grub em %1</translation>
     </message>
@@ -692,18 +693,18 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <translation type="obsolete">Instalando syslinux em %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3731"/>
+        <location filename="unetbootin.cpp" line="3734"/>
         <source>Installing extlinux to %1</source>
         <translation>Instalando extlinux em %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3741"/>
+        <location filename="unetbootin.cpp" line="3744"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3855"/>
+        <location filename="unetbootin.cpp" line="3858"/>
         <source>Syncing filesystems</source>
         <translation>Sincronizando sistemas de arquivos</translation>
     </message>
@@ -712,7 +713,7 @@ Por favor instale o pacote &quot;%3&quot; ou olgo equivalente (da distribuição
         <translation type="obsolete">Após a reinicialização, selecione o </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3874"/>
+        <location filename="unetbootin.cpp" line="3877"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Após reiniciar, selecione a opção &apos;USB boot&apos; no menu de boot da BIOS. %1

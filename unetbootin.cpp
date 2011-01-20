@@ -252,8 +252,8 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 		extlinuxcommand = "/usr/bin/extlinux";
 	#endif
 //	syslinuxcommand = locatecommand("syslinux", tr("USB Drive"), "syslinux");
-	sevzcommand = locatecommand("7z", tr("either"), "p7zip-full");
-	md5sumcommand = locatecommand("md5sum", tr("either"), "md5sum");
+	sevzcommand = locatecommand("7z", tr("either"), "p7zip-full or p7zip-plugin");
+	md5sumcommand = locatecommand("md5sum", tr("either"), "coreutils");
 	ubntmpf = "/tmp/";
 	#endif
 	#ifdef Q_OS_WIN32
@@ -864,7 +864,7 @@ void unetbootin::on_okbutton_clicked()
 		QMessageBox ifnotexistsmsgb;
 		ifnotexistsmsgb.setIcon(QMessageBox::Information);
 		ifnotexistsmsgb.setWindowTitle(tr("7z command not found"));
-		ifnotexistsmsgb.setText(tr("Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!"));
+		ifnotexistsmsgb.setText(tr("Please Install p7zip-full or p7zip-plugins first!"));
 		ifnotexistsmsgb.setStandardButtons(QMessageBox::Ok);
 		switch (ifnotexistsmsgb.exec())
 		{
@@ -2995,6 +2995,9 @@ void unetbootin::installmd5sum()
 		rmFile(QString("%1md5sum.exe").arg(ubntmpf));
 	}
 	instIndvfl("md5sum.exe", QString("%1md5sum.exe").arg(ubntmpf));
+	instIndvfl("cygiconv-2.dll", QString("%1cygiconv-2.dll").arg(ubntmpf));
+	instIndvfl("cygintl-8.dll", QString("%1cygintl-8.dll").arg(ubntmpf));
+	instIndvfl("cygwin1.dll", QString("%1cygwin1.dll").arg(ubntmpf));
 	md5sumcommand = QString("%1md5sum.exe").arg(ubntmpf);
 }
 
