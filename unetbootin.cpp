@@ -699,7 +699,10 @@ QString unetbootin::update_dist_version()
 	if (defaultver.isEmpty()){
 	    if (laestver_file.count() > 1){
 		default_arch_files = laestver_file.filter(default_arch);
-		defaultver = default_arch_files[0];
+		if (default_arch_files.count() > 0)
+		    defaultver = default_arch_files[0];
+		else
+		    defaultver = laestver_file[0];
 	    }else
 		defaultver = laestver_file[0];
 	}
