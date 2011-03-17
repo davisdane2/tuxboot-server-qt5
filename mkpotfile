@@ -79,7 +79,7 @@ for x in potext:
 		i += 1
 		continue
 	ntext.append(x)
-f = open('../../po/unetbootin.pot', 'w')
+f = open('unetbootin.pot', 'w')
 for x in ntext:
 	if x != 'QFileInfo::absolutePath: Constructed with empty filename':
 		f.write(x+'\n')

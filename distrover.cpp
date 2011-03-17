@@ -92,14 +92,14 @@ unetbootin::tr("<img src=\":/drbl.png\"/><br/>"
 "<b>Homepage:</b> <a href=\"http://drbl.org/\">http://drbl.org/</a><br/>"
 	"<b>Description:</b> DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).<br/>"
 	"<b>Install Notes:</b> DRBL live is booted and run in live mode; no installation is required to use it.<br/>"
-	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/clonezilla/files/drbl_live_stable\">DRBL Live Stable at SourceForge</a>") <<
+	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/drbl/files/drbl_live_stable\">DRBL Live Stable at SourceForge</a>") <<
 "current"));
 distroselect->addItem("drbl_live_testing", (QStringList() << "current" <<
 unetbootin::tr("<img src=\":/drbl.png\"/><br/>"
 "<b>Homepage:</b> <a href=\"http://drbl.org/\">http://drbl.org/</a><br/>"
 	"<b>Description:</b> DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).<br/>"
 	"<b>Install Notes:</b> DRBL live is booted and run in live mode; no installation is required to use it.<br/>"
-	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/clonezilla/files/drbl_live_testing\">DRBL Live Testing at SourceForge</a>") <<
+	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/drbl/files/drbl_live_testing\">DRBL Live Testing at SourceForge</a>") <<
 "current"));
 
 distroselect->addItem("Tux2Live", (QStringList() << "custom" <<

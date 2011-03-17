@@ -54,10 +54,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3220"/>
-        <location filename="unetbootin.cpp" line="3248"/>
-        <location filename="unetbootin.cpp" line="3384"/>
-        <location filename="unetbootin.cpp" line="3875"/>
+        <location filename="unetbootin.cpp" line="3223"/>
+        <location filename="unetbootin.cpp" line="3251"/>
+        <location filename="unetbootin.cpp" line="3387"/>
+        <location filename="unetbootin.cpp" line="3878"/>
         <source>Hard Disk</source>
         <translation>Жорсткий диск</translation>
     </message>
@@ -69,18 +69,18 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="313"/>
         <location filename="unetbootin.cpp" line="409"/>
         <location filename="unetbootin.cpp" line="501"/>
-        <location filename="unetbootin.cpp" line="785"/>
-        <location filename="unetbootin.cpp" line="801"/>
-        <location filename="unetbootin.cpp" line="1024"/>
-        <location filename="unetbootin.cpp" line="1555"/>
-        <location filename="unetbootin.cpp" line="1613"/>
-        <location filename="unetbootin.cpp" line="1626"/>
-        <location filename="unetbootin.cpp" line="2458"/>
-        <location filename="unetbootin.cpp" line="2500"/>
-        <location filename="unetbootin.cpp" line="3220"/>
-        <location filename="unetbootin.cpp" line="3248"/>
-        <location filename="unetbootin.cpp" line="3389"/>
-        <location filename="unetbootin.cpp" line="3875"/>
+        <location filename="unetbootin.cpp" line="788"/>
+        <location filename="unetbootin.cpp" line="804"/>
+        <location filename="unetbootin.cpp" line="1027"/>
+        <location filename="unetbootin.cpp" line="1558"/>
+        <location filename="unetbootin.cpp" line="1616"/>
+        <location filename="unetbootin.cpp" line="1629"/>
+        <location filename="unetbootin.cpp" line="2461"/>
+        <location filename="unetbootin.cpp" line="2503"/>
+        <location filename="unetbootin.cpp" line="3223"/>
+        <location filename="unetbootin.cpp" line="3251"/>
+        <location filename="unetbootin.cpp" line="3392"/>
+        <location filename="unetbootin.cpp" line="3878"/>
         <source>USB Drive</source>
         <translation>USB-пристрій</translation>
     </message>
@@ -91,7 +91,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3296"/>
+        <location filename="unetbootin.cpp" line="3299"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -99,7 +99,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3296"/>
+        <location filename="unetbootin.cpp" line="3299"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -112,7 +112,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3288"/>
+        <location filename="unetbootin.cpp" line="3291"/>
         <source>Floppy</source>
         <translation>Дискета</translation>
     </message>
@@ -138,7 +138,7 @@ X-Generator: Launchpad (build Unknown)
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1634"/>
+        <location filename="unetbootin.cpp" line="1637"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -155,42 +155,42 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Відкрити файл конфігурації завантажувача</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="789"/>
+        <location filename="unetbootin.cpp" line="792"/>
         <source>Insert a USB flash drive</source>
         <translation>Вставте USB-накопичувач</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="790"/>
+        <location filename="unetbootin.cpp" line="793"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Не знайдено ні одного USB-накопичувача. Якщо ви його вже підключили, спробуйте переформатувати його в FAT32.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="805"/>
+        <location filename="unetbootin.cpp" line="808"/>
         <source>%1 not mounted</source>
         <translation>%1 не змонтований</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="806"/>
+        <location filename="unetbootin.cpp" line="809"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Спочатку потрібно змонтувати USB-накопичувач %1. Більшість дистрибутивів зроблять це автоматично, якщо вийняти та вставити знову USB-накопичувач.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="821"/>
+        <location filename="unetbootin.cpp" line="824"/>
         <source>Select a distro</source>
         <translation>Оберіть дистрибутив</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="822"/>
+        <location filename="unetbootin.cpp" line="825"/>
         <source>You must select a distribution to load.</source>
         <translation>Ви повинні обрати дистрибутив для завантаження</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="836"/>
+        <location filename="unetbootin.cpp" line="839"/>
         <source>Select a disk image file</source>
         <translation>Оберіть файл образу диску</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="837"/>
+        <location filename="unetbootin.cpp" line="840"/>
         <source>You must select a disk image file to load.</source>
         <translation>Ви повинні обрати файл образу диску для завантаження.</translation>
     </message>
@@ -203,12 +203,12 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Ви повинні обрати ядро та/чи файл initrd</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="851"/>
+        <location filename="unetbootin.cpp" line="854"/>
         <source>Diskimage file not found</source>
         <translation>Файл з образом диску не знайдено</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="852"/>
+        <location filename="unetbootin.cpp" line="855"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>Вказаний образ диску %1 не існує.</translation>
     </message>
@@ -229,220 +229,220 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Вказаний файл initrd %1 не існує.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="866"/>
+        <location filename="unetbootin.cpp" line="869"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="970"/>
+        <location filename="unetbootin.cpp" line="973"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 існує, перезаписати?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="971"/>
+        <location filename="unetbootin.cpp" line="974"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>Файл %1 вже існує. Натисніть &apos;Так, для всіх&apos; щоб перезаписати його і не виводити діалог знову для наступних файлів, &apos;Так&apos; для перезапису в індивідуальному порядку, та &apos;Ні&apos; для збереження попередньої версії . Якщо сумніваєтесь, то натискайте &apos;Так, для всіх&apos;.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="997"/>
+        <location filename="unetbootin.cpp" line="1000"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 невистачає місця, припинити встановлення?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="998"/>
+        <location filename="unetbootin.cpp" line="1001"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1092"/>
+        <location filename="unetbootin.cpp" line="1095"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1133"/>
+        <location filename="unetbootin.cpp" line="1136"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1139"/>
+        <location filename="unetbootin.cpp" line="1142"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1180"/>
+        <location filename="unetbootin.cpp" line="1183"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1186"/>
-        <location filename="unetbootin.cpp" line="1246"/>
+        <location filename="unetbootin.cpp" line="1189"/>
+        <location filename="unetbootin.cpp" line="1249"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1461"/>
-        <location filename="unetbootin.cpp" line="1487"/>
+        <location filename="unetbootin.cpp" line="1464"/>
+        <location filename="unetbootin.cpp" line="1490"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Витягую стиснений iso-образ:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1634"/>
+        <location filename="unetbootin.cpp" line="1637"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1734"/>
+        <location filename="unetbootin.cpp" line="1737"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1737"/>
+        <location filename="unetbootin.cpp" line="1740"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2563"/>
+        <location filename="unetbootin.cpp" line="2566"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2564"/>
+        <location filename="unetbootin.cpp" line="2567"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2617"/>
+        <location filename="unetbootin.cpp" line="2620"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3697"/>
+        <location filename="unetbootin.cpp" line="3700"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3700"/>
+        <location filename="unetbootin.cpp" line="3703"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1775"/>
+        <location filename="unetbootin.cpp" line="1778"/>
         <source>Extracting files, please wait...</source>
         <translation>Витягування файлів, будь-ласка, зачекайте...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1776"/>
+        <location filename="unetbootin.cpp" line="1779"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Архів:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1777"/>
+        <location filename="unetbootin.cpp" line="1780"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Джерело:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="unetbootin.cpp" line="1781"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Призначення:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1779"/>
+        <location filename="unetbootin.cpp" line="1782"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Витягнено:&lt;/b&gt; 0 of %1 файлів</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="unetbootin.cpp" line="1785"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Джерело:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1783"/>
+        <location filename="unetbootin.cpp" line="1786"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Призначення:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1784"/>
+        <location filename="unetbootin.cpp" line="1787"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Витягнено:&lt;/b&gt; %1 of %2 файлів</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2442"/>
+        <location filename="unetbootin.cpp" line="2445"/>
         <source>Downloading files, please wait...</source>
         <translation>Завантаження файлів, будь-ласка, зачекайте...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1735"/>
-        <location filename="unetbootin.cpp" line="2443"/>
+        <location filename="unetbootin.cpp" line="1738"/>
+        <location filename="unetbootin.cpp" line="2446"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Джерело:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="867"/>
+        <location filename="unetbootin.cpp" line="870"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1736"/>
-        <location filename="unetbootin.cpp" line="2444"/>
+        <location filename="unetbootin.cpp" line="1739"/>
+        <location filename="unetbootin.cpp" line="2447"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Призначення:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2445"/>
+        <location filename="unetbootin.cpp" line="2448"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Завантажено:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2587"/>
-        <location filename="unetbootin.cpp" line="2602"/>
+        <location filename="unetbootin.cpp" line="2590"/>
+        <location filename="unetbootin.cpp" line="2605"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Завантажено:&lt;/b&gt; %1 of %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2693"/>
+        <location filename="unetbootin.cpp" line="2696"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Пошук в &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2697"/>
+        <location filename="unetbootin.cpp" line="2700"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 співпадає з &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2882"/>
+        <location filename="unetbootin.cpp" line="2885"/>
         <source>%1 not found</source>
         <translation>%1 не знайдено</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2883"/>
+        <location filename="unetbootin.cpp" line="2886"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 не знайдено. Це необхідно для режиму встановлення %2.
 Встановіть пакунок &quot;%3&quot; чи його еквівалент дистрибутиві, який використовується.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3195"/>
+        <location filename="unetbootin.cpp" line="3198"/>
         <source>(Current)</source>
         <translation>(Поточний)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3196"/>
+        <location filename="unetbootin.cpp" line="3199"/>
         <source>(Done)</source>
         <translation>(Виконано)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3464"/>
+        <location filename="unetbootin.cpp" line="3467"/>
         <source>Configuring grub2 on %1</source>
         <translation>Налаштування grub2 на %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3476"/>
+        <location filename="unetbootin.cpp" line="3479"/>
         <source>Configuring grldr on %1</source>
         <translation>Налаштування grldr на %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3504"/>
+        <location filename="unetbootin.cpp" line="3507"/>
         <source>Configuring grub on %1</source>
         <translation>Налаштування grub на %1</translation>
     </message>
@@ -451,18 +451,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Встановлення syslinux на %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3734"/>
+        <location filename="unetbootin.cpp" line="3737"/>
         <source>Installing extlinux to %1</source>
         <translation>Встановлення extlinux в %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3744"/>
+        <location filename="unetbootin.cpp" line="3747"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3858"/>
+        <location filename="unetbootin.cpp" line="3861"/>
         <source>Syncing filesystems</source>
         <translation>Синхронізація файлових систем</translation>
     </message>
@@ -471,7 +471,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Після перезавантаження оберіть </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3877"/>
+        <location filename="unetbootin.cpp" line="3880"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Після перезавантаження оберіть в BIOS опцію завантажження з USB.%1
@@ -522,7 +522,7 @@ Reboot now?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="817"/>
+        <location filename="unetbootin.cpp" line="820"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -628,12 +628,14 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrover.cpp" line="91"/>
-        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</source>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/drbl/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</source>
+        <oldsource>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="distrover.cpp" line="98"/>
-        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</source>
+        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/drbl/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</source>
+        <oldsource>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>

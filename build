@@ -1,5 +1,6 @@
 #!/bin/sh
 
+git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.src.tar.gz
 mingwb="$(ls /usr/ | grep mingw32 | grep -v amd64 | head --lines 1)"
 qtx11d="$(pwd)/qt4-x11"
 if [ ! -f "sevnz.dll" ] || [ ! -f "sevnz.exe" ]
@@ -29,4 +30,3 @@ make
 $mingwb-strip --strip-all tuxboot
 mv tuxboot release/tuxboot-linux-$rvern
 ./upx --lzma release/tuxboot-linux-$rvern
-git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.tar.gz
