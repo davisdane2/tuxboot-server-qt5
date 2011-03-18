@@ -1,6 +1,5 @@
 #!/bin/sh
 
-git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.src.tar.gz
 mingwb="$(ls /usr/ | grep mingw32 | grep -v amd64 | head --lines 1)"
 qtx11d="$(pwd)/qt4-x11"
 if [ ! -f "sevnz.dll" ] || [ ! -f "sevnz.exe" ]
@@ -18,6 +17,7 @@ rvern="$(./vcs-revno)"
 make clean
 rm Makefile*
 rm release/*
+git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.src.tar.gz
 ./mkpotfile
 ./qmake-windows
 make
