@@ -3755,7 +3755,7 @@ void unetbootin::runinstusb()
 				syslinuxcommand = instTempfl("specSyslinux", "clonezilla");
 				QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
 				pdesc1->setText(tr("Running special syslinux %1 on %2").arg(syslinuxcommand).arg(targetDev));
-				callexternapp(syslinuxcommand, targetDev);
+				callexternapp(syslinuxcommand, QString("-f -i %1").arg(targetDev));
 				rmFile(syslinuxcommand);
 				fininstall();
 			}
