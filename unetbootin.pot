@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-03-17 15:14+0800\n"
+"POT-Creation-Date: 2011-06-14 11:43+0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,8 +30,8 @@ msgstr ""
 
 #. ts-context unetbootin
 #: unetbootin.cpp:187 unetbootin.cpp:266 unetbootin.cpp:267 unetbootin.cpp:311
-#: unetbootin.cpp:405 unetbootin.cpp:497 unetbootin.cpp:3223
-#: unetbootin.cpp:3251 unetbootin.cpp:3387 unetbootin.cpp:3878
+#: unetbootin.cpp:405 unetbootin.cpp:497 unetbootin.cpp:3233
+#: unetbootin.cpp:3261 unetbootin.cpp:3397 unetbootin.cpp:3888
 #, fuzzy
 msgid "Hard Disk"
 msgstr ""
@@ -41,21 +41,21 @@ msgstr ""
 #: unetbootin.cpp:313 unetbootin.cpp:409 unetbootin.cpp:501 unetbootin.cpp:788
 #: unetbootin.cpp:804 unetbootin.cpp:1027 unetbootin.cpp:1558
 #: unetbootin.cpp:1616 unetbootin.cpp:1629 unetbootin.cpp:2461
-#: unetbootin.cpp:2503 unetbootin.cpp:3223 unetbootin.cpp:3251
-#: unetbootin.cpp:3392 unetbootin.cpp:3878
+#: unetbootin.cpp:2503 unetbootin.cpp:3233 unetbootin.cpp:3261
+#: unetbootin.cpp:3402 unetbootin.cpp:3888
 #, fuzzy
 msgid "USB Drive"
 msgstr ""
 
 #. ts-context unetbootin
 #: unetbootin.cpp:189 unetbootin.cpp:211 unetbootin.cpp:212 unetbootin.cpp:300
-#: unetbootin.cpp:526 unetbootin.cpp:528 unetbootin.cpp:3299
+#: unetbootin.cpp:526 unetbootin.cpp:528 unetbootin.cpp:3309
 #, fuzzy
 msgid "ISO"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:190 unetbootin.cpp:533 unetbootin.cpp:535 unetbootin.cpp:3299
+#: unetbootin.cpp:190 unetbootin.cpp:533 unetbootin.cpp:535 unetbootin.cpp:3309
 #, fuzzy
 msgid "7zs"
 msgstr ""
@@ -63,7 +63,7 @@ msgstr ""
 #. ts-context unetbootin
 #: unetbootin.cpp:191 unetbootin.cpp:203 unetbootin.cpp:204 unetbootin.cpp:207
 #: unetbootin.cpp:208 unetbootin.cpp:305 unetbootin.cpp:540 unetbootin.cpp:541
-#: unetbootin.cpp:3291
+#: unetbootin.cpp:3301
 #, fuzzy
 msgid "Floppy"
 msgstr ""
@@ -249,19 +249,19 @@ msgid "<b>Copied:</b> 0 bytes"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2620
+#: unetbootin.cpp:2627
 #, fuzzy
 msgid "<b>Copied:</b> %1 of %2"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3700
+#: unetbootin.cpp:3710
 #, fuzzy
 msgid "Running special %1 on %2"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3703
+#: unetbootin.cpp:3713
 #, fuzzy
 msgid "Running syslinux %1 on %2"
 msgstr ""
@@ -348,43 +348,43 @@ msgid "<b>Downloaded:</b> 0 bytes"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2566
+#: unetbootin.cpp:2572
 #, fuzzy
 msgid "MD5 Checksum"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2567
+#: unetbootin.cpp:2573
 #, fuzzy
 msgid "md5 check error: %1 Faile! "
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2590 unetbootin.cpp:2605
+#: unetbootin.cpp:2597 unetbootin.cpp:2612
 #, fuzzy
 msgid "<b>Downloaded:</b> %1 of %2"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2696
+#: unetbootin.cpp:2703
 #, fuzzy
 msgid "Searching in <a href=\"%1\">%1</a>"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2700
+#: unetbootin.cpp:2707
 #, fuzzy
 msgid "%1/%2 matches in <a href=\"%3\">%3</a>"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2885
+#: unetbootin.cpp:2892
 #, fuzzy
 msgid "%1 not found"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:2886
+#: unetbootin.cpp:2893
 #, fuzzy
 msgid ""
 "%1 not found. This is required for %2 install mode.\n"
@@ -392,56 +392,56 @@ msgid ""
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3198
+#: unetbootin.cpp:3208
 #, fuzzy
 msgid "(Current)"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3199
+#: unetbootin.cpp:3209
 #, fuzzy
 msgid "(Done)"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3467
+#: unetbootin.cpp:3477
 #, fuzzy
 msgid "Configuring grub2 on %1"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3479
+#: unetbootin.cpp:3489
 #, fuzzy
 msgid "Configuring grldr on %1"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3507
+#: unetbootin.cpp:3517
 #, fuzzy
 msgid "Configuring grub on %1"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3737
+#: unetbootin.cpp:3747
 #, fuzzy
 msgid "Installing extlinux to %1"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3747
+#: unetbootin.cpp:3757
 #, fuzzy
 #| msgid "Running CDG syslinux %1 on %2"
 msgid "Running special syslinux %1 on %2"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3861
+#: unetbootin.cpp:3871
 #, fuzzy
 msgid "Syncing filesystems"
 msgstr ""
 
 #. ts-context unetbootin
-#: unetbootin.cpp:3880
+#: unetbootin.cpp:3890
 #, fuzzy
 msgid ""
 "After rebooting, select the USB boot option in the BIOS boot menu.%1\n"
@@ -1026,13 +1026,13 @@ msgid ""
 msgstr ""
 
 #. ts-context uninstaller
-#: main.cpp:357
+#: main.cpp:364
 #, fuzzy
 msgid "%1 Uninstaller"
 msgstr ""
 
 #. ts-context uninstaller
-#: main.cpp:358
+#: main.cpp:365
 #, fuzzy
 msgid "%1 is currently installed. Remove the existing version?"
 msgstr ""

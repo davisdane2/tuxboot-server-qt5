@@ -174,7 +174,7 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	overwriteall = false;
 	searchsymlinks = false;
 	ignoreoutofspace = false;
-	dontgeneratesyslinuxcfg = false;
+	dontgeneratesyslinuxcfg = true;
 	#ifdef Q_OS_UNIX
 	isext2 = false;
 	#endif
@@ -2537,6 +2537,12 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
     callexternapp(getenv("COMSPEC"), QString("/c \"%1 %2 > %3\"").arg(QFileInfo(md5sumcommand).absoluteFilePath()).arg(QFileInfo(targetisofile).absoluteFilePath()).arg(QFileInfo(tmplsF).absoluteFilePath()));
     tmplsF.open(QIODevice::ReadOnly | QIODevice::Text);
     QTextStream md5S(&tmplsF);
+
+    rmFile(QString("%1md5sum.exe").arg(ubntmpf));
+    rmFile(QString("%1cygiconv-2.dll").arg(ubntmpf));
+    rmFile(QString("%1cygintl-8.dll").arg(ubntmpf));
+    rmFile(QString("%1cygwin1.dll").arg(ubntmpf));
+
     #endif
 
     QString tmpmd5;
@@ -2574,6 +2580,7 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
 		QApplication::quit();
 	}
     }
+
 }
 
 void unetbootin::dlprogressupdate(int dlbytes, int maxbytes)
@@ -2996,6 +3003,9 @@ void unetbootin::installmd5sum()
 	if (QFile::exists(QString("%1md5sum.exe").arg(ubntmpf)))
 	{
 		rmFile(QString("%1md5sum.exe").arg(ubntmpf));
+		rmFile(QString("%1cygiconv-2.dll").arg(ubntmpf));
+		rmFile(QString("%1cygintl-8.dll").arg(ubntmpf));
+		rmFile(QString("%1cygwin1.dll").arg(ubntmpf));
 	}
 	instIndvfl("md5sum.exe", QString("%1md5sum.exe").arg(ubntmpf));
 	instIndvfl("cygiconv-2.dll", QString("%1cygiconv-2.dll").arg(ubntmpf));
@@ -3709,12 +3719,12 @@ void unetbootin::runinstusb()
 	if (QFile::exists(syslinuxcommand))
 		rmFile(syslinuxcommand);
 	instIndvfl("ubnsylnx", syslinuxcommand);
-		QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
+	QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
 //	chmod(syslinuxcommand, S_IRUSR|S_IRGRP|S_IROTH|S_IRWXU);
-		if (QFile::exists(extlinuxcommand))
-				rmFile(extlinuxcommand);
-		instIndvfl("ubnexlnx", extlinuxcommand);
-		QFile::setPermissions(extlinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
+	if (QFile::exists(extlinuxcommand))
+	    rmFile(extlinuxcommand);
+	instIndvfl("ubnexlnx", extlinuxcommand);
+	QFile::setPermissions(extlinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
 	#endif
 	#ifdef Q_OS_UNIX
 		isext2 = false;
@@ -3747,8 +3757,8 @@ void unetbootin::runinstusb()
 				pdesc1->setText(tr("Running special syslinux %1 on %2").arg(syslinuxcommand).arg(targetDev));
 				callexternapp(syslinuxcommand, targetDev);
 				rmFile(syslinuxcommand);
+				fininstall();
 			}
-			else
 			#endif
 				callexternapp(syslinuxcommand, targetDev);
 		}

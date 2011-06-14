@@ -32,7 +32,7 @@ void bootiniUndo(QString uninstPathL)
 
 void vistabcdUndo(QString uninstPathL)
 {
-	QSettings vdtustor("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UNetbootin", QSettings::NativeFormat);
+	QSettings vdtustor("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Tuxboot", QSettings::NativeFormat);
 	QVariant warch64varL(QVariant::Bool);
 	warch64varL = vdtustor.value("WArch64");
 	bool warch64L = warch64varL.value<bool>();
@@ -64,7 +64,7 @@ void clearOutDir(QString pDirToDel)
 void ubnUninst()
 {
 	#ifdef Q_OS_UNIX
-	QSettings chkinstL(QSettings::SystemScope, "UNetbootin");
+	QSettings chkinstL(QSettings::SystemScope, "Tuxboot");
         QString uninstPath = "/";
         QString uninstsubDir = QDir::toNativeSeparators(QString("%1boot/").arg(uninstPath));
 	if (QFile::exists(QString("%1ubninit").arg(uninstsubDir)))
@@ -94,7 +94,7 @@ void ubnUninst()
  	{
  		autostrt.remove("UNetbootin Uninstaller");
 	}
-	QSettings chkinstL("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UNetbootin", QSettings::NativeFormat);
+	QSettings chkinstL("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Tuxboot", QSettings::NativeFormat);
 	QVariant uninstvar(QVariant::String);
 	uninstvar = chkinstL.value("Location");
 	QString uninstPath = uninstvar.value<QString>();
@@ -345,7 +345,14 @@ int main(int argc, char **argv)
 	}
 	#endif
 	#ifdef Q_OS_WIN32
-	QSettings chkinst("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Tuxboot\\Tuxboot", QSettings::NativeFormat);
+		QString Compatkey = QString("%1").arg(QDir::toNativeSeparators(app.arguments().at(0)));
+		QSettings CompatFlags("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Layers", QSettings::NativeFormat);
+		CompatFlags.setValue(QDir::toNativeSeparators(Compatkey), "VISTARTM");
+		CompatFlags.sync();
+		QSettings CompatAssist("HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Persisted", QSettings::NativeFormat);
+		CompatAssist.setValue(Compatkey, "0");
+		CompatAssist.sync();
+	QSettings chkinst("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Tuxboot", QSettings::NativeFormat);
 	#endif
 	#ifdef Q_OS_UNIX
 	QSettings chkinst(QSettings::SystemScope, "Tuxboot");

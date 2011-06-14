@@ -98,6 +98,10 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #define NOINITRD
 #endif
 
+#ifdef CLONEZILLA
+#define NODEFAULTBOOT
+#endif
+
 #ifndef UNETBOOTINB
 #define UNETBOOTINB "Tuxboot"
 #define STDUNETBOOTIN

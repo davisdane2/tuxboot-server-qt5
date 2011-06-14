@@ -108,10 +108,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="311"/>
         <location filename="unetbootin.cpp" line="405"/>
         <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3223"/>
-        <location filename="unetbootin.cpp" line="3251"/>
-        <location filename="unetbootin.cpp" line="3387"/>
-        <location filename="unetbootin.cpp" line="3878"/>
+        <location filename="unetbootin.cpp" line="3233"/>
+        <location filename="unetbootin.cpp" line="3261"/>
+        <location filename="unetbootin.cpp" line="3397"/>
+        <location filename="unetbootin.cpp" line="3888"/>
         <source>Hard Disk</source>
         <translation>Pevný disk</translation>
     </message>
@@ -131,10 +131,10 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="1629"/>
         <location filename="unetbootin.cpp" line="2461"/>
         <location filename="unetbootin.cpp" line="2503"/>
-        <location filename="unetbootin.cpp" line="3223"/>
-        <location filename="unetbootin.cpp" line="3251"/>
-        <location filename="unetbootin.cpp" line="3392"/>
-        <location filename="unetbootin.cpp" line="3878"/>
+        <location filename="unetbootin.cpp" line="3233"/>
+        <location filename="unetbootin.cpp" line="3261"/>
+        <location filename="unetbootin.cpp" line="3402"/>
+        <location filename="unetbootin.cpp" line="3888"/>
         <source>USB Drive</source>
         <translation>USB mechanika</translation>
     </message>
@@ -145,7 +145,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="300"/>
         <location filename="unetbootin.cpp" line="526"/>
         <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3299"/>
+        <location filename="unetbootin.cpp" line="3309"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
@@ -153,7 +153,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="190"/>
         <location filename="unetbootin.cpp" line="533"/>
         <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3299"/>
+        <location filename="unetbootin.cpp" line="3309"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -166,7 +166,7 @@ X-Generator: Launchpad (build Unknown)
         <location filename="unetbootin.cpp" line="305"/>
         <location filename="unetbootin.cpp" line="540"/>
         <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3291"/>
+        <location filename="unetbootin.cpp" line="3301"/>
         <source>Floppy</source>
         <translation>Disketa</translation>
     </message>
@@ -355,27 +355,27 @@ X-Generator: Launchpad (build Unknown)
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2566"/>
+        <location filename="unetbootin.cpp" line="2572"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2567"/>
+        <location filename="unetbootin.cpp" line="2573"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2620"/>
+        <location filename="unetbootin.cpp" line="2627"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3700"/>
+        <location filename="unetbootin.cpp" line="3710"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3703"/>
+        <location filename="unetbootin.cpp" line="3713"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -448,55 +448,55 @@ X-Generator: Launchpad (build Unknown)
         <translation>&lt;b&gt;Stiahnuté:&lt;/b&gt; 0 bajtov</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2590"/>
-        <location filename="unetbootin.cpp" line="2605"/>
+        <location filename="unetbootin.cpp" line="2597"/>
+        <location filename="unetbootin.cpp" line="2612"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Stiahnuté:&lt;/b&gt; %1 z %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2696"/>
+        <location filename="unetbootin.cpp" line="2703"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Hľadá sa v &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2700"/>
+        <location filename="unetbootin.cpp" line="2707"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 zhôd v &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2885"/>
+        <location filename="unetbootin.cpp" line="2892"/>
         <source>%1 not found</source>
         <translation>%1 sa nenašlo</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2886"/>
+        <location filename="unetbootin.cpp" line="2893"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 sa nenašlo. Toto je požadované pre %2 inštalačný režim.
 Nainštalujte balík &quot;%3&quot; alebo jeho ekvivalent.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3198"/>
+        <location filename="unetbootin.cpp" line="3208"/>
         <source>(Current)</source>
         <translation>(Aktuálny)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3199"/>
+        <location filename="unetbootin.cpp" line="3209"/>
         <source>(Done)</source>
         <translation>(Hotovo)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3467"/>
+        <location filename="unetbootin.cpp" line="3477"/>
         <source>Configuring grub2 on %1</source>
         <translation>grub2 sa nastavuje na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3479"/>
+        <location filename="unetbootin.cpp" line="3489"/>
         <source>Configuring grldr on %1</source>
         <translation>grldr sa nastavuje na %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3507"/>
+        <location filename="unetbootin.cpp" line="3517"/>
         <source>Configuring grub on %1</source>
         <translation>grub sa nastavuje na %1</translation>
     </message>
@@ -505,18 +505,18 @@ Nainštalujte balík &quot;%3&quot; alebo jeho ekvivalent.</translation>
         <translation type="obsolete">syslinux sa inštaluje do %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3737"/>
+        <location filename="unetbootin.cpp" line="3747"/>
         <source>Installing extlinux to %1</source>
         <translation>extlinux sa inštaluje do %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3747"/>
+        <location filename="unetbootin.cpp" line="3757"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3861"/>
+        <location filename="unetbootin.cpp" line="3871"/>
         <source>Syncing filesystems</source>
         <translation>Synchronizácia súborových systémov</translation>
     </message>
@@ -525,7 +525,7 @@ Nainštalujte balík &quot;%3&quot; alebo jeho ekvivalent.</translation>
         <translation type="obsolete">Po reštarte zvoľte </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3880"/>
+        <location filename="unetbootin.cpp" line="3890"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Po reštarte zvoľte v BIOSe zavádzanie systému z USB.%1
@@ -961,12 +961,12 @@ p, li { white-space: pre-wrap; }
         <translation>%2 je potrebné spustiť ako root. Zatvorte a spustite s použitím nasledujúceho:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;alebo:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="357"/>
+        <location filename="main.cpp" line="364"/>
         <source>%1 Uninstaller</source>
         <translation>%1 Odinštalátor</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="358"/>
+        <location filename="main.cpp" line="365"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>%1 je už nainštalované. Odstrániť súčasnú verziu?</translation>
     </message>
