@@ -1,7 +1,7 @@
 <RCC>
     <qresource prefix="/">
-        <file>memdisk</file>
-        <file>menu.c32</file>
+        <file>embedfiles/memdisk</file>
+        <file>embedfiles/menu.c32</file>
         <file>i18n/tuxboot_am.qm</file>
         <file>i18n/tuxboot_ar.qm</file>
         <file>i18n/tuxboot_ast.qm</file>
@@ -45,9 +45,9 @@
         <file>i18n/tuxboot_vi.qm</file>
         <file>i18n/tuxboot_zh_CN.qm</file>
         <file>i18n/tuxboot_zh_TW.qm</file>
-        <file>clonezilla.png</file>
-        <file>drbl.png</file>
-        <file>gparted.png</file>
-        <file>tux2live.png</file>
+        <file>logos/clonezilla.png</file>
+        <file>logos/drbl.png</file>
+        <file>logos/gparted.png</file>
+        <file>logos/tux2live.png</file>
     </qresource>
 </RCC>
