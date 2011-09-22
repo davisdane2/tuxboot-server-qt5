@@ -1,11 +1,11 @@
 [Desktop Entry]
 Version=1.0
-Name=UNetbootin
+Name=Tuxboot
 Comment=Tool for creating Live USB drives
 Categories=Application;System;
-Exec=/usr/bin/unetbootin
+Exec=/usr/bin/tuxboot
 Terminal=false
 Type=Application
-Name[en_US]=UNetbootin
-GenericName[en_US]=UNetbootin
+Name[en_US]=Tuxboot
+GenericName[en_US]=Tuxboot
 Comment[en_US]=Tool for creating Live USB drives

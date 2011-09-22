@@ -39,8 +39,8 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">&lt;b&gt;Домашняя страница:&lt;/b&gt; &lt;a href=&quot;http://www.kubuntu.org/&quot;&gt;http://www.kubuntu.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Описание:&lt;/b&gt; Kubuntu - официальный вариант Ubuntu, использует в качестве графической среды KDE.&lt;br/&gt;&lt;b&gt;Примечания к установке:&lt;/b&gt; Live версия позволяет загрузиться в режиме Live Mode, откуда можно запустить установку системы. Версия NetInstall предусматривает установку по FTP, в том числе установку Xubuntu и других официальных модификаций Ubuntu.</translation>
     </message>
     <message>
-        <source>UNetbootin</source>
-        <translation type="obsolete">UNetbootin</translation>
+        <source>Tuxboot</source>
+        <translation type="obsolete">Tuxboot</translation>
     </message>
     <message>
         <source>Distribution</source>
@@ -181,22 +181,22 @@ Reboot now?</source>
     </message>
     <message>
         <source>Hard Disk</source>
-        <comment>unetbootin#6</comment>
+        <comment>tuxboot#6</comment>
         <translation type="obsolete">Жёсткий диск</translation>
     </message>
     <message>
         <source>USB Drive</source>
-        <comment>unetbootin#7</comment>
+        <comment>tuxboot#7</comment>
         <translation type="obsolete">USB диск</translation>
     </message>
     <message>
         <source>ISO</source>
-        <comment>unetbootin#8</comment>
+        <comment>tuxboot#8</comment>
         <translation type="obsolete">ISO</translation>
     </message>
     <message>
         <source>Floppy</source>
-        <comment>unetbootin#9</comment>
+        <comment>tuxboot#9</comment>
         <translation type="obsolete">Флоппи-диск</translation>
     </message>
     <message>
@@ -239,99 +239,99 @@ Reboot now?</source>
     </message>
 </context>
 <context>
-    <name>unetbootin</name>
+    <name>tuxboot</name>
     <message>
-        <location filename="unetbootin.cpp" line="187"/>
-        <location filename="unetbootin.cpp" line="266"/>
-        <location filename="unetbootin.cpp" line="267"/>
-        <location filename="unetbootin.cpp" line="311"/>
-        <location filename="unetbootin.cpp" line="405"/>
-        <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3397"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="187"/>
+        <location filename="tuxboot.cpp" line="266"/>
+        <location filename="tuxboot.cpp" line="267"/>
+        <location filename="tuxboot.cpp" line="311"/>
+        <location filename="tuxboot.cpp" line="405"/>
+        <location filename="tuxboot.cpp" line="497"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3397"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>Hard Disk</source>
         <translation>Жёсткий диск</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="188"/>
-        <location filename="unetbootin.cpp" line="247"/>
-        <location filename="unetbootin.cpp" line="263"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="313"/>
-        <location filename="unetbootin.cpp" line="409"/>
-        <location filename="unetbootin.cpp" line="501"/>
-        <location filename="unetbootin.cpp" line="788"/>
-        <location filename="unetbootin.cpp" line="804"/>
-        <location filename="unetbootin.cpp" line="1027"/>
-        <location filename="unetbootin.cpp" line="1558"/>
-        <location filename="unetbootin.cpp" line="1616"/>
-        <location filename="unetbootin.cpp" line="1629"/>
-        <location filename="unetbootin.cpp" line="2461"/>
-        <location filename="unetbootin.cpp" line="2503"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3402"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="188"/>
+        <location filename="tuxboot.cpp" line="247"/>
+        <location filename="tuxboot.cpp" line="263"/>
+        <location filename="tuxboot.cpp" line="264"/>
+        <location filename="tuxboot.cpp" line="313"/>
+        <location filename="tuxboot.cpp" line="409"/>
+        <location filename="tuxboot.cpp" line="501"/>
+        <location filename="tuxboot.cpp" line="788"/>
+        <location filename="tuxboot.cpp" line="804"/>
+        <location filename="tuxboot.cpp" line="1027"/>
+        <location filename="tuxboot.cpp" line="1558"/>
+        <location filename="tuxboot.cpp" line="1616"/>
+        <location filename="tuxboot.cpp" line="1629"/>
+        <location filename="tuxboot.cpp" line="2461"/>
+        <location filename="tuxboot.cpp" line="2503"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3402"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>USB Drive</source>
         <translation>Устройство USB</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="189"/>
-        <location filename="unetbootin.cpp" line="211"/>
-        <location filename="unetbootin.cpp" line="212"/>
-        <location filename="unetbootin.cpp" line="300"/>
-        <location filename="unetbootin.cpp" line="526"/>
-        <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="189"/>
+        <location filename="tuxboot.cpp" line="211"/>
+        <location filename="tuxboot.cpp" line="212"/>
+        <location filename="tuxboot.cpp" line="300"/>
+        <location filename="tuxboot.cpp" line="526"/>
+        <location filename="tuxboot.cpp" line="528"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>ISO</source>
         <translation>Образ диска</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="533"/>
-        <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="190"/>
+        <location filename="tuxboot.cpp" line="533"/>
+        <location filename="tuxboot.cpp" line="535"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="191"/>
-        <location filename="unetbootin.cpp" line="203"/>
-        <location filename="unetbootin.cpp" line="204"/>
-        <location filename="unetbootin.cpp" line="207"/>
-        <location filename="unetbootin.cpp" line="208"/>
-        <location filename="unetbootin.cpp" line="305"/>
-        <location filename="unetbootin.cpp" line="540"/>
-        <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3301"/>
+        <location filename="tuxboot.cpp" line="191"/>
+        <location filename="tuxboot.cpp" line="203"/>
+        <location filename="tuxboot.cpp" line="204"/>
+        <location filename="tuxboot.cpp" line="207"/>
+        <location filename="tuxboot.cpp" line="208"/>
+        <location filename="tuxboot.cpp" line="305"/>
+        <location filename="tuxboot.cpp" line="540"/>
+        <location filename="tuxboot.cpp" line="541"/>
+        <location filename="tuxboot.cpp" line="3301"/>
         <source>Floppy</source>
         <translation>Дисковод гибких дисков</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="225"/>
-        <location filename="unetbootin.cpp" line="229"/>
-        <location filename="unetbootin.cpp" line="233"/>
-        <location filename="unetbootin.cpp" line="237"/>
-        <location filename="unetbootin.cpp" line="243"/>
-        <location filename="unetbootin.cpp" line="255"/>
-        <location filename="unetbootin.cpp" line="256"/>
+        <location filename="tuxboot.cpp" line="225"/>
+        <location filename="tuxboot.cpp" line="229"/>
+        <location filename="tuxboot.cpp" line="233"/>
+        <location filename="tuxboot.cpp" line="237"/>
+        <location filename="tuxboot.cpp" line="243"/>
+        <location filename="tuxboot.cpp" line="255"/>
+        <location filename="tuxboot.cpp" line="256"/>
         <source>either</source>
         <translation>любой</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>Open Disk Image File</source>
         <translation>Открыть файл образа диска</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>All Files (*)</source>
         <translation>Все файлы (*)</translation>
     </message>
@@ -348,42 +348,42 @@ Reboot now?</source>
         <translation type="obsolete">Открыть файл конфигурации загрузчика</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="792"/>
+        <location filename="tuxboot.cpp" line="792"/>
         <source>Insert a USB flash drive</source>
         <translation>Подключите USB-накопитель</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="793"/>
+        <location filename="tuxboot.cpp" line="793"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Не найдено USB-накопителей. Если устройство подключено, попробуйте переформатировать его в FAT32.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="808"/>
+        <location filename="tuxboot.cpp" line="808"/>
         <source>%1 not mounted</source>
         <translation>%1 не смонтирован</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="809"/>
+        <location filename="tuxboot.cpp" line="809"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Необходимо сначала примонтировать USB-накопитель %1 к точке монтирования. Большинство дистрибутивов делают это автоматически после переподключения USB-накопителя.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="824"/>
+        <location filename="tuxboot.cpp" line="824"/>
         <source>Select a distro</source>
         <translation>Выберите дистрибутив</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="825"/>
+        <location filename="tuxboot.cpp" line="825"/>
         <source>You must select a distribution to load.</source>
         <translation>Вы должны выбрать дистрибутив для загрузки</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="839"/>
+        <location filename="tuxboot.cpp" line="839"/>
         <source>Select a disk image file</source>
         <translation>Выберите файл образа диска</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="840"/>
+        <location filename="tuxboot.cpp" line="840"/>
         <source>You must select a disk image file to load.</source>
         <translation>Вы должны выбрать файл образа диска для загрузки.</translation>
     </message>
@@ -396,12 +396,12 @@ Reboot now?</source>
         <translation type="obsolete">Необходимо выбрать ядро и/или initrd файл для загрузки.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="854"/>
+        <location filename="tuxboot.cpp" line="854"/>
         <source>Diskimage file not found</source>
         <translation>Файл образа диска не найден</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="855"/>
+        <location filename="tuxboot.cpp" line="855"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>Заданный файл образа диска %1 не существует.</translation>
     </message>
@@ -422,220 +422,220 @@ Reboot now?</source>
         <translation type="obsolete">Заданный файл initrd %1 не существует.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="869"/>
+        <location filename="tuxboot.cpp" line="869"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="973"/>
+        <location filename="tuxboot.cpp" line="973"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 существует, переписать?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="974"/>
+        <location filename="tuxboot.cpp" line="974"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>Файл %1 уже существует. Нажмите &apos;Да для всех&apos;, чтобы переписать его и не спрашивать больше, &apos;Да&apos;, чтобы выборочно переписать файлы и &apos;Нет&apos; оставить существующую версию. Если сомневаетесь, нажмите &apos;Да для всех&apos;.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1000"/>
+        <location filename="tuxboot.cpp" line="1000"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>% не хватает свободного места, отменить установку?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1001"/>
+        <location filename="tuxboot.cpp" line="1001"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>В каталоге %1 нет места. Нажмите &apos;Да&apos; для прекращения установки, &apos;Нет&apos; для игнорирования этой ошибки и попытаться продолжить установку или &apos;Нет для всех&apos; для игнорирования всех ошибок о нехватке места.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1095"/>
+        <location filename="tuxboot.cpp" line="1095"/>
         <source>Locating kernel file in %1</source>
         <translation>Размещение файла ядра в %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1136"/>
+        <location filename="tuxboot.cpp" line="1136"/>
         <source>Copying kernel file from %1</source>
         <translation>Копирование ядра из %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1142"/>
+        <location filename="tuxboot.cpp" line="1142"/>
         <source>Locating initrd file in %1</source>
         <translation>Размещение файла initrd в %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1183"/>
+        <location filename="tuxboot.cpp" line="1183"/>
         <source>Copying initrd file from %1</source>
         <translation>Копирование файла initrd из %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1189"/>
-        <location filename="unetbootin.cpp" line="1249"/>
+        <location filename="tuxboot.cpp" line="1189"/>
+        <location filename="tuxboot.cpp" line="1249"/>
         <source>Extracting bootloader configuration</source>
         <translation>Извлечение конфигурации загрузчика</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1464"/>
-        <location filename="unetbootin.cpp" line="1490"/>
+        <location filename="tuxboot.cpp" line="1464"/>
+        <location filename="tuxboot.cpp" line="1490"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Распаковываю сжатый iso-образ:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1737"/>
+        <location filename="tuxboot.cpp" line="1737"/>
         <source>Copying file, please wait...</source>
         <translation>Копирование файла. Пожалуйста, подождите...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1740"/>
+        <location filename="tuxboot.cpp" line="1740"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Скопировано:&lt;/b&gt; 0 байт</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2572"/>
+        <location filename="tuxboot.cpp" line="2572"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2573"/>
+        <location filename="tuxboot.cpp" line="2573"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2627"/>
+        <location filename="tuxboot.cpp" line="2627"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Скопировано:&lt;/b&gt; %1 из %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3710"/>
+        <location filename="tuxboot.cpp" line="3710"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3713"/>
+        <location filename="tuxboot.cpp" line="3713"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="tuxboot.cpp" line="1778"/>
         <source>Extracting files, please wait...</source>
         <translation>Распаковка файлов, пожалуйста, подождите...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1779"/>
+        <location filename="tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Архив:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1780"/>
+        <location filename="tuxboot.cpp" line="1780"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Источник:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1781"/>
+        <location filename="tuxboot.cpp" line="1781"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Назначение:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="tuxboot.cpp" line="1782"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Распаковано:&lt;/b&gt; 0 of %1 файлов</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1785"/>
+        <location filename="tuxboot.cpp" line="1785"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Источник:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1786"/>
+        <location filename="tuxboot.cpp" line="1786"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Назначение:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1787"/>
+        <location filename="tuxboot.cpp" line="1787"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Распаковано:&lt;/b&gt; %1 of %2 файлов</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2445"/>
+        <location filename="tuxboot.cpp" line="2445"/>
         <source>Downloading files, please wait...</source>
         <translation>Закачка файлов, пожалуйста, подождите...</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1738"/>
-        <location filename="unetbootin.cpp" line="2446"/>
+        <location filename="tuxboot.cpp" line="1738"/>
+        <location filename="tuxboot.cpp" line="2446"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Источник:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="870"/>
+        <location filename="tuxboot.cpp" line="870"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1739"/>
-        <location filename="unetbootin.cpp" line="2447"/>
+        <location filename="tuxboot.cpp" line="1739"/>
+        <location filename="tuxboot.cpp" line="2447"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Назначение:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2448"/>
+        <location filename="tuxboot.cpp" line="2448"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Загружено:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2597"/>
-        <location filename="unetbootin.cpp" line="2612"/>
+        <location filename="tuxboot.cpp" line="2597"/>
+        <location filename="tuxboot.cpp" line="2612"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Загружено:&lt;/b&gt; %1 из %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2703"/>
+        <location filename="tuxboot.cpp" line="2703"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Поиск в &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2707"/>
+        <location filename="tuxboot.cpp" line="2707"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 совпадает в &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2892"/>
+        <location filename="tuxboot.cpp" line="2892"/>
         <source>%1 not found</source>
         <translation>%1 не найден</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2893"/>
+        <location filename="tuxboot.cpp" line="2893"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 не найден. Это необходимо для режима установки %2.
 Установите пакет &quot;%3&quot; или его эквивалент в используемом дистрибутиве.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3208"/>
+        <location filename="tuxboot.cpp" line="3208"/>
         <source>(Current)</source>
         <translation>(Текущий)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3209"/>
+        <location filename="tuxboot.cpp" line="3209"/>
         <source>(Done)</source>
         <translation>(Выполнено)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3477"/>
+        <location filename="tuxboot.cpp" line="3477"/>
         <source>Configuring grub2 on %1</source>
         <translation>Конфигурирование grub2 на %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3489"/>
+        <location filename="tuxboot.cpp" line="3489"/>
         <source>Configuring grldr on %1</source>
         <translation>Конфигурирование grldr на %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3517"/>
+        <location filename="tuxboot.cpp" line="3517"/>
         <source>Configuring grub on %1</source>
         <translation>Конфигурирование grub на %1</translation>
     </message>
@@ -644,18 +644,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Установка syslinux в %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3747"/>
+        <location filename="tuxboot.cpp" line="3747"/>
         <source>Installing extlinux to %1</source>
         <translation>Установка extlinux в %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3757"/>
+        <location filename="tuxboot.cpp" line="3757"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="tuxboot.cpp" line="3871"/>
         <source>Syncing filesystems</source>
         <translation>Синхронизую файловую систему</translation>
     </message>
@@ -664,7 +664,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">После перезагрузки выберите </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3890"/>
+        <location filename="tuxboot.cpp" line="3890"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>После перезагрузки выберите в BIOS опцию загрузки с USB.%1
@@ -720,7 +720,7 @@ Reboot now?</source>
 *ВАЖНО* После перезагрузки проигнорируйте любые сообщения об ошибках и вернитесь обратно, если будет затребован CD-диск. В главном меню выберите пункт &apos;Start Installation&apos;, в качестве источника укажите &apos;Network&apos; с протоколом &apos;HTTP&apos;. На запрос имени сервера введите &apos;download.opensuse.org&apos;, а имени каталога - &apos;/distribution/%1/repo/oss&apos;.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="820"/>
+        <location filename="tuxboot.cpp" line="820"/>
         <source>== Select Distribution ==</source>
         <translation>== Выберите дистрибутив ==</translation>
     </message>
@@ -729,8 +729,8 @@ Reboot now?</source>
         <translation type="obsolete">== Выберите версию ==</translation>
     </message>
     <message>
-        <source>Welcome to &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
-        <translation type="obsolete">Добро пожаловать в &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;, Universal Netboot Installer. Использование: &lt;ol&gt;&lt;li&gt;Выберите дистрибутив операционной системы и версию для загрузки из списка либо укажите файлы вручную ниже.&lt;/li&gt;&lt;li&gt;Выберите тип установки и нажмите OK для начала процесса.&lt;/li&gt;&lt;/ol&gt;</translation>
+        <source>Welcome to &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
+        <translation type="obsolete">Добро пожаловать в &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;, Universal Netboot Installer. Использование: &lt;ol&gt;&lt;li&gt;Выберите дистрибутив операционной системы и версию для загрузки из списка либо укажите файлы вручную ниже.&lt;/li&gt;&lt;li&gt;Выберите тип установки и нажмите OK для начала процесса.&lt;/li&gt;&lt;/ol&gt;</translation>
     </message>
     <message>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.archlinux.org/&quot;&gt;http://www.archlinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Arch Linux is a lightweight distribution optimized for speed and flexibility.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The default version allows for installation over the internet (FTP).</source>
@@ -913,8 +913,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="53"/>
-        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Домашняя страница:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Описание:&lt;/b&gt; Elive - основанный на Debian дистрибутив с оконным менеджером Enlightenment.&lt;br/&gt;&lt;b&gt;Примечания к установке:&lt;/b&gt; Live-версия позволяет загрузиться в режиме Live, оттуда же можно запустить установку системы. Устанавливается версия Unstable, а не &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;версия Stable&lt;/a&gt; . Этот установщик основан на &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Домашняя страница:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Описание:&lt;/b&gt; Elive - основанный на Debian дистрибутив с оконным менеджером Enlightenment.&lt;br/&gt;&lt;b&gt;Примечания к установке:&lt;/b&gt; Live-версия позволяет загрузиться в режиме Live, оттуда же можно запустить установку системы. Устанавливается версия Unstable, а не &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;версия Stable&lt;/a&gt; . Этот установщик основан на &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="61"/>
@@ -933,8 +933,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="85"/>
-        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Домашняя страница:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Описание:&lt;/b&gt; SliTaz - облегченный, ориентированный на настольные системы микродистрибутив.&lt;br/&gt;&lt;b&gt;Примечания к установке:&lt;/b&gt; В версии Live система целиком загружается в оперативную память и запускается оттуда, поэтому установка не обязательна. Этот установщик основан на &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Домашняя страница:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Описание:&lt;/b&gt; SliTaz - облегченный, ориентированный на настольные системы микродистрибутив.&lt;br/&gt;&lt;b&gt;Примечания к установке:&lt;/b&gt; В версии Live система целиком загружается в оперативную память и запускается оттуда, поэтому установка не обязательна. Этот установщик основан на &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="93"/>
@@ -991,42 +991,42 @@ Reboot now?</source>
     </message>
 </context>
 <context>
-    <name>unetbootinui</name>
+    <name>tuxbootui</name>
     <message>
-        <location filename="unetbootin.ui" line="20"/>
+        <location filename="tuxboot.ui" line="20"/>
         <source>Tuxboot</source>
-        <oldsource>Unetbootin</oldsource>
-        <translation type="unfinished">Unetbootin</translation>
+        <oldsource>Tuxboot</oldsource>
+        <translation type="unfinished">Tuxboot</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="44"/>
-        <location filename="unetbootin.ui" line="65"/>
+        <location filename="tuxboot.ui" line="44"/>
+        <location filename="tuxboot.ui" line="65"/>
         <source>Select from a list of supported distributions</source>
         <translation>Список поддерживаемых дистрибутивов</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="47"/>
+        <location filename="tuxboot.ui" line="47"/>
         <source>On-Line Distribution</source>
         <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished">&amp;Дистрибутив</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="100"/>
+        <location filename="tuxboot.ui" line="100"/>
         <source>Update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="97"/>
+        <location filename="tuxboot.ui" line="97"/>
         <source>Update distro version list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="147"/>
+        <location filename="tuxboot.ui" line="147"/>
         <source>Specify a disk image file to load</source>
         <translation>Файл образа диска для загрузки</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="150"/>
+        <location filename="tuxboot.ui" line="150"/>
         <source>Pre Downloaded</source>
         <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished">Образ &amp;диска</translation>
@@ -1040,12 +1040,12 @@ Reboot now?</source>
         <translation type="obsolete">&amp;Другой</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="249"/>
+        <location filename="tuxboot.ui" line="249"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="252"/>
+        <location filename="tuxboot.ui" line="252"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1062,109 +1062,109 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">&amp;Форматировать носитель (стереть все данные)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="tuxboot.ui" line="328"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="331"/>
+        <location filename="tuxboot.ui" line="331"/>
         <source>Return</source>
         <translation>Назад</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="338"/>
+        <location filename="tuxboot.ui" line="338"/>
         <source>Cancel</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="341"/>
+        <location filename="tuxboot.ui" line="341"/>
         <source>Esc</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="386"/>
+        <location filename="tuxboot.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Перезагрузить сейчас</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="393"/>
+        <location filename="tuxboot.ui" line="393"/>
         <source>Exit</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="485"/>
+        <location filename="tuxboot.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. Загрузка файлов</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="492"/>
+        <location filename="tuxboot.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Извлечение и копирование файлов</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="499"/>
+        <location filename="tuxboot.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Установка загрузчика</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="506"/>
+        <location filename="tuxboot.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Установка завершена. Перезагрузка</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="302"/>
-        <location filename="unetbootin.ui" line="321"/>
+        <location filename="tuxboot.ui" line="302"/>
+        <location filename="tuxboot.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Диск для установки</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="259"/>
+        <location filename="tuxboot.ui" line="259"/>
         <source>check iso file with md5sum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="262"/>
+        <location filename="tuxboot.ui" line="262"/>
         <source>MD5 Check</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="305"/>
+        <location filename="tuxboot.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>Нос&amp;итель:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="276"/>
-        <location filename="unetbootin.ui" line="295"/>
+        <location filename="tuxboot.ui" line="276"/>
+        <location filename="tuxboot.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Тип диска для установки</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="279"/>
+        <location filename="tuxboot.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>&amp;Тип:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="81"/>
+        <location filename="tuxboot.ui" line="81"/>
         <source>Select the distribution version</source>
         <translation>Версия дистрибутива</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="186"/>
+        <location filename="tuxboot.ui" line="186"/>
         <source>Specify a CD image (ISO or ZIP) file to load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="218"/>
+        <location filename="tuxboot.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>Файл образа диска</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="221"/>
+        <location filename="tuxboot.ui" line="221"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="172"/>
+        <location filename="tuxboot.ui" line="172"/>
         <source>Select the disk image type</source>
         <translation>Тип образа диска</translation>
     </message>
@@ -1197,7 +1197,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Параметры и опции, передаваемые ядру</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="235"/>
+        <location filename="tuxboot.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1206,7 +1206,7 @@ p, li { white-space: pre-wrap; }
         <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;p, li { white-space: pre-wrap; }&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Если эта &lt;span style=&quot; font-weight:600;&quot;&gt;потенциально опасная&lt;/span&gt; опция включена, будут показаны все диски в раскрывающемся списке &quot;Диск:&quot;. Рекомендуется включать эту опцию только при полной уверенности в совершаемых действиях. С большой вероятностью установка не удастся, или приведет к проблемам с загрузкой системы.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="242"/>
+        <location filename="tuxboot.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>Показать &amp;все носители (используйте с осторожностью)</translation>
     </message>

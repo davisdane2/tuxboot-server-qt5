@@ -55,8 +55,8 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">&lt;b&gt;下载：&lt;/b&gt; %1 of %2 bytes</translation>
     </message>
     <message>
-        <source>UNetbootin</source>
-        <translation type="obsolete">UNetbootin</translation>
+        <source>Tuxboot</source>
+        <translation type="obsolete">Tuxboot</translation>
     </message>
     <message>
         <source>Distribution</source>
@@ -224,22 +224,22 @@ Reboot now?</source>
     </message>
     <message>
         <source>Hard Disk</source>
-        <comment>unetbootin#6</comment>
+        <comment>tuxboot#6</comment>
         <translation type="obsolete">硬盘</translation>
     </message>
     <message>
         <source>USB Drive</source>
-        <comment>unetbootin#7</comment>
+        <comment>tuxboot#7</comment>
         <translation type="obsolete">USB设备</translation>
     </message>
     <message>
         <source>ISO</source>
-        <comment>unetbootin#8</comment>
+        <comment>tuxboot#8</comment>
         <translation type="obsolete">ISO</translation>
     </message>
     <message>
         <source>Floppy</source>
-        <comment>unetbootin#9</comment>
+        <comment>tuxboot#9</comment>
         <translation type="obsolete">软盘</translation>
     </message>
     <message>
@@ -266,99 +266,99 @@ Reboot now?</source>
     </message>
 </context>
 <context>
-    <name>unetbootin</name>
+    <name>tuxboot</name>
     <message>
-        <location filename="unetbootin.cpp" line="187"/>
-        <location filename="unetbootin.cpp" line="266"/>
-        <location filename="unetbootin.cpp" line="267"/>
-        <location filename="unetbootin.cpp" line="311"/>
-        <location filename="unetbootin.cpp" line="405"/>
-        <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3397"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="187"/>
+        <location filename="tuxboot.cpp" line="266"/>
+        <location filename="tuxboot.cpp" line="267"/>
+        <location filename="tuxboot.cpp" line="311"/>
+        <location filename="tuxboot.cpp" line="405"/>
+        <location filename="tuxboot.cpp" line="497"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3397"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>Hard Disk</source>
         <translation>Hard Disk</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="188"/>
-        <location filename="unetbootin.cpp" line="247"/>
-        <location filename="unetbootin.cpp" line="263"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="313"/>
-        <location filename="unetbootin.cpp" line="409"/>
-        <location filename="unetbootin.cpp" line="501"/>
-        <location filename="unetbootin.cpp" line="788"/>
-        <location filename="unetbootin.cpp" line="804"/>
-        <location filename="unetbootin.cpp" line="1027"/>
-        <location filename="unetbootin.cpp" line="1558"/>
-        <location filename="unetbootin.cpp" line="1616"/>
-        <location filename="unetbootin.cpp" line="1629"/>
-        <location filename="unetbootin.cpp" line="2461"/>
-        <location filename="unetbootin.cpp" line="2503"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3402"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="188"/>
+        <location filename="tuxboot.cpp" line="247"/>
+        <location filename="tuxboot.cpp" line="263"/>
+        <location filename="tuxboot.cpp" line="264"/>
+        <location filename="tuxboot.cpp" line="313"/>
+        <location filename="tuxboot.cpp" line="409"/>
+        <location filename="tuxboot.cpp" line="501"/>
+        <location filename="tuxboot.cpp" line="788"/>
+        <location filename="tuxboot.cpp" line="804"/>
+        <location filename="tuxboot.cpp" line="1027"/>
+        <location filename="tuxboot.cpp" line="1558"/>
+        <location filename="tuxboot.cpp" line="1616"/>
+        <location filename="tuxboot.cpp" line="1629"/>
+        <location filename="tuxboot.cpp" line="2461"/>
+        <location filename="tuxboot.cpp" line="2503"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3402"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>USB Drive</source>
         <translation>USB 驱动器</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="189"/>
-        <location filename="unetbootin.cpp" line="211"/>
-        <location filename="unetbootin.cpp" line="212"/>
-        <location filename="unetbootin.cpp" line="300"/>
-        <location filename="unetbootin.cpp" line="526"/>
-        <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="189"/>
+        <location filename="tuxboot.cpp" line="211"/>
+        <location filename="tuxboot.cpp" line="212"/>
+        <location filename="tuxboot.cpp" line="300"/>
+        <location filename="tuxboot.cpp" line="526"/>
+        <location filename="tuxboot.cpp" line="528"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="533"/>
-        <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="190"/>
+        <location filename="tuxboot.cpp" line="533"/>
+        <location filename="tuxboot.cpp" line="535"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="191"/>
-        <location filename="unetbootin.cpp" line="203"/>
-        <location filename="unetbootin.cpp" line="204"/>
-        <location filename="unetbootin.cpp" line="207"/>
-        <location filename="unetbootin.cpp" line="208"/>
-        <location filename="unetbootin.cpp" line="305"/>
-        <location filename="unetbootin.cpp" line="540"/>
-        <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3301"/>
+        <location filename="tuxboot.cpp" line="191"/>
+        <location filename="tuxboot.cpp" line="203"/>
+        <location filename="tuxboot.cpp" line="204"/>
+        <location filename="tuxboot.cpp" line="207"/>
+        <location filename="tuxboot.cpp" line="208"/>
+        <location filename="tuxboot.cpp" line="305"/>
+        <location filename="tuxboot.cpp" line="540"/>
+        <location filename="tuxboot.cpp" line="541"/>
+        <location filename="tuxboot.cpp" line="3301"/>
         <source>Floppy</source>
         <translation>软盘</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="225"/>
-        <location filename="unetbootin.cpp" line="229"/>
-        <location filename="unetbootin.cpp" line="233"/>
-        <location filename="unetbootin.cpp" line="237"/>
-        <location filename="unetbootin.cpp" line="243"/>
-        <location filename="unetbootin.cpp" line="255"/>
-        <location filename="unetbootin.cpp" line="256"/>
+        <location filename="tuxboot.cpp" line="225"/>
+        <location filename="tuxboot.cpp" line="229"/>
+        <location filename="tuxboot.cpp" line="233"/>
+        <location filename="tuxboot.cpp" line="237"/>
+        <location filename="tuxboot.cpp" line="243"/>
+        <location filename="tuxboot.cpp" line="255"/>
+        <location filename="tuxboot.cpp" line="256"/>
         <source>either</source>
         <translation>两者任选其一</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>Open Disk Image File</source>
         <translation>打开磁盘镜像文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -375,42 +375,42 @@ Reboot now?</source>
         <translation type="obsolete">载入引导配置文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="792"/>
+        <location filename="tuxboot.cpp" line="792"/>
         <source>Insert a USB flash drive</source>
         <translation>插入USB驱动器</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="793"/>
+        <location filename="tuxboot.cpp" line="793"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>没有发现USB驱动器。如果您已经插入USB驱动器，请尝试重新格式化为FAT32格式。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="808"/>
+        <location filename="tuxboot.cpp" line="808"/>
         <source>%1 not mounted</source>
         <translation>%1 没有挂载</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="809"/>
+        <location filename="tuxboot.cpp" line="809"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>你必须首先在 %1 挂载驱动器。大部分发行版本会在您移除并且重新插入USB驱动器后自动执行该操作。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="824"/>
+        <location filename="tuxboot.cpp" line="824"/>
         <source>Select a distro</source>
         <translation>选择一个发行版本</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="825"/>
+        <location filename="tuxboot.cpp" line="825"/>
         <source>You must select a distribution to load.</source>
         <translation>你必须选择加载一个发行版本。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="839"/>
+        <location filename="tuxboot.cpp" line="839"/>
         <source>Select a disk image file</source>
         <translation>选择一个磁盘镜像文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="840"/>
+        <location filename="tuxboot.cpp" line="840"/>
         <source>You must select a disk image file to load.</source>
         <translation>你必须选择加载一个磁盘镜像文件。</translation>
     </message>
@@ -423,12 +423,12 @@ Reboot now?</source>
         <translation type="obsolete">你必须选择加载一个内核 和/或 initrd 文件。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="854"/>
+        <location filename="tuxboot.cpp" line="854"/>
         <source>Diskimage file not found</source>
         <translation>没有找到磁盘镜像文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="855"/>
+        <location filename="tuxboot.cpp" line="855"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>指定的磁盘镜像文件 %1 不存在。</translation>
     </message>
@@ -449,220 +449,220 @@ Reboot now?</source>
         <translation type="obsolete">指定 initrd 文件 %1 不存在。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="869"/>
+        <location filename="tuxboot.cpp" line="869"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="973"/>
+        <location filename="tuxboot.cpp" line="973"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 已经存在，是否覆盖？</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="974"/>
+        <location filename="tuxboot.cpp" line="974"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>文件 %1 已经存在。单击 &apos;Yes to All&apos; 进行覆盖并且不再提示， &apos;Yes&apos; 覆盖单个文件， 而 &apos;No&apos; 保留你现在的版本。 如果不能确定，单击 &apos;Yes to All&apos;。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1000"/>
+        <location filename="tuxboot.cpp" line="1000"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 空间不够。放弃安装？</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1001"/>
+        <location filename="tuxboot.cpp" line="1001"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>目录 %1 空间不够。按 “是” 放弃安装，按 “否” 忽略这个错误并继续安装，按 “全部选否” 忽略所有“空间不够”之类的错误。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1095"/>
+        <location filename="tuxboot.cpp" line="1095"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1136"/>
+        <location filename="tuxboot.cpp" line="1136"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1142"/>
+        <location filename="tuxboot.cpp" line="1142"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1183"/>
+        <location filename="tuxboot.cpp" line="1183"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1189"/>
-        <location filename="unetbootin.cpp" line="1249"/>
+        <location filename="tuxboot.cpp" line="1189"/>
+        <location filename="tuxboot.cpp" line="1249"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1464"/>
-        <location filename="unetbootin.cpp" line="1490"/>
+        <location filename="tuxboot.cpp" line="1464"/>
+        <location filename="tuxboot.cpp" line="1490"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;解压缩iso镜像文件：&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1737"/>
+        <location filename="tuxboot.cpp" line="1737"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1740"/>
+        <location filename="tuxboot.cpp" line="1740"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2572"/>
+        <location filename="tuxboot.cpp" line="2572"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2573"/>
+        <location filename="tuxboot.cpp" line="2573"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2627"/>
+        <location filename="tuxboot.cpp" line="2627"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3710"/>
+        <location filename="tuxboot.cpp" line="3710"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3713"/>
+        <location filename="tuxboot.cpp" line="3713"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="tuxboot.cpp" line="1778"/>
         <source>Extracting files, please wait...</source>
         <translation>正在抽取文件，请稍等……</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1779"/>
+        <location filename="tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;存档：&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1780"/>
+        <location filename="tuxboot.cpp" line="1780"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;来源：&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1781"/>
+        <location filename="tuxboot.cpp" line="1781"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;目标：&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="tuxboot.cpp" line="1782"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;抽取：&lt;/b&gt;0 of %1 files</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1785"/>
+        <location filename="tuxboot.cpp" line="1785"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;来源：&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1786"/>
+        <location filename="tuxboot.cpp" line="1786"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;目标：&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1787"/>
+        <location filename="tuxboot.cpp" line="1787"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;抽取：&lt;/b&gt; %1 of %2 files</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2445"/>
+        <location filename="tuxboot.cpp" line="2445"/>
         <source>Downloading files, please wait...</source>
         <translation>正在下载文件，请稍候……</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1738"/>
-        <location filename="unetbootin.cpp" line="2446"/>
+        <location filename="tuxboot.cpp" line="1738"/>
+        <location filename="tuxboot.cpp" line="2446"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;来源：&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="870"/>
+        <location filename="tuxboot.cpp" line="870"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1739"/>
-        <location filename="unetbootin.cpp" line="2447"/>
+        <location filename="tuxboot.cpp" line="1739"/>
+        <location filename="tuxboot.cpp" line="2447"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;目标：&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2448"/>
+        <location filename="tuxboot.cpp" line="2448"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;下载：&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2597"/>
-        <location filename="unetbootin.cpp" line="2612"/>
+        <location filename="tuxboot.cpp" line="2597"/>
+        <location filename="tuxboot.cpp" line="2612"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;已下载：&lt;/b&gt; %1 / %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2703"/>
+        <location filename="tuxboot.cpp" line="2703"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>正在搜索 &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2707"/>
+        <location filename="tuxboot.cpp" line="2707"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2892"/>
+        <location filename="tuxboot.cpp" line="2892"/>
         <source>%1 not found</source>
         <translation>%1 没有找到</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2893"/>
+        <location filename="tuxboot.cpp" line="2893"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 没有找到。该安装模式需要 %2。
 安装 “ %3 ” 包或者你的发行版本的等效版本。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3208"/>
+        <location filename="tuxboot.cpp" line="3208"/>
         <source>(Current)</source>
         <translation>(处理中)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3209"/>
+        <location filename="tuxboot.cpp" line="3209"/>
         <source>(Done)</source>
         <translation>(完成)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3477"/>
+        <location filename="tuxboot.cpp" line="3477"/>
         <source>Configuring grub2 on %1</source>
         <translation>在 %1 上配置 grub2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3489"/>
+        <location filename="tuxboot.cpp" line="3489"/>
         <source>Configuring grldr on %1</source>
         <translation>在 %1 上配置 grldr</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3517"/>
+        <location filename="tuxboot.cpp" line="3517"/>
         <source>Configuring grub on %1</source>
         <translation>在 %1 上配置 grub</translation>
     </message>
@@ -671,18 +671,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">安装 syslinux 到 %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3747"/>
+        <location filename="tuxboot.cpp" line="3747"/>
         <source>Installing extlinux to %1</source>
         <translation>安装 extlinux 到 %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3757"/>
+        <location filename="tuxboot.cpp" line="3757"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="tuxboot.cpp" line="3871"/>
         <source>Syncing filesystems</source>
         <translation>同步文件系统</translation>
     </message>
@@ -691,7 +691,7 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">重启动后，请选择 </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3890"/>
+        <location filename="tuxboot.cpp" line="3890"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>重启动后，请在BIOS的启动菜单里，选择USB启动选项。
@@ -747,13 +747,13 @@ Reboot now?</source>
 *重要* 重启后, 如果提示 CD 引导忽略任何错误信息，然后定位到主菜单，选择 &apos;开始安装&apos; 选项，来源选择 &apos;网络模式&apos;，协议选择 &apos;HTTP&apos;，当提示登陆服务器时输入&apos;download.opensuse.org&apos;，当询问文件夹时输入&apos;/distribution/%1/repo/oss&apos;。</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="820"/>
+        <location filename="tuxboot.cpp" line="820"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
     <message>
-        <source>Welcome to &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
-        <translation type="obsolete">欢迎访问 &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;， the Universal Netboot Installer。 用法：&lt;ol&gt;&lt;li&gt;在列表里选择一个类型版本下载，或者手动载入指定文件。&lt;/li&gt;&lt;li&gt;选择一种安装类型，然后单击 OK 开始安装。&lt;/li&gt;&lt;/ol&gt;</translation>
+        <source>Welcome to &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
+        <translation type="obsolete">欢迎访问 &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;， the Universal Netboot Installer。 用法：&lt;ol&gt;&lt;li&gt;在列表里选择一个类型版本下载，或者手动载入指定文件。&lt;/li&gt;&lt;li&gt;选择一种安装类型，然后单击 OK 开始安装。&lt;/li&gt;&lt;/ol&gt;</translation>
     </message>
     <message>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.backtrack-linux.org/&quot;&gt;http://www.backtrack-linux.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; BackTrack is a distribution focused on network analysis and penetration testing.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; BackTrack is booted and run in live mode; no installation is required to use it.</source>
@@ -928,8 +928,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="53"/>
-        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;主页：&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;说明：&lt;/b&gt; Elive 是一个致力于 Enlightenment window manager的基于 Debian 的发行版本。&lt;br/&gt;&lt;b&gt;安装说明：&lt;/b&gt; 该实时版本允许采用有选择地加载模式进行实模式启动。Unstable 版本被安装，并非安装的 &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable 版本&lt;/a&gt; 建立在 &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;基础之上安装的。</translation>
+        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;主页：&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;说明：&lt;/b&gt; Elive 是一个致力于 Enlightenment window manager的基于 Debian 的发行版本。&lt;br/&gt;&lt;b&gt;安装说明：&lt;/b&gt; 该实时版本允许采用有选择地加载模式进行实模式启动。Unstable 版本被安装，并非安装的 &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable 版本&lt;/a&gt; 建立在 &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;基础之上安装的。</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="61"/>
@@ -948,8 +948,8 @@ Reboot now?</source>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="85"/>
-        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;主页：&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;说明：&lt;/b&gt; SliTaz 是一个轻量级，桌面导向微型发行版本。&lt;br/&gt;&lt;b&gt;安装说明：&lt;/b&gt;  该实时版本加载系统到 RAM 并且从内存启动，所以安装可选并不是必需的。 该安装是基于 &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;。</translation>
+        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;主页：&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;说明：&lt;/b&gt; SliTaz 是一个轻量级，桌面导向微型发行版本。&lt;br/&gt;&lt;b&gt;安装说明：&lt;/b&gt;  该实时版本加载系统到 RAM 并且从内存启动，所以安装可选并不是必需的。 该安装是基于 &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;。</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="93"/>
@@ -1006,42 +1006,42 @@ Reboot now?</source>
     </message>
 </context>
 <context>
-    <name>unetbootinui</name>
+    <name>tuxbootui</name>
     <message>
-        <location filename="unetbootin.ui" line="20"/>
+        <location filename="tuxboot.ui" line="20"/>
         <source>Tuxboot</source>
-        <oldsource>Unetbootin</oldsource>
-        <translation type="unfinished">Unetbootin</translation>
+        <oldsource>Tuxboot</oldsource>
+        <translation type="unfinished">Tuxboot</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="44"/>
-        <location filename="unetbootin.ui" line="65"/>
+        <location filename="tuxboot.ui" line="44"/>
+        <location filename="tuxboot.ui" line="65"/>
         <source>Select from a list of supported distributions</source>
         <translation>在列表中选择一个支持的发行版本</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="47"/>
+        <location filename="tuxboot.ui" line="47"/>
         <source>On-Line Distribution</source>
         <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished">发行版(&amp;D)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="100"/>
+        <location filename="tuxboot.ui" line="100"/>
         <source>Update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="97"/>
+        <location filename="tuxboot.ui" line="97"/>
         <source>Update distro version list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="147"/>
+        <location filename="tuxboot.ui" line="147"/>
         <source>Specify a disk image file to load</source>
         <translation>指定加载磁盘镜像文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="150"/>
+        <location filename="tuxboot.ui" line="150"/>
         <source>Pre Downloaded</source>
         <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished">光盘镜像(&amp;I)</translation>
@@ -1055,12 +1055,12 @@ Reboot now?</source>
         <translation type="obsolete">自定义(&amp;C)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="249"/>
+        <location filename="tuxboot.ui" line="249"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="252"/>
+        <location filename="tuxboot.ui" line="252"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1077,109 +1077,109 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">格式化驱动器（清除数据）(&amp;F)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="tuxboot.ui" line="328"/>
         <source>OK</source>
         <translation>确定</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="331"/>
+        <location filename="tuxboot.ui" line="331"/>
         <source>Return</source>
         <translation>返回</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="338"/>
+        <location filename="tuxboot.ui" line="338"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="341"/>
+        <location filename="tuxboot.ui" line="341"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="386"/>
+        <location filename="tuxboot.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>现在重启</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="393"/>
+        <location filename="tuxboot.ui" line="393"/>
         <source>Exit</source>
         <translation>退出</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="485"/>
+        <location filename="tuxboot.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. 下载文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="492"/>
+        <location filename="tuxboot.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. 抽取和拷贝文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="499"/>
+        <location filename="tuxboot.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. 安装 Bootloader</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="506"/>
+        <location filename="tuxboot.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. 安装完成，重启</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="302"/>
-        <location filename="unetbootin.ui" line="321"/>
+        <location filename="tuxboot.ui" line="302"/>
+        <location filename="tuxboot.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>选择进行安装的目标驱动器</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="259"/>
+        <location filename="tuxboot.ui" line="259"/>
         <source>check iso file with md5sum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="262"/>
+        <location filename="tuxboot.ui" line="262"/>
         <source>MD5 Check</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="305"/>
+        <location filename="tuxboot.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>驱动器(&amp;V):</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="276"/>
-        <location filename="unetbootin.ui" line="295"/>
+        <location filename="tuxboot.ui" line="276"/>
+        <location filename="tuxboot.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>选择安装目标类型</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="279"/>
+        <location filename="tuxboot.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>类型(&amp;T)：</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="81"/>
+        <location filename="tuxboot.ui" line="81"/>
         <source>Select the distribution version</source>
         <translation>选择发行版本</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="186"/>
+        <location filename="tuxboot.ui" line="186"/>
         <source>Specify a CD image (ISO or ZIP) file to load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="218"/>
+        <location filename="tuxboot.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>选择磁盘镜像文件</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="221"/>
+        <location filename="tuxboot.ui" line="221"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="172"/>
+        <location filename="tuxboot.ui" line="172"/>
         <source>Select the disk image type</source>
         <translation>选择磁盘镜像类型</translation>
     </message>
@@ -1212,7 +1212,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">指定传递给内核的参数和选项</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="235"/>
+        <location filename="tuxboot.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1221,7 +1221,7 @@ p, li { white-space: pre-wrap; }
         <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;p, li { white-space: pre-wrap; }&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;这个 &lt;span style=&quot; font-weight:600;&quot;&gt;有潜在危险的&lt;/span&gt; 选项，将在名为“驱动器”的下拉框中显示所有驱动器。 仅在你知道你在做什么再启用它； 如果你使用这个选项，安装可能会失败，或者可导致系统启动的问题。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="242"/>
+        <location filename="tuxboot.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>显示所有驱动器(慎用)(&amp;A)</translation>
     </message>

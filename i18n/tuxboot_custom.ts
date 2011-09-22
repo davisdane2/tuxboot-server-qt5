@@ -9,7 +9,7 @@
     </message>
     <message>
         <location filename="customdistselect.cpp" line="13"/>
-        <source>Custom UNetbootin Build</source>
+        <source>Custom Tuxboot Build</source>
         <translation>Ubuntu LiveUSB Creator</translation>
     </message>
     <message>

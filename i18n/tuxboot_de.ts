@@ -31,8 +31,8 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">&lt;b&gt;Heruntergeladen:&lt;/b&gt; %1 von %2 Bytes</translation>
     </message>
     <message>
-        <source>UNetbootin</source>
-        <translation type="obsolete">UNetbootin</translation>
+        <source>Tuxboot</source>
+        <translation type="obsolete">Tuxboot</translation>
     </message>
     <message>
         <source>Distribution</source>
@@ -190,22 +190,22 @@ Jetzt neustarten?</translation>
     </message>
     <message>
         <source>USB Drive</source>
-        <comment>unetbootin#31</comment>
+        <comment>tuxboot#31</comment>
         <translation type="obsolete">USB Laufwerk</translation>
     </message>
     <message>
         <source>Hard Disk</source>
-        <comment>unetbootin#32</comment>
+        <comment>tuxboot#32</comment>
         <translation type="obsolete">Festplatte</translation>
     </message>
     <message>
         <source>Floppy</source>
-        <comment>unetbootin#33</comment>
+        <comment>tuxboot#33</comment>
         <translation type="obsolete">Diskette</translation>
     </message>
     <message>
         <source>ISO</source>
-        <comment>unetbootin#34</comment>
+        <comment>tuxboot#34</comment>
         <translation type="obsolete">ISO</translation>
     </message>
     <message>
@@ -256,99 +256,99 @@ Jetzt neustarten?</translation>
     </message>
 </context>
 <context>
-    <name>unetbootin</name>
+    <name>tuxboot</name>
     <message>
-        <location filename="unetbootin.cpp" line="187"/>
-        <location filename="unetbootin.cpp" line="266"/>
-        <location filename="unetbootin.cpp" line="267"/>
-        <location filename="unetbootin.cpp" line="311"/>
-        <location filename="unetbootin.cpp" line="405"/>
-        <location filename="unetbootin.cpp" line="497"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3397"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="187"/>
+        <location filename="tuxboot.cpp" line="266"/>
+        <location filename="tuxboot.cpp" line="267"/>
+        <location filename="tuxboot.cpp" line="311"/>
+        <location filename="tuxboot.cpp" line="405"/>
+        <location filename="tuxboot.cpp" line="497"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3397"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>Hard Disk</source>
         <translation>Festplatte</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="188"/>
-        <location filename="unetbootin.cpp" line="247"/>
-        <location filename="unetbootin.cpp" line="263"/>
-        <location filename="unetbootin.cpp" line="264"/>
-        <location filename="unetbootin.cpp" line="313"/>
-        <location filename="unetbootin.cpp" line="409"/>
-        <location filename="unetbootin.cpp" line="501"/>
-        <location filename="unetbootin.cpp" line="788"/>
-        <location filename="unetbootin.cpp" line="804"/>
-        <location filename="unetbootin.cpp" line="1027"/>
-        <location filename="unetbootin.cpp" line="1558"/>
-        <location filename="unetbootin.cpp" line="1616"/>
-        <location filename="unetbootin.cpp" line="1629"/>
-        <location filename="unetbootin.cpp" line="2461"/>
-        <location filename="unetbootin.cpp" line="2503"/>
-        <location filename="unetbootin.cpp" line="3233"/>
-        <location filename="unetbootin.cpp" line="3261"/>
-        <location filename="unetbootin.cpp" line="3402"/>
-        <location filename="unetbootin.cpp" line="3888"/>
+        <location filename="tuxboot.cpp" line="188"/>
+        <location filename="tuxboot.cpp" line="247"/>
+        <location filename="tuxboot.cpp" line="263"/>
+        <location filename="tuxboot.cpp" line="264"/>
+        <location filename="tuxboot.cpp" line="313"/>
+        <location filename="tuxboot.cpp" line="409"/>
+        <location filename="tuxboot.cpp" line="501"/>
+        <location filename="tuxboot.cpp" line="788"/>
+        <location filename="tuxboot.cpp" line="804"/>
+        <location filename="tuxboot.cpp" line="1027"/>
+        <location filename="tuxboot.cpp" line="1558"/>
+        <location filename="tuxboot.cpp" line="1616"/>
+        <location filename="tuxboot.cpp" line="1629"/>
+        <location filename="tuxboot.cpp" line="2461"/>
+        <location filename="tuxboot.cpp" line="2503"/>
+        <location filename="tuxboot.cpp" line="3233"/>
+        <location filename="tuxboot.cpp" line="3261"/>
+        <location filename="tuxboot.cpp" line="3402"/>
+        <location filename="tuxboot.cpp" line="3888"/>
         <source>USB Drive</source>
         <translation>USB-Laufwerk</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="189"/>
-        <location filename="unetbootin.cpp" line="211"/>
-        <location filename="unetbootin.cpp" line="212"/>
-        <location filename="unetbootin.cpp" line="300"/>
-        <location filename="unetbootin.cpp" line="526"/>
-        <location filename="unetbootin.cpp" line="528"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="189"/>
+        <location filename="tuxboot.cpp" line="211"/>
+        <location filename="tuxboot.cpp" line="212"/>
+        <location filename="tuxboot.cpp" line="300"/>
+        <location filename="tuxboot.cpp" line="526"/>
+        <location filename="tuxboot.cpp" line="528"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="190"/>
-        <location filename="unetbootin.cpp" line="533"/>
-        <location filename="unetbootin.cpp" line="535"/>
-        <location filename="unetbootin.cpp" line="3309"/>
+        <location filename="tuxboot.cpp" line="190"/>
+        <location filename="tuxboot.cpp" line="533"/>
+        <location filename="tuxboot.cpp" line="535"/>
+        <location filename="tuxboot.cpp" line="3309"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="191"/>
-        <location filename="unetbootin.cpp" line="203"/>
-        <location filename="unetbootin.cpp" line="204"/>
-        <location filename="unetbootin.cpp" line="207"/>
-        <location filename="unetbootin.cpp" line="208"/>
-        <location filename="unetbootin.cpp" line="305"/>
-        <location filename="unetbootin.cpp" line="540"/>
-        <location filename="unetbootin.cpp" line="541"/>
-        <location filename="unetbootin.cpp" line="3301"/>
+        <location filename="tuxboot.cpp" line="191"/>
+        <location filename="tuxboot.cpp" line="203"/>
+        <location filename="tuxboot.cpp" line="204"/>
+        <location filename="tuxboot.cpp" line="207"/>
+        <location filename="tuxboot.cpp" line="208"/>
+        <location filename="tuxboot.cpp" line="305"/>
+        <location filename="tuxboot.cpp" line="540"/>
+        <location filename="tuxboot.cpp" line="541"/>
+        <location filename="tuxboot.cpp" line="3301"/>
         <source>Floppy</source>
         <translation>Diskettenlaufwerk</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="225"/>
-        <location filename="unetbootin.cpp" line="229"/>
-        <location filename="unetbootin.cpp" line="233"/>
-        <location filename="unetbootin.cpp" line="237"/>
-        <location filename="unetbootin.cpp" line="243"/>
-        <location filename="unetbootin.cpp" line="255"/>
-        <location filename="unetbootin.cpp" line="256"/>
+        <location filename="tuxboot.cpp" line="225"/>
+        <location filename="tuxboot.cpp" line="229"/>
+        <location filename="tuxboot.cpp" line="233"/>
+        <location filename="tuxboot.cpp" line="237"/>
+        <location filename="tuxboot.cpp" line="243"/>
+        <location filename="tuxboot.cpp" line="255"/>
+        <location filename="tuxboot.cpp" line="256"/>
         <source>either</source>
         <translation>entweder</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>Open Disk Image File</source>
         <translation>Abbild öffnen</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="522"/>
+        <location filename="tuxboot.cpp" line="522"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>All Files (*)</source>
         <translation>￼￼Alle Dateien (*)</translation>
     </message>
@@ -365,42 +365,42 @@ Jetzt neustarten?</translation>
         <translation type="obsolete">Konfigurationsdatei für Startverwalter öffnen</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="792"/>
+        <location filename="tuxboot.cpp" line="792"/>
         <source>Insert a USB flash drive</source>
         <translation>Stecken Sie ein USB-Flash-Laufwerk ein</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="793"/>
+        <location filename="tuxboot.cpp" line="793"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Keine USB-Flash-Laufwerke wurden gefunden. Falls Sie bereits ein USB-Laufwerk eingesteckt haben, versuchen Sie es mit FAT32 erneut zu formatieren.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="808"/>
+        <location filename="tuxboot.cpp" line="808"/>
         <source>%1 not mounted</source>
         <translation>%1 nicht eingehängt</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="809"/>
+        <location filename="tuxboot.cpp" line="809"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Sie müssen das USB-Laufwerk %1 erst einhängen. Die meisten Distributionen werden dies automatisch tun, nachdem Sie das USB-Laufwerk ausgeworfen und wieder eingesteckt haben.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="824"/>
+        <location filename="tuxboot.cpp" line="824"/>
         <source>Select a distro</source>
         <translation>Wählen Sie eine Distribution</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="825"/>
+        <location filename="tuxboot.cpp" line="825"/>
         <source>You must select a distribution to load.</source>
         <translation>Sie müssen eine Distribution zum Laden auswählen.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="839"/>
+        <location filename="tuxboot.cpp" line="839"/>
         <source>Select a disk image file</source>
         <translation>Wählen Sie eine Abbild-Datei</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="840"/>
+        <location filename="tuxboot.cpp" line="840"/>
         <source>You must select a disk image file to load.</source>
         <translation>Sie müssen eine Abbild-Datei zum Laden auswählen.</translation>
     </message>
@@ -413,12 +413,12 @@ Jetzt neustarten?</translation>
         <translation type="obsolete">Sie müssen eine Kernel- und / oder initrd-Datei zum Laden auswählen.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="854"/>
+        <location filename="tuxboot.cpp" line="854"/>
         <source>Diskimage file not found</source>
         <translation>Abbild-Datei nicht gefunden</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="855"/>
+        <location filename="tuxboot.cpp" line="855"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>Die angegebene Abbild-Datei %1 existiert nicht.</translation>
     </message>
@@ -439,220 +439,220 @@ Jetzt neustarten?</translation>
         <translation type="obsolete">Die angegebene initrd-Datei %1 existiert nicht.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="869"/>
+        <location filename="tuxboot.cpp" line="869"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="973"/>
+        <location filename="tuxboot.cpp" line="973"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 besteht bereits, überschreiben?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="974"/>
+        <location filename="tuxboot.cpp" line="974"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>Die Datei %1 besteht bereits. Drücke »Ja, alle«, um diese und alle weiteren bestehenden Dateien zu überschreiben; »Ja«, um diese Datei zu überschreiben und bei jeder weiteren Datei zu wählen und »Nein« um Ihre bestehende Version zu behalten. Drücken Sie im Zweifelsfall »Ja, alle«.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1000"/>
+        <location filename="tuxboot.cpp" line="1000"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 hat keinen Speicherplatz mehr frei, Installation abbrechen?</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1001"/>
+        <location filename="tuxboot.cpp" line="1001"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>Das Verzeichnis hat keinen Speicherplatz mehr frei. Klicken Sie auf »Ja«, um die Installation abzubrechen; auf »Nein«, um diesen Fehler zu ignorieren und mit der Installation fortzufahren oder auf »Nein, alle«, um alle diese Fehler zu ignorieren.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1095"/>
+        <location filename="tuxboot.cpp" line="1095"/>
         <source>Locating kernel file in %1</source>
         <translation>Kernel-Datei wird in %1 gesucht</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1136"/>
+        <location filename="tuxboot.cpp" line="1136"/>
         <source>Copying kernel file from %1</source>
         <translation>Kernel-Datei wird von %1 kopiert</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1142"/>
+        <location filename="tuxboot.cpp" line="1142"/>
         <source>Locating initrd file in %1</source>
         <translation>Initrd-Datei wird in %1 gesucht</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1183"/>
+        <location filename="tuxboot.cpp" line="1183"/>
         <source>Copying initrd file from %1</source>
         <translation>Initrd-Datei wird von %1 kopiert</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1189"/>
-        <location filename="unetbootin.cpp" line="1249"/>
+        <location filename="tuxboot.cpp" line="1189"/>
+        <location filename="tuxboot.cpp" line="1249"/>
         <source>Extracting bootloader configuration</source>
         <translation>Einstellung für Startverwalter wird extrahiert</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1464"/>
-        <location filename="unetbootin.cpp" line="1490"/>
+        <location filename="tuxboot.cpp" line="1464"/>
+        <location filename="tuxboot.cpp" line="1490"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Extrahiere komprimiertes Abbild:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1637"/>
+        <location filename="tuxboot.cpp" line="1637"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1737"/>
+        <location filename="tuxboot.cpp" line="1737"/>
         <source>Copying file, please wait...</source>
         <translation>Datei wird kopiert, bitte warten …</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1740"/>
+        <location filename="tuxboot.cpp" line="1740"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Kopiert:&lt;/b&gt; 0 byte</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2572"/>
+        <location filename="tuxboot.cpp" line="2572"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2573"/>
+        <location filename="tuxboot.cpp" line="2573"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2627"/>
+        <location filename="tuxboot.cpp" line="2627"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Kopiert:&lt;/b&gt; %1 von %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3710"/>
+        <location filename="tuxboot.cpp" line="3710"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3713"/>
+        <location filename="tuxboot.cpp" line="3713"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1778"/>
+        <location filename="tuxboot.cpp" line="1778"/>
         <source>Extracting files, please wait...</source>
         <translation>Extrahiere Dateien, bitte warten …</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1779"/>
+        <location filename="tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archiv:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1780"/>
+        <location filename="tuxboot.cpp" line="1780"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Quelle:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1781"/>
+        <location filename="tuxboot.cpp" line="1781"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Ziel:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1782"/>
+        <location filename="tuxboot.cpp" line="1782"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Extrahiert:&lt;/b&gt; 0 von %1 Dateien</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1785"/>
+        <location filename="tuxboot.cpp" line="1785"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Quelle:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1786"/>
+        <location filename="tuxboot.cpp" line="1786"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Ziel:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1787"/>
+        <location filename="tuxboot.cpp" line="1787"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Extrahiert:&lt;/b&gt; %1 von %2 Dateien</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2445"/>
+        <location filename="tuxboot.cpp" line="2445"/>
         <source>Downloading files, please wait...</source>
         <translation>Lade Dateien herunter, bitte warten …</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1738"/>
-        <location filename="unetbootin.cpp" line="2446"/>
+        <location filename="tuxboot.cpp" line="1738"/>
+        <location filename="tuxboot.cpp" line="2446"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Quelle:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="870"/>
+        <location filename="tuxboot.cpp" line="870"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="1739"/>
-        <location filename="unetbootin.cpp" line="2447"/>
+        <location filename="tuxboot.cpp" line="1739"/>
+        <location filename="tuxboot.cpp" line="2447"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Ziel:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2448"/>
+        <location filename="tuxboot.cpp" line="2448"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Heruntergeladen:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2597"/>
-        <location filename="unetbootin.cpp" line="2612"/>
+        <location filename="tuxboot.cpp" line="2597"/>
+        <location filename="tuxboot.cpp" line="2612"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Heruntergeladen:&lt;/b&gt; %1 von %2</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2703"/>
+        <location filename="tuxboot.cpp" line="2703"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Suche in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2707"/>
+        <location filename="tuxboot.cpp" line="2707"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 Übereinstimmungen in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2892"/>
+        <location filename="tuxboot.cpp" line="2892"/>
         <source>%1 not found</source>
         <translation>%1 nicht gefunden</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="2893"/>
+        <location filename="tuxboot.cpp" line="2893"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 nicht gefunden. Dies wird jedoch für %2 Installationsmodus benötigt.
 Installieren Sie das Paket »%3« oder das entsprechende Paket Ihrer Distribution.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3208"/>
+        <location filename="tuxboot.cpp" line="3208"/>
         <source>(Current)</source>
         <translation>(Aktuell)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3209"/>
+        <location filename="tuxboot.cpp" line="3209"/>
         <source>(Done)</source>
         <translation>(Erledigt)</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3477"/>
+        <location filename="tuxboot.cpp" line="3477"/>
         <source>Configuring grub2 on %1</source>
         <translation>Konfiguriere Grub2 auf %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3489"/>
+        <location filename="tuxboot.cpp" line="3489"/>
         <source>Configuring grldr on %1</source>
         <translation>Konfiguriere Grldr auf %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3517"/>
+        <location filename="tuxboot.cpp" line="3517"/>
         <source>Configuring grub on %1</source>
         <translation>Konfiguriere Grub auf %1</translation>
     </message>
@@ -661,18 +661,18 @@ Installieren Sie das Paket »%3« oder das entsprechende Paket Ihrer Distributio
         <translation type="obsolete">Installiere Syslinux auf %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3747"/>
+        <location filename="tuxboot.cpp" line="3747"/>
         <source>Installing extlinux to %1</source>
         <translation>Installiere Extlinux auf %1</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3757"/>
+        <location filename="tuxboot.cpp" line="3757"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3871"/>
+        <location filename="tuxboot.cpp" line="3871"/>
         <source>Syncing filesystems</source>
         <translation>Gleiche Dateisysteme ab</translation>
     </message>
@@ -681,7 +681,7 @@ Installieren Sie das Paket »%3« oder das entsprechende Paket Ihrer Distributio
         <translation type="obsolete">Wählen Sie nach dem Neustart </translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="3890"/>
+        <location filename="tuxboot.cpp" line="3890"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Wählen Sie nach dem Neustart die USB-Startoption im BIOS-Startmenü aus.%1
@@ -737,7 +737,7 @@ Jetzt neustarten?</translation>
 *WICHTIG* Ignorieren Sie nach dem Neustart alle Fehlermeldungen und gehen Sie zurück, falls Sie nach einer CD gefragt werden. Gehen Sie dann ins Hauptmenü und wählen Sie »Beginne Installation«. Wählen Sie »Netzwerk« als Quelle und »HTTP« als Protokoll. Geben Sie »download.opensuse.org« ein, wenn Sie nach einem Server gefragt werden und geben Sie »/distribution/%1/repo/oss« ein, wenn Sie nach dem Verzeichnis gefragt werden.</translation>
     </message>
     <message>
-        <location filename="unetbootin.cpp" line="820"/>
+        <location filename="tuxboot.cpp" line="820"/>
         <source>== Select Distribution ==</source>
         <translation>== Distribution auswählen ==</translation>
     </message>
@@ -746,8 +746,8 @@ Jetzt neustarten?</translation>
         <translation type="obsolete">== Version auswählen ==</translation>
     </message>
     <message>
-        <source>Welcome to &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
-        <translation type="obsolete">Willkommen zu &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;, dem Universal Netboot Installer. Benutzung:&lt;ol&gt;&lt;li&gt;Wählen Sie eine Distribution und Version aus obiger Liste zum Download oder geben Sie die zu ladenden Dateien manuell an.&lt;/li&gt;&lt;li&gt;Wählen Sie eine Installationsart aus und drücken Sie OK, um die Installation zu beginnen.&lt;/li&gt;&lt;/ol&gt;</translation>
+        <source>Welcome to &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;, the Universal Netboot Installer. Usage:&lt;ol&gt;&lt;li&gt;Select a distribution and version to download from the list above, or manually specify files to load below.&lt;/li&gt;&lt;li&gt;Select an installation type, and press OK to begin installing.&lt;/li&gt;&lt;/ol&gt;</source>
+        <translation type="obsolete">Willkommen zu &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;, dem Universal Netboot Installer. Benutzung:&lt;ol&gt;&lt;li&gt;Wählen Sie eine Distribution und Version aus obiger Liste zum Download oder geben Sie die zu ladenden Dateien manuell an.&lt;/li&gt;&lt;li&gt;Wählen Sie eine Installationsart aus und drücken Sie OK, um die Installation zu beginnen.&lt;/li&gt;&lt;/ol&gt;</translation>
     </message>
     <message>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.archlinux.org/&quot;&gt;http://www.archlinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Arch Linux is a lightweight distribution optimized for speed and flexibility.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The default version allows for installation over the internet (FTP).</source>
@@ -930,8 +930,8 @@ Jetzt neustarten?</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="53"/>
-        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Webseite:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Beschreibung:&lt;/b&gt; Elive ist eine auf Debian basierende Distribution mit Enlightenment als Fensterverwalter.&lt;br/&gt;&lt;b&gt;Installationshinweise:&lt;/b&gt; Diese Distribution läuft im Live-Modus; eine Installation ist für den Gebrauch nicht notwendig, aber aus dem Live-Modus möglich. Hierbei wird jedoch die experimentelle Version, nicht die &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;stabile Version&lt;/a&gt; installiert. Das Installationsprogramm basiert auf &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Webseite:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Beschreibung:&lt;/b&gt; Elive ist eine auf Debian basierende Distribution mit Enlightenment als Fensterverwalter.&lt;br/&gt;&lt;b&gt;Installationshinweise:&lt;/b&gt; Diese Distribution läuft im Live-Modus; eine Installation ist für den Gebrauch nicht notwendig, aber aus dem Live-Modus möglich. Hierbei wird jedoch die experimentelle Version, nicht die &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;stabile Version&lt;/a&gt; installiert. Das Installationsprogramm basiert auf &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="61"/>
@@ -950,8 +950,8 @@ Jetzt neustarten?</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="85"/>
-        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Webseite:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Beschreibung:&lt;/b&gt; SliTaz ist eine schlanke mikro-Distribution.&lt;br/&gt;&lt;b&gt;Installationshinweise:&lt;/b&gt; Diese Distribution läuft im Live-Modus; eine Installation ist für den Gebrauch nicht notwendig, aber aus dem Live-Modus möglich. Dieser Installer basiert auf &lt;a href=&quot;http://unetbootin.sourceforge.net/&quot;&gt;UNetbootin&lt;/a&gt;.</translation>
+        <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
+        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Webseite:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Beschreibung:&lt;/b&gt; SliTaz ist eine schlanke mikro-Distribution.&lt;br/&gt;&lt;b&gt;Installationshinweise:&lt;/b&gt; Diese Distribution läuft im Live-Modus; eine Installation ist für den Gebrauch nicht notwendig, aber aus dem Live-Modus möglich. Dieser Installer basiert auf &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="distrovercust.cpp" line="93"/>
@@ -1008,42 +1008,42 @@ Jetzt neustarten?</translation>
     </message>
 </context>
 <context>
-    <name>unetbootinui</name>
+    <name>tuxbootui</name>
     <message>
-        <location filename="unetbootin.ui" line="20"/>
+        <location filename="tuxboot.ui" line="20"/>
         <source>Tuxboot</source>
-        <oldsource>Unetbootin</oldsource>
-        <translation type="unfinished">Unetbootin</translation>
+        <oldsource>Tuxboot</oldsource>
+        <translation type="unfinished">Tuxboot</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="44"/>
-        <location filename="unetbootin.ui" line="65"/>
+        <location filename="tuxboot.ui" line="44"/>
+        <location filename="tuxboot.ui" line="65"/>
         <source>Select from a list of supported distributions</source>
         <translation>Wählen Sie aus der Liste der unterstützten Distributionen</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="47"/>
+        <location filename="tuxboot.ui" line="47"/>
         <source>On-Line Distribution</source>
         <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished">&amp;Distribution</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="100"/>
+        <location filename="tuxboot.ui" line="100"/>
         <source>Update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="97"/>
+        <location filename="tuxboot.ui" line="97"/>
         <source>Update distro version list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="147"/>
+        <location filename="tuxboot.ui" line="147"/>
         <source>Specify a disk image file to load</source>
         <translation>Wählen Sie eine Abbild-Datei zum Laden</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="150"/>
+        <location filename="tuxboot.ui" line="150"/>
         <source>Pre Downloaded</source>
         <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished">Abb_ild</translation>
@@ -1057,12 +1057,12 @@ Jetzt neustarten?</translation>
         <translation type="obsolete">&amp;Angepasst</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="249"/>
+        <location filename="tuxboot.ui" line="249"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="252"/>
+        <location filename="tuxboot.ui" line="252"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1083,109 +1083,109 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Laufwerk &amp;formatieren (löscht alle Daten)</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="328"/>
+        <location filename="tuxboot.ui" line="328"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="331"/>
+        <location filename="tuxboot.ui" line="331"/>
         <source>Return</source>
         <translation>Zurück</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="338"/>
+        <location filename="tuxboot.ui" line="338"/>
         <source>Cancel</source>
         <translation>Abbrechen</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="341"/>
+        <location filename="tuxboot.ui" line="341"/>
         <source>Esc</source>
         <translation>Escape</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="386"/>
+        <location filename="tuxboot.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Jetzt neustarten</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="393"/>
+        <location filename="tuxboot.ui" line="393"/>
         <source>Exit</source>
         <translation>Beenden</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="485"/>
+        <location filename="tuxboot.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. Lade Dateien herunter</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="492"/>
+        <location filename="tuxboot.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Extrahiere und kopiere Dateien</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="499"/>
+        <location filename="tuxboot.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Installiere Startverwalter</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="506"/>
+        <location filename="tuxboot.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Installation vollständig, Neustart</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="302"/>
-        <location filename="unetbootin.ui" line="321"/>
+        <location filename="tuxboot.ui" line="302"/>
+        <location filename="tuxboot.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Wählen Sie ein Ziellaufwerk für die Installation</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="259"/>
+        <location filename="tuxboot.ui" line="259"/>
         <source>check iso file with md5sum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="262"/>
+        <location filename="tuxboot.ui" line="262"/>
         <source>MD5 Check</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="305"/>
+        <location filename="tuxboot.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>&amp;Laufwerk:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="276"/>
-        <location filename="unetbootin.ui" line="295"/>
+        <location filename="tuxboot.ui" line="276"/>
+        <location filename="tuxboot.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Wählen Sie den Typ der Installation</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="279"/>
+        <location filename="tuxboot.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>&amp;Typ:</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="81"/>
+        <location filename="tuxboot.ui" line="81"/>
         <source>Select the distribution version</source>
         <translation>Wählen Sie die Distributionsversion</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="186"/>
+        <location filename="tuxboot.ui" line="186"/>
         <source>Specify a CD image (ISO or ZIP) file to load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="218"/>
+        <location filename="tuxboot.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>Wählen Sie die Abbild-Datei aus</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="221"/>
+        <location filename="tuxboot.ui" line="221"/>
         <source>...</source>
         <translation>…</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="172"/>
+        <location filename="tuxboot.ui" line="172"/>
         <source>Select the disk image type</source>
         <translation>Wählen Sie einen Abbild-Typ aus</translation>
     </message>
@@ -1218,7 +1218,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Übergeben Sie Parameter und Optionen an den Kernel</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="235"/>
+        <location filename="tuxboot.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1231,7 +1231,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Diese &lt;span style=&quot; font-weight:600;&quot;&gt;potentiell gefähliche&lt;/span&gt; Option wird alle Laufwerke in der Drop-Down -Box &quot;Laufwerke&quot; anzeigen. Aktivieren Sie dies nur, wenn sie genau wissen, was Sie tun. Wenn Sie diese Option verwenden kann die Installation fehlschlagen oder zu Bootfehlern führen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="unetbootin.ui" line="242"/>
+        <location filename="tuxboot.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>Zeige &amp;alle Laufwerke (vorsichtig zu benutzen)</translation>
     </message>

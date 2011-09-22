@@ -1,12 +1,12 @@
 /*
-main.cpp from UNetbootin <http://unetbootin.sourceforge.net>
+main.cpp from tuxboot <http://tuxboot.sourceforge.net>
 Copyright (C) 2007-2008 Geza Kovacs <geza0kovacs@gmail.com>
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
-#include "unetbootin.h"
+#include "tuxboot.h"
 
 #ifdef Q_OS_WIN32
 
@@ -38,11 +38,11 @@ void vistabcdUndo(QString uninstPathL)
 	bool warch64L = warch64varL.value<bool>();
 	if (warch64L)
 	{
-		unetbootin::callexternapp(QDir::toNativeSeparators(QString("%1unetbtin/emtxfile.exe").arg(uninstPathL)), QDir::toNativeSeparators(QString("%1unetbtin/vbcdundo.bat runas").arg(uninstPathL)));
+		tuxboot::callexternapp(QDir::toNativeSeparators(QString("%1unetbtin/emtxfile.exe").arg(uninstPathL)), QDir::toNativeSeparators(QString("%1unetbtin/vbcdundo.bat runas").arg(uninstPathL)));
 	}
 	else
 	{
-		unetbootin::callexternapp(QDir::toNativeSeparators(QString("%1unetbtin/vbcdundo.bat").arg(uninstPathL)), "");
+		tuxboot::callexternapp(QDir::toNativeSeparators(QString("%1unetbtin/vbcdundo.bat").arg(uninstPathL)), "");
 	}
 	vdtustor.remove("WArch64");
 }
@@ -90,9 +90,9 @@ void ubnUninst()
 	#endif
 	#ifdef Q_OS_WIN32
 	QSettings autostrt("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce", QSettings::NativeFormat);
- 	if (autostrt.contains("UNetbootin Uninstaller"))
+ 	if (autostrt.contains("tuxboot Uninstaller"))
  	{
- 		autostrt.remove("UNetbootin Uninstaller");
+ 		autostrt.remove("tuxboot Uninstaller");
 	}
 	QSettings chkinstL("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Tuxboot", QSettings::NativeFormat);
 	QVariant uninstvar(QVariant::String);
@@ -153,7 +153,7 @@ void ubnUninst()
 	QMessageBox finmsgb;
 	finmsgb.setIcon(QMessageBox::Information);
 	finmsgb.setWindowTitle(uninstaller::tr("Uninstallation Complete"));
-	finmsgb.setText(uninstaller::tr("%1 has been uninstalled.").arg(UNETBOOTINB));
+	finmsgb.setText(uninstaller::tr("%1 has been uninstalled.").arg(tuxbootB));
  	finmsgb.setStandardButtons(QMessageBox::Ok);
  	switch (finmsgb.exec())
  	{
@@ -220,40 +220,40 @@ int main(int argc, char **argv)
 	if (!applocfiles.isEmpty())
 	{
 		QString custqmfilepath = applocfiles.at(0);
-		if (!applocfiles.filter("unetbootin").isEmpty())
+		if (!applocfiles.filter("tuxboot").isEmpty())
 		{
-			custqmfilepath = applocfiles.filter("unetbootin").at(0);
-			if (!applocfiles.filter("unetbootin").filter(tnapplang).isEmpty())
+			custqmfilepath = applocfiles.filter("tuxboot").at(0);
+			if (!applocfiles.filter("tuxboot").filter(tnapplang).isEmpty())
 			{
-				custqmfilepath = applocfiles.filter("unetbootin").filter(tnapplang).at(0);
-				if (!tnappcoun.isEmpty() && !applocfiles.filter("unetbootin").filter(tnapplang).filter(tnappcoun).isEmpty())
-					custqmfilepath = applocfiles.filter("unetbootin").filter(tnapplang).filter(tnappcoun).at(0);
+				custqmfilepath = applocfiles.filter("tuxboot").filter(tnapplang).at(0);
+				if (!tnappcoun.isEmpty() && !applocfiles.filter("tuxboot").filter(tnapplang).filter(tnappcoun).isEmpty())
+					custqmfilepath = applocfiles.filter("tuxboot").filter(tnapplang).filter(tnappcoun).at(0);
 			}
 		}
 		if (custranldr.load(custqmfilepath, app.applicationDirPath()))
 			app.installTranslator(&custranldr);
 	}
-	if (!tnappcoun.isEmpty() && QFile::exists(QString("%1/unetbootin_%2_%3.qm").arg(app.applicationDirPath()).arg(tnapplang).arg(tnappcoun)) && translator.load(QString("%1/unetbootin_%2_%3.qm").arg(app.applicationDirPath()).arg(tnapplang).arg(tnappcoun)))
+	if (!tnappcoun.isEmpty() && QFile::exists(QString("%1/tuxboot_%2_%3.qm").arg(app.applicationDirPath()).arg(tnapplang).arg(tnappcoun)) && translator.load(QString("%1/tuxboot_%2_%3.qm").arg(app.applicationDirPath()).arg(tnapplang).arg(tnappcoun)))
 	{
 		app.installTranslator(&translator);
 	}
-	else if (!tnappcoun.isEmpty() && QFile::exists(QString(":/unetbootin_%1_%2.qm").arg(tnapplang).arg(tnappcoun)) && translator.load(QString(":/unetbootin_%1_%2.qm").arg(tnapplang).arg(tnappcoun)))
+	else if (!tnappcoun.isEmpty() && QFile::exists(QString(":/tuxboot_%1_%2.qm").arg(tnapplang).arg(tnappcoun)) && translator.load(QString(":/tuxboot_%1_%2.qm").arg(tnapplang).arg(tnappcoun)))
 	{
 		app.installTranslator(&translator);
 	}
-	else if (!tnappcoun.isEmpty() && QFile::exists(QString("/usr/share/unetbootin/unetbootin_%1_%2.qm").arg(tnapplang).arg(tnappcoun)) && translator.load(QString("/usr/share/unetbootin/unetbootin_%1_%2.qm").arg(tnapplang).arg(tnappcoun)))
+	else if (!tnappcoun.isEmpty() && QFile::exists(QString("/usr/share/tuxboot/tuxboot_%1_%2.qm").arg(tnapplang).arg(tnappcoun)) && translator.load(QString("/usr/share/tuxboot/tuxboot_%1_%2.qm").arg(tnapplang).arg(tnappcoun)))
 	{
 		app.installTranslator(&translator);
 	}
-	else if (QFile::exists(QString("%1/unetbootin_%2.qm").arg(app.applicationDirPath(), tnapplang)) && translator.load(QString("%1/unetbootin_%2.qm").arg(app.applicationDirPath(), tnapplang)))
+	else if (QFile::exists(QString("%1/tuxboot_%2.qm").arg(app.applicationDirPath(), tnapplang)) && translator.load(QString("%1/tuxboot_%2.qm").arg(app.applicationDirPath(), tnapplang)))
 	{
 		app.installTranslator(&translator);
 	}
-	else if (QFile::exists(QString(":/unetbootin_%1.qm").arg(tnapplang)) && translator.load(QString(":/unetbootin_%1.qm").arg(tnapplang)))
+	else if (QFile::exists(QString(":/tuxboot_%1.qm").arg(tnapplang)) && translator.load(QString(":/tuxboot_%1.qm").arg(tnapplang)))
 	{
 		app.installTranslator(&translator);
 	}
-	else if (QFile::exists(QString("/usr/share/unetbootin/unetbootin_%1.qm").arg(tnapplang)) && translator.load(QString("/usr/share/unetbootin/unetbootin_%1.qm").arg(tnapplang)))
+	else if (QFile::exists(QString("/usr/share/tuxboot/tuxboot_%1.qm").arg(tnapplang)) && translator.load(QString("/usr/share/tuxboot/tuxboot_%1.qm").arg(tnapplang)))
 	{
 		app.installTranslator(&translator);
 	}
@@ -332,7 +332,7 @@ int main(int argc, char **argv)
 			rootmsgb.setIcon(QMessageBox::Warning);
 			rootmsgb.setWindowTitle(uninstaller::tr("Must run as root"));
 			rootmsgb.setTextFormat(Qt::RichText);
-			rootmsgb.setText(uninstaller::tr("%2 must be run as root. Close it, and re-run using either:<br/><b>sudo %1</b><br/>or:<br/><b>su -c '%1'</b>").arg(app.applicationFilePath()).arg(UNETBOOTINB));
+			rootmsgb.setText(uninstaller::tr("%2 must be run as root. Close it, and re-run using either:<br/><b>sudo %1</b><br/>or:<br/><b>su -c '%1'</b>").arg(app.applicationFilePath()).arg(tuxbootB));
 			rootmsgb.setStandardButtons(QMessageBox::Ok);
 			switch (rootmsgb.exec())
 			{
@@ -361,8 +361,8 @@ int main(int argc, char **argv)
 	{
 		QMessageBox uninstmsgb;
 		uninstmsgb.setIcon(QMessageBox::Information);
-		uninstmsgb.setWindowTitle(uninstaller::tr("%1 Uninstaller").arg(UNETBOOTINB));
-		uninstmsgb.setText(uninstaller::tr("%1 is currently installed. Remove the existing version?").arg(UNETBOOTINB));
+		uninstmsgb.setWindowTitle(uninstaller::tr("%1 Uninstaller").arg(tuxbootB));
+		uninstmsgb.setText(uninstaller::tr("%1 is currently installed. Remove the existing version?").arg(tuxbootB));
  		uninstmsgb.setStandardButtons(QMessageBox::Ok | QMessageBox::Cancel);
  		switch (uninstmsgb.exec())
  		{
@@ -377,14 +377,14 @@ int main(int argc, char **argv)
  		}
 		return 0;
 	}
-	unetbootin unetbootin;
-	unetbootin.appNlang = tnapplang;
-	unetbootin.appDir = QDir::toNativeSeparators(QString("%1/").arg(app.applicationDirPath()));
-	unetbootin.appLoc = app.applicationFilePath();
-        unetbootin.userhomeDir = current_home_path;
-	bool automate = unetbootin.ubninitialize(oppairs);
-	unetbootin.show();
+	tuxboot tuxboot;
+	tuxboot.appNlang = tnapplang;
+	tuxboot.appDir = QDir::toNativeSeparators(QString("%1/").arg(app.applicationDirPath()));
+	tuxboot.appLoc = app.applicationFilePath();
+        tuxboot.userhomeDir = current_home_path;
+	bool automate = tuxboot.ubninitialize(oppairs);
+	tuxboot.show();
 	if (automate)
-		unetbootin.on_okbutton_clicked();
+		tuxboot.on_okbutton_clicked();
 	return app.exec();
 }

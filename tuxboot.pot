@@ -28,149 +28,149 @@ msgstr ""
 msgid "LeftToRight"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:187 unetbootin.cpp:266 unetbootin.cpp:267 unetbootin.cpp:311
-#: unetbootin.cpp:405 unetbootin.cpp:497 unetbootin.cpp:3233
-#: unetbootin.cpp:3261 unetbootin.cpp:3397 unetbootin.cpp:3888
+#. ts-context tuxboot
+#: tuxboot.cpp:187 tuxboot.cpp:266 tuxboot.cpp:267 tuxboot.cpp:311
+#: tuxboot.cpp:405 tuxboot.cpp:497 tuxboot.cpp:3233
+#: tuxboot.cpp:3261 tuxboot.cpp:3397 tuxboot.cpp:3888
 #, fuzzy
 msgid "Hard Disk"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:188 unetbootin.cpp:247 unetbootin.cpp:263 unetbootin.cpp:264
-#: unetbootin.cpp:313 unetbootin.cpp:409 unetbootin.cpp:501 unetbootin.cpp:788
-#: unetbootin.cpp:804 unetbootin.cpp:1027 unetbootin.cpp:1558
-#: unetbootin.cpp:1616 unetbootin.cpp:1629 unetbootin.cpp:2461
-#: unetbootin.cpp:2503 unetbootin.cpp:3233 unetbootin.cpp:3261
-#: unetbootin.cpp:3402 unetbootin.cpp:3888
+#. ts-context tuxboot
+#: tuxboot.cpp:188 tuxboot.cpp:247 tuxboot.cpp:263 tuxboot.cpp:264
+#: tuxboot.cpp:313 tuxboot.cpp:409 tuxboot.cpp:501 tuxboot.cpp:788
+#: tuxboot.cpp:804 tuxboot.cpp:1027 tuxboot.cpp:1558
+#: tuxboot.cpp:1616 tuxboot.cpp:1629 tuxboot.cpp:2461
+#: tuxboot.cpp:2503 tuxboot.cpp:3233 tuxboot.cpp:3261
+#: tuxboot.cpp:3402 tuxboot.cpp:3888
 #, fuzzy
 msgid "USB Drive"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:189 unetbootin.cpp:211 unetbootin.cpp:212 unetbootin.cpp:300
-#: unetbootin.cpp:526 unetbootin.cpp:528 unetbootin.cpp:3309
+#. ts-context tuxboot
+#: tuxboot.cpp:189 tuxboot.cpp:211 tuxboot.cpp:212 tuxboot.cpp:300
+#: tuxboot.cpp:526 tuxboot.cpp:528 tuxboot.cpp:3309
 #, fuzzy
 msgid "ISO"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:190 unetbootin.cpp:533 unetbootin.cpp:535 unetbootin.cpp:3309
+#. ts-context tuxboot
+#: tuxboot.cpp:190 tuxboot.cpp:533 tuxboot.cpp:535 tuxboot.cpp:3309
 #, fuzzy
 msgid "7zs"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:191 unetbootin.cpp:203 unetbootin.cpp:204 unetbootin.cpp:207
-#: unetbootin.cpp:208 unetbootin.cpp:305 unetbootin.cpp:540 unetbootin.cpp:541
-#: unetbootin.cpp:3301
+#. ts-context tuxboot
+#: tuxboot.cpp:191 tuxboot.cpp:203 tuxboot.cpp:204 tuxboot.cpp:207
+#: tuxboot.cpp:208 tuxboot.cpp:305 tuxboot.cpp:540 tuxboot.cpp:541
+#: tuxboot.cpp:3301
 #, fuzzy
 msgid "Floppy"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:225 unetbootin.cpp:229 unetbootin.cpp:233 unetbootin.cpp:237
-#: unetbootin.cpp:243 unetbootin.cpp:255 unetbootin.cpp:256
+#. ts-context tuxboot
+#: tuxboot.cpp:225 tuxboot.cpp:229 tuxboot.cpp:233 tuxboot.cpp:237
+#: tuxboot.cpp:243 tuxboot.cpp:255 tuxboot.cpp:256
 #, fuzzy
 msgid "either"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:522
+#. ts-context tuxboot
+#: tuxboot.cpp:522
 #, fuzzy
 msgid "Open Disk Image File"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:522
+#. ts-context tuxboot
+#: tuxboot.cpp:522
 #, fuzzy
 msgid "All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1637
+#. ts-context tuxboot
+#: tuxboot.cpp:1637
 #, fuzzy
 msgid "All Files (*)"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:792
+#. ts-context tuxboot
+#: tuxboot.cpp:792
 #, fuzzy
 msgid "Insert a USB flash drive"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:793
+#. ts-context tuxboot
+#: tuxboot.cpp:793
 #, fuzzy
 msgid ""
 "No USB flash drives were found. If you have already inserted a USB drive, "
 "try reformatting it as FAT32."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:808
+#. ts-context tuxboot
+#: tuxboot.cpp:808
 #, fuzzy
 msgid "%1 not mounted"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:809
+#. ts-context tuxboot
+#: tuxboot.cpp:809
 #, fuzzy
 msgid ""
 "You must first mount the USB drive %1 to a mountpoint. Most distributions "
 "will do this automatically after you remove and reinsert the USB drive."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:824
+#. ts-context tuxboot
+#: tuxboot.cpp:824
 #, fuzzy
 msgid "Select a distro"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:825
+#. ts-context tuxboot
+#: tuxboot.cpp:825
 #, fuzzy
 msgid "You must select a distribution to load."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:839
+#. ts-context tuxboot
+#: tuxboot.cpp:839
 #, fuzzy
 msgid "Select a disk image file"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:840
+#. ts-context tuxboot
+#: tuxboot.cpp:840
 #, fuzzy
 msgid "You must select a disk image file to load."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:854
+#. ts-context tuxboot
+#: tuxboot.cpp:854
 #, fuzzy
 msgid "Diskimage file not found"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:855
+#. ts-context tuxboot
+#: tuxboot.cpp:855
 #, fuzzy
 msgid "The specified diskimage file %1 does not exist."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:869
+#. ts-context tuxboot
+#: tuxboot.cpp:869
 #, fuzzy
 msgid "7z command not found"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:973
+#. ts-context tuxboot
+#: tuxboot.cpp:973
 #, fuzzy
 msgid "%1 exists, overwrite?"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:974
+#. ts-context tuxboot
+#: tuxboot.cpp:974
 #, fuzzy
 msgid ""
 "The file %1 already exists. Press 'Yes to All' to overwrite it and not be "
@@ -178,14 +178,14 @@ msgid ""
 "retain your existing version. If in doubt, press 'Yes to All'."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1000
+#. ts-context tuxboot
+#: tuxboot.cpp:1000
 #, fuzzy
 msgid "%1 is out of space, abort installation?"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1001
+#. ts-context tuxboot
+#: tuxboot.cpp:1001
 #, fuzzy
 msgid ""
 "The directory %1 is out of space. Press 'Yes' to abort installation, 'No' to "
@@ -193,141 +193,141 @@ msgid ""
 "ignore all out-of-space errors."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1095
+#. ts-context tuxboot
+#: tuxboot.cpp:1095
 #, fuzzy
 msgid "Locating kernel file in %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1136
+#. ts-context tuxboot
+#: tuxboot.cpp:1136
 #, fuzzy
 msgid "Copying kernel file from %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1142
+#. ts-context tuxboot
+#: tuxboot.cpp:1142
 #, fuzzy
 msgid "Locating initrd file in %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1183
+#. ts-context tuxboot
+#: tuxboot.cpp:1183
 #, fuzzy
 msgid "Copying initrd file from %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1189 unetbootin.cpp:1249
+#. ts-context tuxboot
+#: tuxboot.cpp:1189 tuxboot.cpp:1249
 #, fuzzy
 msgid "Extracting bootloader configuration"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1464 unetbootin.cpp:1490
+#. ts-context tuxboot
+#: tuxboot.cpp:1464 tuxboot.cpp:1490
 #, fuzzy
 msgid "<b>Extracting compressed iso:</b> %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1637
+#. ts-context tuxboot
+#: tuxboot.cpp:1637
 #, fuzzy
 msgid "Save ISO File to"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1737
+#. ts-context tuxboot
+#: tuxboot.cpp:1737
 #, fuzzy
 msgid "Copying file, please wait..."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1740
+#. ts-context tuxboot
+#: tuxboot.cpp:1740
 #, fuzzy
 #| msgid "<b>Copied:</b> 0 KB"
 msgid "<b>Copied:</b> 0 bytes"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2627
+#. ts-context tuxboot
+#: tuxboot.cpp:2627
 #, fuzzy
 msgid "<b>Copied:</b> %1 of %2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3710
+#. ts-context tuxboot
+#: tuxboot.cpp:3710
 #, fuzzy
 msgid "Running special %1 on %2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3713
+#. ts-context tuxboot
+#: tuxboot.cpp:3713
 #, fuzzy
 msgid "Running syslinux %1 on %2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1778
+#. ts-context tuxboot
+#: tuxboot.cpp:1778
 #, fuzzy
 msgid "Extracting files, please wait..."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1779
+#. ts-context tuxboot
+#: tuxboot.cpp:1779
 #, fuzzy
 msgid "<b>Archive:</b> %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1780
+#. ts-context tuxboot
+#: tuxboot.cpp:1780
 #, fuzzy
 msgid "<b>Source:</b>"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1781
+#. ts-context tuxboot
+#: tuxboot.cpp:1781
 #, fuzzy
 msgid "<b>Destination:</b>"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1782
+#. ts-context tuxboot
+#: tuxboot.cpp:1782
 #, fuzzy
 msgid "<b>Extracted:</b> 0 of %1 files"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1785
+#. ts-context tuxboot
+#: tuxboot.cpp:1785
 #, fuzzy
 msgid "<b>Source:</b> %1 (%2)"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1786
+#. ts-context tuxboot
+#: tuxboot.cpp:1786
 #, fuzzy
 msgid "<b>Destination:</b> %1%2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1787
+#. ts-context tuxboot
+#: tuxboot.cpp:1787
 #, fuzzy
 msgid "<b>Extracted:</b> %1 of %2 files"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2445
+#. ts-context tuxboot
+#: tuxboot.cpp:2445
 #, fuzzy
 msgid "Downloading files, please wait..."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1738 unetbootin.cpp:2446
+#. ts-context tuxboot
+#: tuxboot.cpp:1738 tuxboot.cpp:2446
 #, fuzzy
 msgid "<b>Source:</b> <a href=\"%1\">%1</a>"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:870
+#. ts-context tuxboot
+#: tuxboot.cpp:870
 #, fuzzy
 #| msgid ""
 #| "Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based "
@@ -335,126 +335,126 @@ msgstr ""
 msgid "Please Install p7zip-full or p7zip-plugins first!"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:1739 unetbootin.cpp:2447
+#. ts-context tuxboot
+#: tuxboot.cpp:1739 tuxboot.cpp:2447
 #, fuzzy
 msgid "<b>Destination:</b> %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2448
+#. ts-context tuxboot
+#: tuxboot.cpp:2448
 #, fuzzy
 msgid "<b>Downloaded:</b> 0 bytes"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2572
+#. ts-context tuxboot
+#: tuxboot.cpp:2572
 #, fuzzy
 msgid "MD5 Checksum"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2573
+#. ts-context tuxboot
+#: tuxboot.cpp:2573
 #, fuzzy
 msgid "md5 check error: %1 Faile! "
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2597 unetbootin.cpp:2612
+#. ts-context tuxboot
+#: tuxboot.cpp:2597 tuxboot.cpp:2612
 #, fuzzy
 msgid "<b>Downloaded:</b> %1 of %2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2703
+#. ts-context tuxboot
+#: tuxboot.cpp:2703
 #, fuzzy
 msgid "Searching in <a href=\"%1\">%1</a>"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2707
+#. ts-context tuxboot
+#: tuxboot.cpp:2707
 #, fuzzy
 msgid "%1/%2 matches in <a href=\"%3\">%3</a>"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2892
+#. ts-context tuxboot
+#: tuxboot.cpp:2892
 #, fuzzy
 msgid "%1 not found"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:2893
+#. ts-context tuxboot
+#: tuxboot.cpp:2893
 #, fuzzy
 msgid ""
 "%1 not found. This is required for %2 install mode.\n"
 "Install the \"%3\" package or your distribution's equivalent."
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3208
+#. ts-context tuxboot
+#: tuxboot.cpp:3208
 #, fuzzy
 msgid "(Current)"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3209
+#. ts-context tuxboot
+#: tuxboot.cpp:3209
 #, fuzzy
 msgid "(Done)"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3477
+#. ts-context tuxboot
+#: tuxboot.cpp:3477
 #, fuzzy
 msgid "Configuring grub2 on %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3489
+#. ts-context tuxboot
+#: tuxboot.cpp:3489
 #, fuzzy
 msgid "Configuring grldr on %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3517
+#. ts-context tuxboot
+#: tuxboot.cpp:3517
 #, fuzzy
 msgid "Configuring grub on %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3747
+#. ts-context tuxboot
+#: tuxboot.cpp:3747
 #, fuzzy
 msgid "Installing extlinux to %1"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3757
+#. ts-context tuxboot
+#: tuxboot.cpp:3757
 #, fuzzy
 #| msgid "Running CDG syslinux %1 on %2"
 msgid "Running special syslinux %1 on %2"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3871
+#. ts-context tuxboot
+#: tuxboot.cpp:3871
 #, fuzzy
 msgid "Syncing filesystems"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:3890
+#. ts-context tuxboot
+#: tuxboot.cpp:3890
 #, fuzzy
 msgid ""
 "After rebooting, select the USB boot option in the BIOS boot menu.%1\n"
 "Reboot now?"
 msgstr ""
 
-#. ts-context unetbootin
-#: unetbootin.cpp:820
+#. ts-context tuxboot
+#: tuxboot.cpp:820
 #, fuzzy
 msgid "== Select Distribution =="
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:27
 #, fuzzy
 msgid ""
@@ -464,7 +464,7 @@ msgid ""
 "These can be obtained from cdimage.ubuntu.com"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:214
 #, fuzzy
 msgid ""
@@ -476,7 +476,7 @@ msgid ""
 "'/centos/%1/os/%2' when asked for the folder."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:308
 #, fuzzy
 msgid ""
@@ -486,7 +486,7 @@ msgid ""
 "cdimage.debian.org"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:392
 #, fuzzy
 msgid ""
@@ -498,7 +498,7 @@ msgid ""
 "'/pub/fedora/linux/development/%1/os' when asked for the folder."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:398
 #, fuzzy
 msgid ""
@@ -510,7 +510,7 @@ msgid ""
 "'/pub/fedora/linux/releases/%1/Fedora/%2/os' when asked for the folder."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:758
 #, fuzzy
 msgid ""
@@ -522,7 +522,7 @@ msgid ""
 "'/factory/repo/oss' when asked for the folder."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrolst.cpp:764
 #, fuzzy
 msgid ""
@@ -534,7 +534,7 @@ msgid ""
 "'/distribution/%1/repo/oss' when asked for the folder."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:45
 #, fuzzy
 #| msgid ""
@@ -555,7 +555,7 @@ msgid ""
 "Live Stable at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:53
 #, fuzzy
 msgid ""
@@ -569,7 +569,7 @@ msgid ""
 "Live Testing at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:61
 #, fuzzy
 msgid ""
@@ -583,7 +583,7 @@ msgid ""
 "Live Alternative at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:69
 #, fuzzy
 msgid ""
@@ -597,7 +597,7 @@ msgid ""
 "Live Alternative Testing at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:77
 #, fuzzy
 msgid ""
@@ -611,7 +611,7 @@ msgid ""
 "Live Stable at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:84
 #, fuzzy
 msgid ""
@@ -625,7 +625,7 @@ msgid ""
 "Live Testing at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:91
 #, fuzzy
 #| msgid ""
@@ -647,7 +647,7 @@ msgid ""
 "Live Stable at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:98
 #, fuzzy
 #| msgid ""
@@ -669,7 +669,7 @@ msgid ""
 "Live Testing at SourceForge</a>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrover.cpp:106
 #, fuzzy
 msgid ""
@@ -681,7 +681,7 @@ msgid ""
 "file that you created via tux2live in file browser.<br/>"
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:12
 #, fuzzy
 msgid ""
@@ -692,7 +692,7 @@ msgid ""
 "runs; no installation is required to use it."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:33
 #, fuzzy
 msgid ""
@@ -703,7 +703,7 @@ msgid ""
 "formatted before proceeding with install."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:41
 #, fuzzy
 msgid ""
@@ -717,7 +717,7 @@ msgid ""
 "formatted before proceeding with install."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:53
 #, fuzzy
 msgid ""
@@ -728,10 +728,10 @@ msgid ""
 "Live mode, from which the installer can optionally be launched. The Unstable "
 "version, not the <a href=\"http://www.elivecd.org/Download/Stable\">Stable "
 "version</a> is installed. This installer is based on <a "
-"href=\"http://unetbootin.sourceforge.net/\">UNetbootin</a>."
+"href=\"http://tuxboot.sourceforge.net/\">tuxboot</a>."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:61
 #, fuzzy
 msgid ""
@@ -742,7 +742,7 @@ msgid ""
 "media is empty and formatted before proceeding with install."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:69
 #, fuzzy
 msgid ""
@@ -755,7 +755,7 @@ msgid ""
 "with install."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:77
 #, fuzzy
 msgid ""
@@ -768,7 +768,7 @@ msgid ""
 "mode."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:85
 #, fuzzy
 msgid ""
@@ -777,10 +777,10 @@ msgid ""
 "SliTaz is a lightweight, desktop-oriented micro distribution.<br/><b>Install "
 "Notes:</b> The Live version loads the entire system into RAM and boots from "
 "memory, so installation is not required but optional. This installer is "
-"based on <a href=\"http://unetbootin.sourceforge.net/\">UNetbootin</a>."
+"based on <a href=\"http://tuxboot.sourceforge.net/\">tuxboot</a>."
 msgstr ""
 
-#. ts-context unetbootin
+#. ts-context tuxboot
 #: distrovercust.cpp:93
 #, fuzzy
 msgid ""
@@ -791,191 +791,191 @@ msgid ""
 "version loads the entire system into RAM and boots from memory."
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:20
+#. ts-context tuxbootui
+#: tuxboot.ui:20
 #, fuzzy
-#| msgid "Unetbootin"
+#| msgid "tuxboot"
 msgid "Tuxboot"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:44 unetbootin.ui:65
+#. ts-context tuxbootui
+#: tuxboot.ui:44 tuxboot.ui:65
 #, fuzzy
 msgid "Select from a list of supported distributions"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:47
+#. ts-context tuxbootui
+#: tuxboot.ui:47
 #, fuzzy
 #| msgid "&OnLine Distribution"
 msgid "On-Line Distribution"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:100
+#. ts-context tuxbootui
+#: tuxboot.ui:100
 #, fuzzy
 msgid "Update"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:97
+#. ts-context tuxbootui
+#: tuxboot.ui:97
 #, fuzzy
 msgid "Update distro version list"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:147
+#. ts-context tuxbootui
+#: tuxboot.ui:147
 #, fuzzy
 msgid "Specify a disk image file to load"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:150
+#. ts-context tuxbootui
+#: tuxboot.ui:150
 #, fuzzy
 #| msgid "Pre-Downloaded Disk&image"
 msgid "Pre Downloaded"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:186
+#. ts-context tuxbootui
+#: tuxboot.ui:186
 #, fuzzy
 msgid "Specify a CD image (ISO or ZIP) file to load"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:249
+#. ts-context tuxbootui
+#: tuxboot.ui:249
 #, fuzzy
 msgid "save iso file"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:252
+#. ts-context tuxbootui
+#: tuxboot.ui:252
 #, fuzzy
 msgid "Save ISO file"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:259
+#. ts-context tuxbootui
+#: tuxboot.ui:259
 #, fuzzy
 msgid "check iso file with md5sum"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:262
+#. ts-context tuxbootui
+#: tuxboot.ui:262
 #, fuzzy
 msgid "MD5 Check"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:328
+#. ts-context tuxbootui
+#: tuxboot.ui:328
 #, fuzzy
 msgid "OK"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:331
+#. ts-context tuxbootui
+#: tuxboot.ui:331
 #, fuzzy
 msgid "Return"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:338
+#. ts-context tuxbootui
+#: tuxboot.ui:338
 #, fuzzy
 msgid "Cancel"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:341
+#. ts-context tuxbootui
+#: tuxboot.ui:341
 #, fuzzy
 msgid "Esc"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:386
+#. ts-context tuxbootui
+#: tuxboot.ui:386
 #, fuzzy
 msgid "Reboot Now"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:393
+#. ts-context tuxbootui
+#: tuxboot.ui:393
 #, fuzzy
 msgid "Exit"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:485
+#. ts-context tuxbootui
+#: tuxboot.ui:485
 #, fuzzy
 msgid "1. Downloading Files"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:492
+#. ts-context tuxbootui
+#: tuxboot.ui:492
 #, fuzzy
 msgid "2. Extracting and Copying Files"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:499
+#. ts-context tuxbootui
+#: tuxboot.ui:499
 #, fuzzy
 msgid "3. Installing Bootloader"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:506
+#. ts-context tuxbootui
+#: tuxboot.ui:506
 #, fuzzy
 msgid "4. Installation Complete, Reboot"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:302 unetbootin.ui:321
+#. ts-context tuxbootui
+#: tuxboot.ui:302 tuxboot.ui:321
 #, fuzzy
 msgid "Select the target drive to install to"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:305
+#. ts-context tuxbootui
+#: tuxboot.ui:305
 #, fuzzy
 msgid "Dri&ve:"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:276 unetbootin.ui:295
+#. ts-context tuxbootui
+#: tuxboot.ui:276 tuxboot.ui:295
 #, fuzzy
 msgid "Select the installation target type"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:279
+#. ts-context tuxbootui
+#: tuxboot.ui:279
 #, fuzzy
 msgid "&Type:"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:81
+#. ts-context tuxbootui
+#: tuxboot.ui:81
 #, fuzzy
 msgid "Select the distribution version"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:218
+#. ts-context tuxbootui
+#: tuxboot.ui:218
 #, fuzzy
 msgid "Select disk image file"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:221
+#. ts-context tuxbootui
+#: tuxboot.ui:221
 #, fuzzy
 msgid "..."
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:172
+#. ts-context tuxbootui
+#: tuxboot.ui:172
 #, fuzzy
 msgid "Select the disk image type"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:235
+#. ts-context tuxbootui
+#: tuxboot.ui:235
 #, fuzzy
 msgid ""
 "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" "
@@ -993,8 +993,8 @@ msgid ""
 "can lead to system boot issues.</p></body></html>"
 msgstr ""
 
-#. ts-context unetbootinui
-#: unetbootin.ui:242
+#. ts-context tuxbootui
+#: tuxboot.ui:242
 #, fuzzy
 msgid "Show &All Drives (Use with Care)"
 msgstr ""

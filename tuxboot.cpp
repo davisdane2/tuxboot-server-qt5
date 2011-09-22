@@ -1,5 +1,5 @@
 /*
-unetbootin.cpp from UNetbootin <http://unetbootin.sourceforge.net>
+tuxboot.cpp from tuxboot <http://tuxboot.sourceforge.net>
 Copyright (C) 2007-2008 Geza Kovacs <geza0kovacs@gmail.com>
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
@@ -7,7 +7,7 @@ This program is free software: you can redistribute it and/or modify it under th
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
 #include <stdio.h>
-#include "unetbootin.h"
+#include "tuxboot.h"
 
 static const QList<QRegExp> ignoredtypesbothRL = QList<QRegExp>()
 << QRegExp("isolinux.bin$", Qt::CaseInsensitive)
@@ -111,7 +111,7 @@ void copyfileT::run()
 		dlbytes += bytesread;
 		emit datacopied64(dlbytes, maxbytes);
 #ifdef Q_OS_UNIX
-		unetbootin::callexternapp("sync", "");
+		tuxboot::callexternapp("sync", "");
 #endif
 	}
 	delete[] buf;
@@ -124,7 +124,7 @@ ubngetrequestheader::ubngetrequestheader(QString urhost, QString urpath)
 {
 	this->setRequest("GET", urpath);
 	this->setValue("HOST", urhost);
-	this->setValue("User-Agent", "UNetbootin/1.1.1");
+	this->setValue("User-Agent", "tuxboot/1.1.1");
 //	this->setValue("User-Agent", "Wget/1.10.2");
 	this->setValue("Accept", "*/*");
 	this->setValue("Connection", "Keep-Alive");
@@ -159,13 +159,13 @@ void nDirListStor::sAppendSelfUrlInfoList(QUrlInfo curDirUrl)
 	}
 }
 
-unetbootin::unetbootin(QWidget *parent)
+tuxboot::tuxboot(QWidget *parent)
 	: QWidget(parent)
 {
 	setupUi(this);
 }
 
-bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
+bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 {
 	isarch64 = false;
 	islivecd = false;
@@ -212,7 +212,7 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 		diskimagetypeselect->removeItem(diskimagetypeselect->findText(tr("ISO")));
 	#endif
 	#include "distrovercust.cpp"
-	#ifdef STDUNETBOOTIN
+	#ifdef STDtuxboot
 	optionslayer->setEnabled(true);
 	optionslayer->show();
 	#include "distrover.cpp"
@@ -354,7 +354,7 @@ bool unetbootin::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	return false;
 }
 
-void unetbootin::on_distroselect_currentIndexChanged(int distroselectIndex)
+void tuxboot::on_distroselect_currentIndexChanged(int distroselectIndex)
 {
 	dverselect->clear();
 	if (distroselectIndex == -1)
@@ -372,12 +372,12 @@ void unetbootin::on_distroselect_currentIndexChanged(int distroselectIndex)
 	radioDistro->setChecked(true);
 }
 
-void unetbootin::on_showalldrivescheckbox_clicked()
+void tuxboot::on_showalldrivescheckbox_clicked()
 {
 	refreshdriveslist();
 }
 
-void unetbootin::refreshdriveslist()
+void tuxboot::refreshdriveslist()
 {
 	driveselect->clear();
 	QStringList driveslist = listcurdrives();
@@ -387,7 +387,7 @@ void unetbootin::refreshdriveslist()
 	}
 }
 
-QStringList unetbootin::listcurdrives()
+QStringList tuxboot::listcurdrives()
 {
 	if (showalldrivescheckbox->isChecked())
 	{
@@ -399,7 +399,7 @@ QStringList unetbootin::listcurdrives()
 	}
 }
 
-QStringList unetbootin::listsanedrives()
+QStringList tuxboot::listsanedrives()
 {
 	QStringList fulldrivelist;
 	if (typeselect->currentText() == tr("Hard Disk"))
@@ -467,7 +467,7 @@ QStringList unetbootin::listsanedrives()
 }
 
 
-QStringList unetbootin::listalldrives()
+QStringList tuxboot::listalldrives()
 {
 	QStringList fulldrivelist;
 	#ifdef Q_OS_WIN32
@@ -491,7 +491,7 @@ QStringList unetbootin::listalldrives()
 	return fulldrivelist;
 }
 
-void unetbootin::on_typeselect_currentIndexChanged(int typeselectIndex)
+void tuxboot::on_typeselect_currentIndexChanged(int typeselectIndex)
 {
 	showalldrivescheckbox->setChecked(false);
 	if (typeselectIndex == typeselect->findText(tr("Hard Disk")))
@@ -505,17 +505,17 @@ void unetbootin::on_typeselect_currentIndexChanged(int typeselectIndex)
 	refreshdriveslist();
 }
 
-void unetbootin::on_dverselect_currentIndexChanged()
+void tuxboot::on_dverselect_currentIndexChanged()
 {
 	radioDistro->setChecked(true);
 }
 
-void unetbootin::on_diskimagetypeselect_currentIndexChanged()
+void tuxboot::on_diskimagetypeselect_currentIndexChanged()
 {
 	radioFloppy->setChecked(true);
 }
 
-void unetbootin::on_FloppyFileSelector_clicked()
+void tuxboot::on_FloppyFileSelector_clicked()
 {
 	QStringList SevnzSuffix;
 	SevnzSuffix << "7z" << "zip" << "gz" << "bz2" << "tar" << "Z" << "lzh" << "lzma" << "rar";
@@ -545,7 +545,7 @@ void unetbootin::on_FloppyFileSelector_clicked()
 	radioFloppy->setChecked(true);
 }
 
-bool unetbootin::on_updatebutton_clicked()
+bool tuxboot::on_updatebutton_clicked()
 {
     QString ver = update_dist_version();
     return true;
@@ -571,7 +571,7 @@ bool unetbootin::on_updatebutton_clicked()
 */
 }
 
-QStringList unetbootin::update_info(){
+QStringList tuxboot::update_info(){
     QString nameDistro = distroselect->currentText();
     QStringList updateInfo;
     QString fileurl;
@@ -629,7 +629,7 @@ QStringList unetbootin::update_info(){
     return updateInfo;
 }
 
-QString unetbootin::update_dist_version()
+QString tuxboot::update_dist_version()
 {
     QString nameDistro = distroselect->currentText();
     QString targetfile = randtmpfile::getrandfilename(ubntmpf, "html");
@@ -720,7 +720,7 @@ QString unetbootin::update_dist_version()
 
 }
 
-QString unetbootin::latest_version(QStringList allversion, QString token, QString pattern)
+QString tuxboot::latest_version(QStringList allversion, QString token, QString pattern)
 {
     QStringList sptoken;
     QStringList latest;
@@ -778,12 +778,12 @@ QString unetbootin::latest_version(QStringList allversion, QString token, QStrin
 }
 
 
-void unetbootin::on_cancelbutton_clicked()
+void tuxboot::on_cancelbutton_clicked()
 {
 	close();
 }
 
-void unetbootin::on_okbutton_clicked()
+void tuxboot::on_okbutton_clicked()
 {
 	if (typeselect->currentIndex() == typeselect->findText(tr("USB Drive")) && driveselect->currentText().isEmpty())
 	{
@@ -817,7 +817,7 @@ void unetbootin::on_okbutton_clicked()
 		}
 	}
 	#endif
-	else if (radioDistro->isChecked() && distroselect->currentIndex() == distroselect->findText(unetbootin::tr("== Select Distribution ==")))
+	else if (radioDistro->isChecked() && distroselect->currentIndex() == distroselect->findText(tuxboot::tr("== Select Distribution ==")))
 	{
 		QMessageBox dnotenoughinputmsgb;
 		dnotenoughinputmsgb.setIcon(QMessageBox::Information);
@@ -882,17 +882,17 @@ void unetbootin::on_okbutton_clicked()
 		runinst();
 	}
 }
-void unetbootin::on_fexitbutton_clicked()
+void tuxboot::on_fexitbutton_clicked()
 {
 	close();
 }
 
-void unetbootin::on_frebootbutton_clicked()
+void tuxboot::on_frebootbutton_clicked()
 {
 	sysreboot();
 }
 
-QString unetbootin::displayfisize(quint64 fisize)
+QString tuxboot::displayfisize(quint64 fisize)
 {
 	if (fisize < 10000)
 	{
@@ -908,7 +908,7 @@ QString unetbootin::displayfisize(quint64 fisize)
 	}
 }
 
-QPair<QPair<QStringList, QList<quint64> >, QStringList> unetbootin::listarchiveconts(QString archivefile)
+QPair<QPair<QStringList, QList<quint64> >, QStringList> tuxboot::listarchiveconts(QString archivefile)
 {
 	#ifdef Q_OS_WIN32
 	if (sevzcommand.isEmpty())
@@ -961,7 +961,7 @@ QPair<QPair<QStringList, QList<quint64> >, QStringList> unetbootin::listarchivec
 	return qMakePair(qMakePair(tmplsSLF, tmplsSLFS), tmplsSLD);
 }
 
-bool unetbootin::overwritefileprompt(QString ovwfileloc)
+bool tuxboot::overwritefileprompt(QString ovwfileloc)
 {
 	if (overwriteall)
 	{
@@ -993,7 +993,7 @@ bool unetbootin::overwritefileprompt(QString ovwfileloc)
 	}
 }
 
-bool unetbootin::ignoreoutofspaceprompt(QString destindir)
+bool tuxboot::ignoreoutofspaceprompt(QString destindir)
 {
 	QMessageBox overwritefilemsgbx;
 	overwritefilemsgbx.setIcon(QMessageBox::Warning);
@@ -1021,7 +1021,7 @@ bool unetbootin::ignoreoutofspaceprompt(QString destindir)
 	}
 }
 
-bool unetbootin::extractfile(QString filepath, QString destinfileL, QString archivefile)
+bool tuxboot::extractfile(QString filepath, QString destinfileL, QString archivefile)
 {
 	#ifdef Q_OS_UNIX
 	if (installType != tr("USB Drive") && filepath.contains("boot/grub")) // don't nuke grub config
@@ -1060,7 +1060,7 @@ bool unetbootin::extractfile(QString filepath, QString destinfileL, QString arch
 	return retv;
 }
 
-bool unetbootin::checkifoutofspace(QString destindir)
+bool tuxboot::checkifoutofspace(QString destindir)
 {
 	if  (ignoreoutofspace == true)
 		return false;
@@ -1090,7 +1090,7 @@ bool unetbootin::checkifoutofspace(QString destindir)
 	return false;
 }
 
-QString unetbootin::locatekernel(QString archivefile, QPair<QStringList, QList<quint64> > archivefileconts)
+QString tuxboot::locatekernel(QString archivefile, QPair<QStringList, QList<quint64> > archivefileconts)
 {
 	pdesc1->setText(tr("Locating kernel file in %1").arg(archivefile));
 	QStringList kernelnames = QStringList() << "vmlinuz" << "vmlinux" << "bzImage" << "kernel" << "sabayon" << "gentoo" << "linux26" << "linux24" << "bsd" << "unix" << "linux" << "rescue" << "xpud";
@@ -1128,7 +1128,7 @@ QString unetbootin::locatekernel(QString archivefile, QPair<QStringList, QList<q
 	return "";
 }
 
-bool unetbootin::extractkernel(QString archivefile, QString kernoutputfile, QPair<QStringList, QList<quint64> > archivefileconts)
+bool tuxboot::extractkernel(QString archivefile, QString kernoutputfile, QPair<QStringList, QList<quint64> > archivefileconts)
 {
 	QString kfloc = locatekernel(archivefile, archivefileconts);
 	if (kfloc == "")
@@ -1137,7 +1137,7 @@ bool unetbootin::extractkernel(QString archivefile, QString kernoutputfile, QPai
 	return extractfile(kfloc, kernoutputfile, archivefile);
 }
 
-QString unetbootin::locateinitrd(QString archivefile, QPair<QStringList, QList<quint64> > archivefileconts)
+QString tuxboot::locateinitrd(QString archivefile, QPair<QStringList, QList<quint64> > archivefileconts)
 {
 	pdesc1->setText(tr("Locating initrd file in %1").arg(archivefile));
 	QStringList kernelnames = QStringList() << "initrd.img.gz" << "initrd.lz" << "initrd.igz" << "initrd.gz" << "initrd.xz" << "initrd.lzma" << "initrd.img" << "initramfs.gz" << "initramfs.img" << "initrd" << "initramfs" << "minirt" << "miniroot" << "sabayon.igz" << "gentoo.igz" << "archlive.img" << "rootfs.gz" << ".igz" << ".cgz" << ".img" << "rootfs" << "fs.gz" << "root.gz" << ".gz" << "initram" << "initr" << "init" << "ram" << ".lz" << ".lzma" << ".xz";
@@ -1175,7 +1175,7 @@ QString unetbootin::locateinitrd(QString archivefile, QPair<QStringList, QList<q
 	return "";
 }
 
-bool unetbootin::extractinitrd(QString archivefile, QString kernoutputfile, QPair<QStringList, QList<quint64> > archivefileconts)
+bool tuxboot::extractinitrd(QString archivefile, QString kernoutputfile, QPair<QStringList, QList<quint64> > archivefileconts)
 {
 	QString kfloc = locateinitrd(archivefile, archivefileconts);
 	if (kfloc == "")
@@ -1184,7 +1184,7 @@ bool unetbootin::extractinitrd(QString archivefile, QString kernoutputfile, QPai
 	return extractfile(kfloc, kernoutputfile, archivefile);
 }
 
-QString unetbootin::extractcfg(QString archivefile, QStringList archivefileconts)
+QString tuxboot::extractcfg(QString archivefile, QStringList archivefileconts)
 {
 	pdesc1->setText(tr("Extracting bootloader configuration"));
 	QString grubpcfg;
@@ -1244,7 +1244,7 @@ QString unetbootin::extractcfg(QString archivefile, QStringList archivefileconts
 	}
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::extractcfgL(QString archivefile, QStringList archivefileconts)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::extractcfgL(QString archivefile, QStringList archivefileconts)
 {
 	pdesc1->setText(tr("Extracting bootloader configuration"));
 	QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > grubpcfgPL;
@@ -1374,7 +1374,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return filteredcfgPL;
 }
 
-QString unetbootin::getfullarchivepath(QString relativefilepath, QStringList archivefile)
+QString tuxboot::getfullarchivepath(QString relativefilepath, QStringList archivefile)
 {
 	QStringList pfoundmatches;
 	relativefilepath = QDir::fromNativeSeparators(relativefilepath);
@@ -1404,14 +1404,14 @@ QString unetbootin::getfullarchivepath(QString relativefilepath, QStringList arc
 	}
 }
 
-QString unetbootin::filteroutlist(QString listofdata, QList<QRegExp> listofmatches)
+QString tuxboot::filteroutlist(QString listofdata, QList<QRegExp> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return "";
 	return filteroutlist(QStringList() << listofdata, listofmatches);
 }
 
-QString unetbootin::filteroutlist(QStringList listofdata, QList<QRegExp> listofmatches)
+QString tuxboot::filteroutlist(QStringList listofdata, QList<QRegExp> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return "";
@@ -1422,7 +1422,7 @@ QString unetbootin::filteroutlist(QStringList listofdata, QList<QRegExp> listofm
 		return "";
 }
 
-QStringList unetbootin::filteroutlistL(QStringList listofdata, QList<QRegExp> listofmatches)
+QStringList tuxboot::filteroutlistL(QStringList listofdata, QList<QRegExp> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return QStringList();
@@ -1448,7 +1448,7 @@ QStringList unetbootin::filteroutlistL(QStringList listofdata, QList<QRegExp> li
 	}
 }
 
-void unetbootin::extractiso(QString isofile, QString exoutputdir)
+void tuxboot::extractiso(QString isofile, QString exoutputdir)
 {
 	if (!sdesc2->text().contains("(Current)"))
 	{
@@ -1642,7 +1642,7 @@ void unetbootin::extractiso(QString isofile, QString exoutputdir)
 	}
 }
 
-void unetbootin::extractiso_krd10(QString isofile, QString exoutputdir)
+void tuxboot::extractiso_krd10(QString isofile, QString exoutputdir)
 {
 	if (!sdesc2->text().contains("(Current)"))
 	{
@@ -1731,7 +1731,7 @@ void unetbootin::extractiso_krd10(QString isofile, QString exoutputdir)
 	rmFile(isofile);
 }
 
-void unetbootin::copyfilegui(QString src, QString dst)
+void tuxboot::copyfilegui(QString src, QString dst)
 {
 	pdesc5->setText("");
 	pdesc4->setText(tr("Copying file, please wait..."));
@@ -1753,7 +1753,7 @@ void unetbootin::copyfilegui(QString src, QString dst)
 	tprogress->setValue(0);
 }
 
-QStringList unetbootin::makepathtree(QString dirmkpathw, QStringList pathlist)
+QStringList tuxboot::makepathtree(QString dirmkpathw, QStringList pathlist)
 {
 	QStringList createdpaths;
 	QDir dir(dirmkpathw);
@@ -1767,7 +1767,7 @@ QStringList unetbootin::makepathtree(QString dirmkpathw, QStringList pathlist)
 	return createdpaths;
 }
 
-QStringList unetbootin::extractallfiles(QString archivefile, QString dirxfilesto, QPair<QStringList, QList<quint64> > filesizelist, QStringList outputfilelist)
+QStringList tuxboot::extractallfiles(QString archivefile, QString dirxfilesto, QPair<QStringList, QList<quint64> > filesizelist, QStringList outputfilelist)
 {
 	QStringList filelist = filesizelist.first;
 	QStringList extractedfiles;
@@ -1800,7 +1800,7 @@ QStringList unetbootin::extractallfiles(QString archivefile, QString dirxfilesto
 	return extractedfiles;
 }
 
-QString unetbootin::getgrubcfgargs(QString cfgfile)
+QString tuxboot::getgrubcfgargs(QString cfgfile)
 {
 	QFile cfgfileF(cfgfile);
 	cfgfileF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -1821,7 +1821,7 @@ QString unetbootin::getgrubcfgargs(QString cfgfile)
 	return "";
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::getgrubcfgargsL(QString cfgfile)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::getgrubcfgargsL(QString cfgfile)
 {
 	QPair<QStringList, QStringList> kernelandinitrd;
 	QPair<QStringList, QStringList> titleandparams;
@@ -1894,7 +1894,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return qMakePair(kernelandinitrd, titleandparams);
 }
 
-QString unetbootin::getFirstTextBlock(QString fulltext)
+QString tuxboot::getFirstTextBlock(QString fulltext)
 {
 	QStringList textblockL = fulltext.split(QRegExp("\\s{1,}")).filter(QRegExp("\\S{1,}"));
 	if (textblockL.isEmpty())
@@ -1905,7 +1905,7 @@ QString unetbootin::getFirstTextBlock(QString fulltext)
 	}
 }
 
-void unetbootin::loadgrub2env(QString cfgfile)
+void tuxboot::loadgrub2env(QString cfgfile)
 {
 	QFile cfgfileF(cfgfile);
 	cfgfileF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -1959,7 +1959,7 @@ void unetbootin::loadgrub2env(QString cfgfile)
 	}
 }
 
-QString unetbootin::getgrub2cfgargs(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QString tuxboot::getgrub2cfgargs(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	QFile cfgfileF(cfgfile);
 	cfgfileF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -2026,7 +2026,7 @@ QString unetbootin::getgrub2cfgargs(QString cfgfile, QString archivefile, QStrin
 	return "";
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::getgrub2cfgargsL(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::getgrub2cfgargsL(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	QPair<QStringList, QStringList> kernelandinitrd;
 	QPair<QStringList, QStringList> titleandparams;
@@ -2157,7 +2157,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return qMakePair(kernelandinitrd, titleandparams);
 }
 
-QString unetbootin::getcfgkernargs(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QString tuxboot::getcfgkernargs(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	QFile cfgfileF(cfgfile);
 	cfgfileF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -2194,7 +2194,7 @@ QString unetbootin::getcfgkernargs(QString cfgfile, QString archivefile, QString
 	return "";
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::getcfgkernargsL(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::getcfgkernargsL(QString cfgfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	/*
 	QString cfgfiledir;
@@ -2312,7 +2312,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return qMakePair(kernelandinitrd, titleandparams);
 }
 
-QString unetbootin::searchforincludesfile(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QString tuxboot::searchforincludesfile(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	if (includesfile.startsWith(QDir::toNativeSeparators("/")))
 	{
@@ -2340,7 +2340,7 @@ QString unetbootin::searchforincludesfile(QString includesfile, QString archivef
 	return "";
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::searchforincludesfileL(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::searchforincludesfileL(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	if (includesfile.startsWith(QDir::toNativeSeparators("/")))
 	{
@@ -2368,7 +2368,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> >();
 }
 
-QString unetbootin::searchforgrub2includesfile(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QString tuxboot::searchforgrub2includesfile(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	if (includesfile.startsWith(QDir::toNativeSeparators("/")))
 	{
@@ -2396,7 +2396,7 @@ QString unetbootin::searchforgrub2includesfile(QString includesfile, QString arc
 	return "";
 }
 
-QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetbootin::searchforgrub2includesfileL(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
+QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot::searchforgrub2includesfileL(QString includesfile, QString archivefile, QStringList archivefileconts, QStringList visitedincludes)
 {
 	if (includesfile.startsWith(QDir::toNativeSeparators("/")))
 	{
@@ -2424,7 +2424,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > unetboo
 	return QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> >();
 }
 
-void unetbootin::downloadfile(QString fileurl, QString targetfile)
+void tuxboot::downloadfile(QString fileurl, QString targetfile)
 {
 	if (fileurl.isEmpty())
 		return;
@@ -2511,7 +2511,7 @@ void unetbootin::downloadfile(QString fileurl, QString targetfile)
 	tprogress->setValue(0);
 }
 
-void unetbootin::checkisofile(QString md5url, QString targetisofile, QString isoname)
+void tuxboot::checkisofile(QString md5url, QString targetisofile, QString isoname)
 {
     QString md5code;
     bool md5checkrest;
@@ -2583,7 +2583,7 @@ void unetbootin::checkisofile(QString md5url, QString targetisofile, QString iso
 
 }
 
-void unetbootin::dlprogressupdate(int dlbytes, int maxbytes)
+void tuxboot::dlprogressupdate(int dlbytes, int maxbytes)
 {
  QTime time = QTime::currentTime();
  static int oldsec = 0;
@@ -2598,7 +2598,7 @@ void unetbootin::dlprogressupdate(int dlbytes, int maxbytes)
  }
 }
 
-void unetbootin::dlprogressupdate64(qint64 dlbytes, qint64 maxbytes)
+void tuxboot::dlprogressupdate64(qint64 dlbytes, qint64 maxbytes)
 {
  QTime time = QTime::currentTime();
  static int oldsec = 0;
@@ -2613,7 +2613,7 @@ void unetbootin::dlprogressupdate64(qint64 dlbytes, qint64 maxbytes)
  }
 }
 
-void unetbootin::cpprogressupdate64(qint64 dlbytes, qint64 maxbytes)
+void tuxboot::cpprogressupdate64(qint64 dlbytes, qint64 maxbytes)
 {
  QTime time = QTime::currentTime();
  static int oldsec = 0;
@@ -2628,7 +2628,7 @@ void unetbootin::cpprogressupdate64(qint64 dlbytes, qint64 maxbytes)
  }
 }
 
-QString unetbootin::downloadpagecontents(QString pageurl)
+QString tuxboot::downloadpagecontents(QString pageurl)
 {
 	QUrl pgurl(pageurl);
 	QHttp pghttp;
@@ -2651,7 +2651,7 @@ QString unetbootin::downloadpagecontents(QString pageurl)
 	}
 }
 
-QStringList unetbootin::lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
+QStringList tuxboot::lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
 {
 	QUrl ldfDirUrl(ldfDirStringUrl);
 	QFtp ldfFtp;
@@ -2670,7 +2670,7 @@ QStringList unetbootin::lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, 
 	return nDirListStorL.nDirFileListSL;
 }
 
-QStringList unetbootin::lstHttpDirFiles(QString ldfDirStringUrl)
+QStringList tuxboot::lstHttpDirFiles(QString ldfDirStringUrl)
 {
 	QStringList relativefilelinksL;
 	QStringList relativelinksL = downloadpagecontents(ldfDirStringUrl).replace(">", ">\n").replace("<", "\n<").split("\n").filter(QRegExp("<a href=\"(?!\\?)\\S{1,}\">", Qt::CaseInsensitive)).replaceInStrings(QRegExp("<a href=\"", Qt::CaseInsensitive), "").replaceInStrings("\">", "");
@@ -2682,7 +2682,7 @@ QStringList unetbootin::lstHttpDirFiles(QString ldfDirStringUrl)
 	return relativefilelinksL;
 }
 
-QStringList unetbootin::lstNetDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
+QStringList tuxboot::lstNetDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
 {
 	if (!ldfDirStringUrl.endsWith('/'))
 		ldfDirStringUrl += '/';
@@ -2696,7 +2696,7 @@ QStringList unetbootin::lstNetDirFiles(QString ldfDirStringUrl, int ldfMinSize, 
 	}
 }
 
-QPair<QString, int> unetbootin::weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
+QPair<QString, int> tuxboot::weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
 {
 	if (!ldfDirStringUrl.endsWith('/'))
 		ldfDirStringUrl += '/';
@@ -2708,7 +2708,7 @@ QPair<QString, int> unetbootin::weightedFilterNetDir(QString ldfDirStringUrl, in
 	return qMakePair(ldfDirStringUrl+relativeFileUrl.first, relativeFileUrl.second);
 }
 
-QString unetbootin::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
+QString tuxboot::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
 {
 	QPair<QString, int> curRemoteFileUrlSP;
 	int hRegxMatch = 0;
@@ -2727,7 +2727,7 @@ QString unetbootin::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMin
 	return hRegxMatchString;
 }
 
-QPair<QString, int> unetbootin::filterBestMatch(QStringList ufStringList, QList<QRegExp> filterExpList)
+QPair<QString, int> tuxboot::filterBestMatch(QStringList ufStringList, QList<QRegExp> filterExpList)
 {
 	QString hRegxMatchString, hRegxMatchStringEnd;
 	int hRegxMatch = 0;
@@ -2749,7 +2749,7 @@ QPair<QString, int> unetbootin::filterBestMatch(QStringList ufStringList, QList<
 	return qMakePair(hRegxMatchString, hRegxMatch);
 }
 
-void unetbootin::sysreboot()
+void tuxboot::sysreboot()
 {
 	#ifdef Q_OS_WIN32
 	HANDLE hToken;
@@ -2766,7 +2766,7 @@ void unetbootin::sysreboot()
 	#endif
 }
 
-QString unetbootin::callexternapp(QString xexecFile, QString xexecParm)
+QString tuxboot::callexternapp(QString xexecFile, QString xexecParm)
 {
 	QEventLoop cxaw;
 	callexternappT cxat;
@@ -2778,7 +2778,7 @@ QString unetbootin::callexternapp(QString xexecFile, QString xexecParm)
 	return cxat.retnValu;
 }
 
-QString unetbootin::getdevluid(QString voldrive)
+QString tuxboot::getdevluid(QString voldrive)
 {
 	QString uuidS = getuuid(voldrive);
 	if (uuidS == "None")
@@ -2791,7 +2791,7 @@ QString unetbootin::getdevluid(QString voldrive)
 	}
 }
 
-QString unetbootin::getlabel(QString voldrive)
+QString tuxboot::getlabel(QString voldrive)
 {
 	#ifdef Q_OS_WIN32
 	voldrive.append("\\");
@@ -2828,7 +2828,7 @@ QString unetbootin::getlabel(QString voldrive)
 	#endif
 }
 
-QString unetbootin::getuuid(QString voldrive)
+QString tuxboot::getuuid(QString voldrive)
 {
 	#ifdef Q_OS_WIN32
 	voldrive.append("\\");
@@ -2871,7 +2871,7 @@ QString unetbootin::getuuid(QString voldrive)
 
 #ifdef Q_OS_UNIX
 
-QString unetbootin::locatecommand(QString commandtolocate, QString reqforinstallmode, QString packagename)
+QString tuxboot::locatecommand(QString commandtolocate, QString reqforinstallmode, QString packagename)
 {
 	QString commandbinpath = callexternapp("which", commandtolocate).trimmed();
 	if (!commandbinpath.isEmpty() && QFile::exists(commandbinpath))
@@ -2902,7 +2902,7 @@ QString unetbootin::locatecommand(QString commandtolocate, QString reqforinstall
 	return commandtolocate;
 }
 
-QString unetbootin::locatedevicenode(QString mountpoint)
+QString tuxboot::locatedevicenode(QString mountpoint)
 {
 	QFile procmountsF("/proc/mounts");
 	procmountsF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -2918,7 +2918,7 @@ QString unetbootin::locatedevicenode(QString mountpoint)
 	}
 }
 
-QString unetbootin::locatemountpoint(QString devicenode)
+QString tuxboot::locatemountpoint(QString devicenode)
 {
 	QFile procmountsF("/proc/mounts");
 	procmountsF.open(QIODevice::ReadOnly | QIODevice::Text);
@@ -2942,17 +2942,17 @@ QString unetbootin::locatemountpoint(QString devicenode)
 	}
 }
 
-QString unetbootin::getGrubNotation(QString devicenode)
+QString tuxboot::getGrubNotation(QString devicenode)
 {
 	return QString("(hd%1,%2)").arg(getDiskNumber(devicenode)).arg(getPartitionNumber(devicenode));
 }
 
-QString unetbootin::getGrub2Notation(QString devicenode)
+QString tuxboot::getGrub2Notation(QString devicenode)
 {
 	return QString("(hd%1,%2)").arg(getDiskNumber(devicenode)).arg(getPartitionNumber(devicenode)+1);
 }
 
-int unetbootin::letterToNumber(QChar lettertoconvert)
+int tuxboot::letterToNumber(QChar lettertoconvert)
 {
 	if (lettertoconvert.isLower())
 	{
@@ -2968,7 +2968,7 @@ int unetbootin::letterToNumber(QChar lettertoconvert)
 	}
 }
 
-int unetbootin::getDiskNumber(QString devicenode)
+int tuxboot::getDiskNumber(QString devicenode)
 {
 	QChar disknumchar(devicenode.at(devicenode.size() - 2));
 	if (disknumchar.isLetter())
@@ -2981,7 +2981,7 @@ int unetbootin::getDiskNumber(QString devicenode)
 	}
 }
 
-int unetbootin::getPartitionNumber(QString devicenode)
+int tuxboot::getPartitionNumber(QString devicenode)
 {
 	QChar partitionchar(devicenode.at(devicenode.size() - 1));
 	if (partitionchar.isLetter())
@@ -2998,7 +2998,7 @@ int unetbootin::getPartitionNumber(QString devicenode)
 
 #ifdef Q_OS_WIN32
 
-void unetbootin::installmd5sum()
+void tuxboot::installmd5sum()
 {
 	if (QFile::exists(QString("%1md5sum.exe").arg(ubntmpf)))
 	{
@@ -3014,7 +3014,7 @@ void unetbootin::installmd5sum()
 	md5sumcommand = QString("%1md5sum.exe").arg(ubntmpf);
 }
 
-void unetbootin::installsvzip()
+void tuxboot::installsvzip()
 {
 	if (QFile::exists(QString("%1\\7z.dll").arg(ubntmpf)))
 	{
@@ -3029,7 +3029,7 @@ void unetbootin::installsvzip()
 	sevzcommand = QString("%1sevnz.exe").arg(ubntmpf);
 }
 
-void unetbootin::configsysEdit()
+void tuxboot::configsysEdit()
 {
 	SetFileAttributesA(QDir::toNativeSeparators(QString("%1config.sys").arg(targetDrive)).toLocal8Bit(), FILE_ATTRIBUTE_NORMAL);
 	QFile::copy(QDir::toNativeSeparators(QString("%1config.sys").arg(targetDrive)), QString("%1config.sys").arg(targetPath));
@@ -3043,7 +3043,7 @@ void unetbootin::configsysEdit()
 	QString configsysText = QString("[menu]\n"
 	"menucolor=15,0\n"
 	"menuitem=windows,Windows\n"
-	"menuitem=grub,"UNETBOOTINB"\n"
+	"menuitem=grub,"tuxbootB"\n"
 	"menudefault=windows,30\n"
 	"[grub]\n"
 	"device=ubnldr.exe\n"
@@ -3056,7 +3056,7 @@ void unetbootin::configsysEdit()
 	}
 }
 
-void unetbootin::bootiniEdit()
+void tuxboot::bootiniEdit()
 {
 	SetFileAttributesW(LPWSTR(QDir::toNativeSeparators(QString("%1boot.ini").arg(targetDrive)).utf16()), FILE_ATTRIBUTE_NORMAL);
 	QFile::copy(QDir::toNativeSeparators(QString("%1boot.ini").arg(targetDrive)), QString("%1boot.ini").arg(targetPath));
@@ -3085,7 +3085,7 @@ void unetbootin::bootiniEdit()
 		}
 	}
 	QString bootiniCurText = bootiniCurTextL.join("\n");
-	QString bootiniText = QString("%1\n%2=\""UNETBOOTINB"\"").arg(bootiniCurText).arg(QDir::toNativeSeparators(QString("%1ubnldr.mbr").arg(targetDrive)));
+	QString bootiniText = QString("%1\n%2=\""tuxbootB"\"").arg(bootiniCurText).arg(QDir::toNativeSeparators(QString("%1ubnldr.mbr").arg(targetDrive)));
 	bootnwOut << bootiniText << endl;
 	if (!QFile::copy(QString("%1bootnw.txt").arg(targetPath), QDir::toNativeSeparators(QString("%1boot.ini").arg(targetDrive))))
 	{
@@ -3094,7 +3094,7 @@ void unetbootin::bootiniEdit()
 	}
 }
 
-void unetbootin::vistabcdEdit()
+void tuxboot::vistabcdEdit()
 {
 	bool warch64 = false;
 	if (!QProcess::systemEnvironment().filter("ProgramW6432").isEmpty())
@@ -3103,7 +3103,7 @@ void unetbootin::vistabcdEdit()
 	QFile vbcdEditF1(QString("%1vbcdedit.bat").arg(targetPath));
 	vbcdEditF1.open(QIODevice::ReadWrite | QIODevice::Text);
 	QTextStream vbcdEditS1(&vbcdEditF1);
-	vbcdEditS1 << QString("bcdedit /create /d \""UNETBOOTINB"\" /application bootsector > %1tmpbcdid").arg(targetPath) << endl;
+	vbcdEditS1 << QString("bcdedit /create /d \""tuxbootB"\" /application bootsector > %1tmpbcdid").arg(targetPath) << endl;
 	vbcdEditF1.close();
 	if (!warch64)
 		callexternapp(QString("%1vbcdedit.bat").arg(targetPath), "");
@@ -3130,7 +3130,7 @@ void unetbootin::vistabcdEdit()
 			vbcdIdTL = vbcdIdTLSL.at(0);
 		vbcdTmpInF.close();
 	}
-	QSettings vdtistor("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UNetbootin", QSettings::NativeFormat);
+	QSettings vdtistor("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tuxboot", QSettings::NativeFormat);
 	vdtistor.setValue("WArch64", warch64);
 	QFile vbcdEditF2(QString("%1vbcdedt2.bat").arg(targetPath));
 	vbcdEditF2.open(QIODevice::ReadWrite | QIODevice::Text);
@@ -3158,7 +3158,7 @@ void unetbootin::vistabcdEdit()
 
 #endif
 
-void unetbootin::instIndvfl(QString srcfName, QString dstfName)
+void tuxboot::instIndvfl(QString srcfName, QString dstfName)
 {
 	if (QFile::exists(dstfName))
 	{
@@ -3188,7 +3188,7 @@ void unetbootin::instIndvfl(QString srcfName, QString dstfName)
 	else if (srcfName == "ubnsylnx")
 		srcF.setFileName("/usr/bin/syslinux");
 //	else
-//		srcF.setFileName(QString("/usr/lib/unetbootin/%1").arg(srcfName));
+//		srcF.setFileName(QString("/usr/lib/tuxboot/%1").arg(srcfName));
 	#endif
 	srcF.open(QIODevice::ReadOnly);
 	dstF.write(srcF.readAll());
@@ -3196,14 +3196,14 @@ void unetbootin::instIndvfl(QString srcfName, QString dstfName)
 	srcF.close();
 }
 
-QString unetbootin::instTempfl(QString srcfName, QString dstfType)
+QString tuxboot::instTempfl(QString srcfName, QString dstfType)
 {
 	QString dstfName = randtmpfile::getrandfilename(ubntmpf, dstfType);
 	instIndvfl(srcfName, dstfName);
 	return dstfName;
 }
 
-void unetbootin::runinst()
+void tuxboot::runinst()
 {
 	this->trcurrent = tr("(Current)");
 	this->trdone = tr("(Done)");
@@ -3392,7 +3392,7 @@ void unetbootin::runinst()
 	instDetType();
 }
 
-void unetbootin::instDetType()
+void tuxboot::instDetType()
 {
 	if (installType == tr("Hard Disk"))
 	{
@@ -3407,7 +3407,7 @@ void unetbootin::instDetType()
 
 #ifdef Q_OS_UNIX
 
-void unetbootin::writegrub2cfg()
+void tuxboot::writegrub2cfg()
 {
 	QFile menulst;
 	menulst.setFileName("/boot/grub/grub.cfg");
@@ -3440,7 +3440,7 @@ void unetbootin::writegrub2cfg()
 	QString menulstxt = QString(
 	"%9\n\n"
 #ifndef NODEFAULTBOOT
-	"\nmenuentry \""UNETBOOTINB"\" {\n"
+	"\nmenuentry \""tuxbootB"\" {\n"
 	"\tset root=%8\n"
 	"\t%1 %2 %3 %4\n"
 	"\t%5 %6 %7\n"
@@ -3468,7 +3468,7 @@ void unetbootin::writegrub2cfg()
 
 #endif
 
-void unetbootin::runinsthdd()
+void tuxboot::runinsthdd()
 {
 	this->tprogress->setValue(this->tprogress->maximum()/3);
 	#ifdef Q_OS_UNIX
@@ -3478,7 +3478,7 @@ void unetbootin::runinsthdd()
 		writegrub2cfg();
 		if (!QFile::exists("/boot/grub/menu.lst")) // grub2-only
 		{
-			QSettings install(QSettings::SystemScope, "UNetbootin");
+			QSettings install(QSettings::SystemScope, "tuxboot");
 			install.setValue("Location", "/");
 			fininstall();
 			return;
@@ -3561,7 +3561,7 @@ void unetbootin::runinsthdd()
 	"timeout 10\n"
 	#endif
 #ifndef NODEFAULTBOOT
-	"\ntitle "UNETBOOTINB"\n"
+	"\ntitle "tuxbootB"\n"
 	#ifdef Q_OS_WIN32
 	"find --set-root %3\n"
 	#endif
@@ -3601,12 +3601,12 @@ void unetbootin::runinsthdd()
 	menulstout << menulstxt << endl;
 	menulst.close();
 	#ifdef Q_OS_WIN32
-	QSettings install("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UNetbootin", QSettings::NativeFormat);
+	QSettings install("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tuxboot", QSettings::NativeFormat);
 	install.setValue("Location", targetDrive);
-	install.setValue("DisplayName", "UNetbootin");
+	install.setValue("DisplayName", "tuxboot");
 	install.setValue("UninstallString", QDir::toNativeSeparators(QString("%1unetbtin.exe").arg(targetDrive)));
 	//QSettings runonce("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce", QSettings::NativeFormat);
-	//runonce.setValue("UNetbootin Uninstaller", QDir::toNativeSeparators(QString("%1unetbtin.exe").arg(targetDrive)));
+	//runonce.setValue("tuxboot Uninstaller", QDir::toNativeSeparators(QString("%1unetbtin.exe").arg(targetDrive)));
 	if (QSysInfo::WindowsVersion == QSysInfo::WV_32s || QSysInfo::WindowsVersion == QSysInfo::WV_95 || QSysInfo::WindowsVersion == QSysInfo::WV_98 || QSysInfo::WindowsVersion == QSysInfo::WV_Me)
 	{
 		configsysEdit();
@@ -3627,13 +3627,13 @@ void unetbootin::runinsthdd()
 	}
 	#endif
 	#ifdef Q_OS_UNIX
-	QSettings install(QSettings::SystemScope, "UNetbootin");
+	QSettings install(QSettings::SystemScope, "tuxboot");
 	install.setValue("Location", "/");
 	#endif
 	fininstall();
 }
 
-void unetbootin::rmFile(QFile &fn)
+void tuxboot::rmFile(QFile &fn)
 {
 	if (!fn.exists()) return;
 	fn.setPermissions(QFile::WriteUser);
@@ -3643,7 +3643,7 @@ void unetbootin::rmFile(QFile &fn)
 #endif
 }
 
-void unetbootin::rmFile(const QString &fn)
+void tuxboot::rmFile(const QString &fn)
 {
 	if (!QFile::exists(fn)) return;
 	QFile::setPermissions(fn, QFile::WriteUser);
@@ -3653,7 +3653,7 @@ void unetbootin::rmFile(const QString &fn)
 #endif
 }
 
-void unetbootin::mvFile(QFile &fn, QFile &outfn)
+void tuxboot::mvFile(QFile &fn, QFile &outfn)
 {
 	rmFile(outfn);
 	fn.rename(outfn.fileName());
@@ -3662,7 +3662,7 @@ void unetbootin::mvFile(QFile &fn, QFile &outfn)
 #endif
 }
 
-void unetbootin::mvFile(const QString &fn, const QString &outfn)
+void tuxboot::mvFile(const QString &fn, const QString &outfn)
 {
 	rmFile(outfn);
 	QFile::rename(fn, outfn);
@@ -3671,7 +3671,7 @@ void unetbootin::mvFile(const QString &fn, const QString &outfn)
 #endif
 }
 
-void unetbootin::replaceTextInFile(QString repfilepath, QRegExp replaceme, QString replacewith)
+void tuxboot::replaceTextInFile(QString repfilepath, QRegExp replaceme, QString replacewith)
 {
 	QFile repfileF(repfilepath);
 	randtmpfile nrepfileF(QFileInfo(repfilepath).canonicalPath(), "cfg");
@@ -3691,12 +3691,12 @@ void unetbootin::replaceTextInFile(QString repfilepath, QRegExp replaceme, QStri
 	//mvFile(nrepfilepath, repfilepath);
 }
 
-QString unetbootin::fixkernelbootoptions(const QString &cfgfileCL)
+QString tuxboot::fixkernelbootoptions(const QString &cfgfileCL)
 {
 	return QString(cfgfileCL).replace("rootfstype=iso9660", "rootfstype=auto").replace(QRegExp("root=\\S{0,}CDLABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace(QRegExp("root=\\S{0,}LABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace("theme:sabayon", "theme:sabayon cdroot_type=vfat").trimmed();
 }
 
-void unetbootin::runinstusb()
+void tuxboot::runinstusb()
 {
 	this->tprogress->setValue(this->tprogress->maximum()/3);
 	#ifdef Q_OS_WIN32
@@ -3789,10 +3789,10 @@ void unetbootin::runinstusb()
 	QTextStream syslinuxcfgout(&syslinuxcfg);
 	QString syslinuxcfgtxt = QString("default menu.c32\n"
 	"prompt 0\n"
-	"menu title UNetbootin\n"
+	"menu title tuxboot\n"
 	"timeout 100\n\n"
 #ifndef NODEFAULTBOOT
-	"label unetbootindefault\n"
+	"label tuxbootdefault\n"
 	"menu label Default\n"
 	"kernel %1\n"
 	"append %4%2 %3\n"
@@ -3864,7 +3864,7 @@ void unetbootin::runinstusb()
 	fininstall();
 }
 
-void unetbootin::fininstall()
+void tuxboot::fininstall()
 {
 	#ifdef Q_OS_UNIX
 	this->tprogress->setValue(this->tprogress->maximum()*2/3);
@@ -3881,7 +3881,7 @@ void unetbootin::fininstall()
 	/*
 	if (installType == tr("Hard Disk"))
 	{
-		rebootmsgtext->setText(tr("After rebooting, select the "UNETBOOTINB" menu entry to boot.%1\nReboot now?").arg(postinstmsg));
+		rebootmsgtext->setText(tr("After rebooting, select the "tuxbootB" menu entry to boot.%1\nReboot now?").arg(postinstmsg));
 	}
 	if (installType == tr("USB Drive"))
 	*/

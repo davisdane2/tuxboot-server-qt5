@@ -48,10 +48,10 @@ def fstrspl(fullst, searchst, splitc):
 	return ""
 
 qtx11d = os.getcwd()+'/qt4-x11'
-call([qtx11d+'/bin/lupdate', 'unetbootin.pro'])
-call([qtx11d+'/bin/lrelease','unetbootin.pro'])
+call([qtx11d+'/bin/lupdate', 'tuxboot.pro'])
+call([qtx11d+'/bin/lrelease','tuxboot.pro'])
 potgendate = lstr(lcall(['date','+%Y-%m-%d %R%z']))
-potext = ocall(qtx11d+'/bin/lconvert -i unetbootin.ts -if ts -of po')
+potext = ocall(qtx11d+'/bin/lconvert -i tuxboot.ts -if ts -of po')
 qtversion = fstrspl(tail1(ocall(qtx11d+'/bin/qmake --version')), '.', ' ')
 lineno = 0
 for x in potext:
@@ -79,7 +79,7 @@ for x in potext:
 		i += 1
 		continue
 	ntext.append(x)
-f = open('unetbootin.pot', 'w')
+f = open('tuxboot.pot', 'w')
 for x in ntext:
 	if x != 'QFileInfo::absolutePath: Constructed with empty filename':
 		f.write(x+'\n')

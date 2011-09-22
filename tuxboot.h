@@ -1,5 +1,5 @@
 /*
-unetbootin.h from UNetbootin <http://unetbootin.sourceforge.net>
+tuxboot.h from tuxboot <http://tuxboot.sourceforge.net>
 Copyright (C) 2007-2008 Geza Kovacs <geza0kovacs@gmail.com>
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
@@ -7,8 +7,8 @@ This program is free software: you can redistribute it and/or modify it under th
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
 
-#ifndef UNETBOOTIN_H
-#define UNETBOOTIN_H
+#ifndef tuxboot_H
+#define tuxboot_H
 
 #include <QtCore>
 #include <QtGui>
@@ -17,7 +17,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #include <QFile>
 //#include <QtDebug>
 
-#include "ui_unetbootin.h"
+#include "ui_tuxboot.h"
 
 #ifdef Q_OS_WIN32
 #define WIN32_LEAN_AND_MEAN
@@ -31,63 +31,63 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #endif
 
 #ifdef AUTOSUPERGRUBDISK
-#define UNETBOOTINB "Auto Super Grub Disk"
+#define tuxbootB "Auto Super Grub Disk"
 #define NOEXTERN
 //#define NOISO
 #define HDDINSTALL
 #endif
 
 #ifdef EEEPCLOS
-#define UNETBOOTINB "UNetbootin-EeePCLinuxOS"
+#define tuxbootB "tuxboot-EeePCLinuxOS"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef EEEUBUNTU
-#define UNETBOOTINB "UNetbootin-Ubuntu Eee"
+#define tuxbootB "tuxboot-Ubuntu Eee"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef ELIVE
-#define UNETBOOTINB "Elive USB Installer"
+#define tuxbootB "Elive USB Installer"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef GNEWSENSE
-#define UNETBOOTINB "FUSBi"
+#define tuxbootB "FUSBi"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef KIWILINUX
-#define UNETBOOTINB "Kiwi pe USB"
+#define tuxbootB "Kiwi pe USB"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef NIMBLEX
-#define UNETBOOTINB "NimbleX Installer"
+#define tuxbootB "NimbleX Installer"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef SLITAZ
-#define UNETBOOTINB "SliTaz Installer"
+#define tuxbootB "SliTaz Installer"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
 #endif
 
 #ifdef XPUD
-#define UNETBOOTINB "xPUD USB Installer"
+#define tuxbootB "xPUD USB Installer"
 #define NOMANUAL
 #define NOFLOPPY
 //#define USBINSTALL
@@ -102,9 +102,9 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #define NODEFAULTBOOT
 #endif
 
-#ifndef UNETBOOTINB
-#define UNETBOOTINB "Tuxboot"
-#define STDUNETBOOTIN
+#ifndef tuxbootB
+#define tuxbootB "Tuxboot"
+#define STDtuxboot
 //#define USBINSTALL
 #endif
 
@@ -168,12 +168,12 @@ public slots:
 	void sAppendSelfUrlInfoList(QUrlInfo curDirUrl);
 };
 
-class unetbootin : public QWidget, private Ui::unetbootinui
+class tuxboot : public QWidget, private Ui::tuxbootui
 {
 	Q_OBJECT
 
 public:
-	unetbootin(QWidget *parent = 0);
+	tuxboot(QWidget *parent = 0);
 	QString trcurrent;
 	QString trdone;
 	QString appNlang;

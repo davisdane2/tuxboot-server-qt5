@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>unetbootinui</class>
- <widget class="QWidget" name="unetbootinui">
+ <class>tuxbootui</class>
+ <widget class="QWidget" name="tuxbootui">
   <property name="geometry">
    <rect>
     <x>0</x>
