@@ -1,6 +1,7 @@
 #!/bin/sh
 
 rvern="$(./vcs-revno)"
+machine=$(uname -m)
 make clean
 rm Makefile*
 rm release/*
@@ -9,5 +10,6 @@ git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot
 qmake
 make
 strip --strip-all tuxboot
-mv tuxboot release/tuxboot-linux-$rvern
-./upx --lzma release/tuxboot-linux-$rvern
+[ -d release ] || mkdir -p release
+mv tuxboot release/tuxboot-linux-$rvern-$machine
+./upx --lzma release/tuxboot-linux-$rvern-$machine
