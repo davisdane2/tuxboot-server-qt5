@@ -47,7 +47,8 @@ def fstrspl(fullst, searchst, splitc):
 			return x
 	return ""
 
-qtx11d = os.getcwd()+'/qt4-x11'
+#qtx11d = os.getcwd()+'/qt4-x11'
+qtx11d = "/usr"
 call([qtx11d+'/bin/lupdate', 'tuxboot.pro'])
 call([qtx11d+'/bin/lrelease','tuxboot.pro'])
 potgendate = lstr(lcall(['date','+%Y-%m-%d %R%z']))

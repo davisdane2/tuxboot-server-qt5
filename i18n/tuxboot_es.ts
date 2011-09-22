@@ -510,21 +510,11 @@ Reboot now?</source>
         <source>Kernel:</source>
         <translation type="obsolete">Núcleo:</translation>
     </message>
-    <message>
-        <location filename="distrolst.cpp" line="257"/>
-        <source>Open Tux2Live Image File</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrolst.cpp" line="257"/>
-        <source>All Files (*.iso)</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="main.cpp" line="267"/>
+        <location filename="../main.cpp" line="267"/>
         <source>LeftToRight</source>
         <translation>De izquierda a derecha</translation>
     </message>
@@ -532,97 +522,97 @@ Reboot now?</source>
 <context>
     <name>tuxboot</name>
     <message>
-        <location filename="tuxboot.cpp" line="187"/>
-        <location filename="tuxboot.cpp" line="266"/>
-        <location filename="tuxboot.cpp" line="267"/>
-        <location filename="tuxboot.cpp" line="311"/>
-        <location filename="tuxboot.cpp" line="405"/>
-        <location filename="tuxboot.cpp" line="497"/>
-        <location filename="tuxboot.cpp" line="3233"/>
-        <location filename="tuxboot.cpp" line="3261"/>
-        <location filename="tuxboot.cpp" line="3397"/>
-        <location filename="tuxboot.cpp" line="3888"/>
+        <location filename="../tuxboot.cpp" line="187"/>
+        <location filename="../tuxboot.cpp" line="264"/>
+        <location filename="../tuxboot.cpp" line="265"/>
+        <location filename="../tuxboot.cpp" line="309"/>
+        <location filename="../tuxboot.cpp" line="403"/>
+        <location filename="../tuxboot.cpp" line="495"/>
+        <location filename="../tuxboot.cpp" line="3231"/>
+        <location filename="../tuxboot.cpp" line="3259"/>
+        <location filename="../tuxboot.cpp" line="3394"/>
+        <location filename="../tuxboot.cpp" line="3885"/>
         <source>Hard Disk</source>
         <translation>Disco duro</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="188"/>
-        <location filename="tuxboot.cpp" line="247"/>
-        <location filename="tuxboot.cpp" line="263"/>
-        <location filename="tuxboot.cpp" line="264"/>
-        <location filename="tuxboot.cpp" line="313"/>
-        <location filename="tuxboot.cpp" line="409"/>
-        <location filename="tuxboot.cpp" line="501"/>
-        <location filename="tuxboot.cpp" line="788"/>
-        <location filename="tuxboot.cpp" line="804"/>
-        <location filename="tuxboot.cpp" line="1027"/>
-        <location filename="tuxboot.cpp" line="1558"/>
-        <location filename="tuxboot.cpp" line="1616"/>
-        <location filename="tuxboot.cpp" line="1629"/>
-        <location filename="tuxboot.cpp" line="2461"/>
-        <location filename="tuxboot.cpp" line="2503"/>
-        <location filename="tuxboot.cpp" line="3233"/>
-        <location filename="tuxboot.cpp" line="3261"/>
-        <location filename="tuxboot.cpp" line="3402"/>
-        <location filename="tuxboot.cpp" line="3888"/>
+        <location filename="../tuxboot.cpp" line="188"/>
+        <location filename="../tuxboot.cpp" line="245"/>
+        <location filename="../tuxboot.cpp" line="261"/>
+        <location filename="../tuxboot.cpp" line="262"/>
+        <location filename="../tuxboot.cpp" line="311"/>
+        <location filename="../tuxboot.cpp" line="407"/>
+        <location filename="../tuxboot.cpp" line="499"/>
+        <location filename="../tuxboot.cpp" line="786"/>
+        <location filename="../tuxboot.cpp" line="802"/>
+        <location filename="../tuxboot.cpp" line="1025"/>
+        <location filename="../tuxboot.cpp" line="1556"/>
+        <location filename="../tuxboot.cpp" line="1614"/>
+        <location filename="../tuxboot.cpp" line="1627"/>
+        <location filename="../tuxboot.cpp" line="2459"/>
+        <location filename="../tuxboot.cpp" line="2501"/>
+        <location filename="../tuxboot.cpp" line="3231"/>
+        <location filename="../tuxboot.cpp" line="3259"/>
+        <location filename="../tuxboot.cpp" line="3399"/>
+        <location filename="../tuxboot.cpp" line="3885"/>
         <source>USB Drive</source>
         <translation>Unidad USB</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="189"/>
-        <location filename="tuxboot.cpp" line="211"/>
-        <location filename="tuxboot.cpp" line="212"/>
-        <location filename="tuxboot.cpp" line="300"/>
-        <location filename="tuxboot.cpp" line="526"/>
-        <location filename="tuxboot.cpp" line="528"/>
-        <location filename="tuxboot.cpp" line="3309"/>
+        <location filename="../tuxboot.cpp" line="189"/>
+        <location filename="../tuxboot.cpp" line="211"/>
+        <location filename="../tuxboot.cpp" line="212"/>
+        <location filename="../tuxboot.cpp" line="298"/>
+        <location filename="../tuxboot.cpp" line="524"/>
+        <location filename="../tuxboot.cpp" line="526"/>
+        <location filename="../tuxboot.cpp" line="3307"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="190"/>
-        <location filename="tuxboot.cpp" line="533"/>
-        <location filename="tuxboot.cpp" line="535"/>
-        <location filename="tuxboot.cpp" line="3309"/>
+        <location filename="../tuxboot.cpp" line="190"/>
+        <location filename="../tuxboot.cpp" line="531"/>
+        <location filename="../tuxboot.cpp" line="533"/>
+        <location filename="../tuxboot.cpp" line="3307"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="191"/>
-        <location filename="tuxboot.cpp" line="203"/>
-        <location filename="tuxboot.cpp" line="204"/>
-        <location filename="tuxboot.cpp" line="207"/>
-        <location filename="tuxboot.cpp" line="208"/>
-        <location filename="tuxboot.cpp" line="305"/>
-        <location filename="tuxboot.cpp" line="540"/>
-        <location filename="tuxboot.cpp" line="541"/>
-        <location filename="tuxboot.cpp" line="3301"/>
+        <location filename="../tuxboot.cpp" line="191"/>
+        <location filename="../tuxboot.cpp" line="203"/>
+        <location filename="../tuxboot.cpp" line="204"/>
+        <location filename="../tuxboot.cpp" line="207"/>
+        <location filename="../tuxboot.cpp" line="208"/>
+        <location filename="../tuxboot.cpp" line="303"/>
+        <location filename="../tuxboot.cpp" line="538"/>
+        <location filename="../tuxboot.cpp" line="539"/>
+        <location filename="../tuxboot.cpp" line="3299"/>
         <source>Floppy</source>
         <translation>Disquete</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="225"/>
-        <location filename="tuxboot.cpp" line="229"/>
-        <location filename="tuxboot.cpp" line="233"/>
-        <location filename="tuxboot.cpp" line="237"/>
-        <location filename="tuxboot.cpp" line="243"/>
-        <location filename="tuxboot.cpp" line="255"/>
-        <location filename="tuxboot.cpp" line="256"/>
+        <location filename="../tuxboot.cpp" line="223"/>
+        <location filename="../tuxboot.cpp" line="227"/>
+        <location filename="../tuxboot.cpp" line="231"/>
+        <location filename="../tuxboot.cpp" line="235"/>
+        <location filename="../tuxboot.cpp" line="241"/>
+        <location filename="../tuxboot.cpp" line="253"/>
+        <location filename="../tuxboot.cpp" line="254"/>
         <source>either</source>
         <translation>cualquiera</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="522"/>
+        <location filename="../tuxboot.cpp" line="520"/>
         <source>Open Disk Image File</source>
         <translation>Abrir el archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="522"/>
+        <location filename="../tuxboot.cpp" line="520"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1637"/>
+        <location filename="../tuxboot.cpp" line="1635"/>
         <source>All Files (*)</source>
         <translation>Todos los Archivos</translation>
     </message>
@@ -639,42 +629,42 @@ Reboot now?</source>
         <translation type="obsolete">Abrir el archivo de configuración del cargador de arranque</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="792"/>
+        <location filename="../tuxboot.cpp" line="790"/>
         <source>Insert a USB flash drive</source>
         <translation>Inserte una unidad flash USB</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="793"/>
+        <location filename="../tuxboot.cpp" line="791"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>No se encontró ninguna unidad USB. Si ha insertado ya una unidad USB, pruebe a formatearlo como FAT32.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="808"/>
+        <location filename="../tuxboot.cpp" line="806"/>
         <source>%1 not mounted</source>
         <translation>%1 no está montado</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="809"/>
+        <location filename="../tuxboot.cpp" line="807"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Primero debe montar la unidad USB %1 en un punto de montaje. Muchas distribuciones harán esto automáticamente cuando quite y vuelva a insertar la unidad USB.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="824"/>
+        <location filename="../tuxboot.cpp" line="822"/>
         <source>Select a distro</source>
         <translation>Seleccione una distribución</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="825"/>
+        <location filename="../tuxboot.cpp" line="823"/>
         <source>You must select a distribution to load.</source>
         <translation>Debe seleccionar una distribución para cargar.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="839"/>
+        <location filename="../tuxboot.cpp" line="837"/>
         <source>Select a disk image file</source>
         <translation>Seleccione un archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="840"/>
+        <location filename="../tuxboot.cpp" line="838"/>
         <source>You must select a disk image file to load.</source>
         <translation>Debe seleccionar un archivo de imagen de disco para cargar.</translation>
     </message>
@@ -687,12 +677,12 @@ Reboot now?</source>
         <translation type="obsolete">Debe seleccionar un núcleo o un archivo initrd para cargar.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="854"/>
+        <location filename="../tuxboot.cpp" line="852"/>
         <source>Diskimage file not found</source>
         <translation>Non se encuentra el archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="855"/>
+        <location filename="../tuxboot.cpp" line="853"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>El archivo de imagen de disco %1 no existe.</translation>
     </message>
@@ -713,220 +703,220 @@ Reboot now?</source>
         <translation type="obsolete">El archivo initrd %1 no existe.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="869"/>
+        <location filename="../tuxboot.cpp" line="867"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="973"/>
+        <location filename="../tuxboot.cpp" line="971"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 ya existe, ¿sobreescribirlo?</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="974"/>
+        <location filename="../tuxboot.cpp" line="972"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>El archivo %1 ya existe. Prulse «Si a todo» para sobreescribirlo y que no sea solicitado de nuevo, «Si» para sobreescribir los archivos de forma individual, y «No» para conservar la versión existente. En caso de duda, pulse «Si a todo».</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1000"/>
+        <location filename="../tuxboot.cpp" line="998"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 no dispone de espacio, ¿cancelar la instalación?</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1001"/>
+        <location filename="../tuxboot.cpp" line="999"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>El directorio %1 no dispone de espacio. Pulse «Sí» para interrumpir la instalación, «No» para ignorar este error y tratar de continuar la instalación, y «No a todos» para hacer caso omiso de todos los mensajes de error sobre el espacio disponible.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1095"/>
+        <location filename="../tuxboot.cpp" line="1093"/>
         <source>Locating kernel file in %1</source>
         <translation>Ubicando archivo del kernel en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1136"/>
+        <location filename="../tuxboot.cpp" line="1134"/>
         <source>Copying kernel file from %1</source>
         <translation>Copiando el archivo del kernel desde %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1142"/>
+        <location filename="../tuxboot.cpp" line="1140"/>
         <source>Locating initrd file in %1</source>
         <translation>Ubicando archivo initrd en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1183"/>
+        <location filename="../tuxboot.cpp" line="1181"/>
         <source>Copying initrd file from %1</source>
         <translation>Copiando archivo initrd desde %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1189"/>
-        <location filename="tuxboot.cpp" line="1249"/>
+        <location filename="../tuxboot.cpp" line="1187"/>
+        <location filename="../tuxboot.cpp" line="1247"/>
         <source>Extracting bootloader configuration</source>
         <translation>Extrayendo configuración del cargador de inicio (bootloader)</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1464"/>
-        <location filename="tuxboot.cpp" line="1490"/>
+        <location filename="../tuxboot.cpp" line="1462"/>
+        <location filename="../tuxboot.cpp" line="1488"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Extrayendo iso comprimida:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1637"/>
+        <location filename="../tuxboot.cpp" line="1635"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1737"/>
+        <location filename="../tuxboot.cpp" line="1735"/>
         <source>Copying file, please wait...</source>
         <translation>Copiando archivo, por favor, espere...</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1740"/>
+        <location filename="../tuxboot.cpp" line="1738"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2572"/>
+        <location filename="../tuxboot.cpp" line="2570"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2573"/>
+        <location filename="../tuxboot.cpp" line="2571"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2627"/>
+        <location filename="../tuxboot.cpp" line="2625"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3710"/>
+        <location filename="../tuxboot.cpp" line="3707"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3713"/>
+        <location filename="../tuxboot.cpp" line="3710"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1778"/>
+        <location filename="../tuxboot.cpp" line="1776"/>
         <source>Extracting files, please wait...</source>
         <translation>Extrayendo archivos, por favor espere...</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1779"/>
+        <location filename="../tuxboot.cpp" line="1777"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archivo:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1780"/>
+        <location filename="../tuxboot.cpp" line="1778"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1781"/>
+        <location filename="../tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1782"/>
+        <location filename="../tuxboot.cpp" line="1780"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Extraídos:&lt;/b&gt; 0 de %1 archivos</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1785"/>
+        <location filename="../tuxboot.cpp" line="1783"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1786"/>
+        <location filename="../tuxboot.cpp" line="1784"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1787"/>
+        <location filename="../tuxboot.cpp" line="1785"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Extraídos:&lt;/b&gt; %1 de %2 archivos</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2445"/>
+        <location filename="../tuxboot.cpp" line="2443"/>
         <source>Downloading files, please wait...</source>
         <translation>Descargando archivos, por favor espere...</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1738"/>
-        <location filename="tuxboot.cpp" line="2446"/>
+        <location filename="../tuxboot.cpp" line="1736"/>
+        <location filename="../tuxboot.cpp" line="2444"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="870"/>
+        <location filename="../tuxboot.cpp" line="868"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="1739"/>
-        <location filename="tuxboot.cpp" line="2447"/>
+        <location filename="../tuxboot.cpp" line="1737"/>
+        <location filename="../tuxboot.cpp" line="2445"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2448"/>
+        <location filename="../tuxboot.cpp" line="2446"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Descargados:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2597"/>
-        <location filename="tuxboot.cpp" line="2612"/>
+        <location filename="../tuxboot.cpp" line="2595"/>
+        <location filename="../tuxboot.cpp" line="2610"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Descargado(s):&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2703"/>
+        <location filename="../tuxboot.cpp" line="2701"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Buscando en &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2707"/>
+        <location filename="../tuxboot.cpp" line="2705"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 coincidencias en &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2892"/>
+        <location filename="../tuxboot.cpp" line="2890"/>
         <source>%1 not found</source>
         <translation>%1 no encontrado</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="2893"/>
+        <location filename="../tuxboot.cpp" line="2891"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation>%1 no encontrado. Es necesario para el modo de instalación %2.
 Instala el paquete «%3» o el equivalente en tu distribución.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3208"/>
+        <location filename="../tuxboot.cpp" line="3206"/>
         <source>(Current)</source>
         <translation>(Actual)</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3209"/>
+        <location filename="../tuxboot.cpp" line="3207"/>
         <source>(Done)</source>
         <translation>(Hecho)</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3477"/>
+        <location filename="../tuxboot.cpp" line="3474"/>
         <source>Configuring grub2 on %1</source>
         <translation>Configurando grub2 en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3489"/>
+        <location filename="../tuxboot.cpp" line="3486"/>
         <source>Configuring grldr on %1</source>
         <translation>Configurando grldr en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3517"/>
+        <location filename="../tuxboot.cpp" line="3514"/>
         <source>Configuring grub on %1</source>
         <translation>Configurando grub en %1</translation>
     </message>
@@ -935,18 +925,18 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Instalando syslinux en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3747"/>
+        <location filename="../tuxboot.cpp" line="3744"/>
         <source>Installing extlinux to %1</source>
         <translation>Instalando extlinux en %1</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3757"/>
+        <location filename="../tuxboot.cpp" line="3754"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3871"/>
+        <location filename="../tuxboot.cpp" line="3868"/>
         <source>Syncing filesystems</source>
         <translation>Sincronizando el sistema de archivos</translation>
     </message>
@@ -955,63 +945,56 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Después de reiniciar, seleccione el </translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="3890"/>
+        <location filename="../tuxboot.cpp" line="3887"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Después de reiniciar, seleccionar la opción de arranque por USB en el menú de arranque de la BIOS.%1
 ¿Reiniciar ahora?</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="27"/>
         <source>
 *IMPORTANT* Before rebooting, place an Ubuntu alternate (not desktop) install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.ubuntu.com</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Antes de reiniciar el sistema, colocar una alternativa de la ISO de instalacion de Ubuntu (no de escritorio) en el directorio raíz de tu disco duro o memoria USB. Estos pueden ser obtenidos a partir de cdimage.ubuntu.com</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="214"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;mirrors.kernel.org&apos; when prompted for a server, and enter &apos;/centos/%1/os/%2&apos; when asked for the folder.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y escoja nuevamente si se lo piden un CD, vaya entonces al menú principal, escoja la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como el origen, elija como protocolo: &quot;HTTP&quot;, escriba «mirrors.kernel.org» cuando le pregunten por un servidor, y ponga «/centos/%1/os%2» cuando le pregunten por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="308"/>
         <source>
 *IMPORTANT* Before rebooting, place a Debian install iso file on the root directory of your hard drive or USB drive. These can be obtained from cdimage.debian.org</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Antes de reiniciar, coloque una imagen ISO del instalador Debian en el directorio raíz de su disco duro o unidad USB. Éstas pueden obtenerse desde cdimage.debian.org</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="392"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/development/%1/os&apos; when asked for the folder.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.fedora.redhat.com» cuando se le solicite un servidor, y escriba «/pub/fedora/linux/development/%1/os» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="398"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.fedora.redhat.com&apos; when prompted for a server, and enter &apos;/pub/fedora/linux/releases/%1/Fedora/%2/os&apos; when asked for the folder.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.fedora.redhat.com» cuando se le solicite un servidor, y escriba «/pub/fedora/linux/releases/%1/Fedora/%2/os» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="758"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/factory/repo/oss&apos; when asked for the folder.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.opensuse.org» cuando se le solicite un servidor, y escriba «/factory/repo/oss» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="distrolst.cpp" line="764"/>
         <source>
 *IMPORTANT* After rebooting, ignore any error messages and select back if prompted for a CD, then go to the main menu, select the &apos;Start Installation&apos; option, choose &apos;Network&apos; as the source, choose &apos;HTTP&apos; as the protocol, enter &apos;download.opensuse.org&apos; when prompted for a server, and enter &apos;/distribution/%1/repo/oss&apos; when asked for the folder.</source>
-        <translation type="unfinished">
+        <translation type="obsolete">
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.opensuse.org» cuando se le solicite un servidor, y escriba «/distribution/%1/repo/oss» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="tuxboot.cpp" line="820"/>
+        <location filename="../tuxboot.cpp" line="818"/>
         <source>== Select Distribution ==</source>
         <translation>== Seleccionar la Distribucion ==</translation>
     </message>
@@ -1165,9 +1148,8 @@ MEPIS es una distribución basada en Debian. SimplyMEPIS es una opción fácil d
         <translation type="obsolete">&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://btmgr.sourceforge.net/about.html&quot;&gt;http://btmgr.sourceforge.net/about.html&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Smart Boot Manager es un gestor de arranque que puede solucionar algunas limitaciones y errores relacionados con el arranque de la BIOS.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; SBM simplemente arranca y se ejecuta, no es necesaria su instalación.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="12"/>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Super Grub Disk is a bootloader which can perform a variety of MBR and bootloader recovery tasks.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; SGD simply boots and runs; no installation is required to use it.</source>
-        <translation type="unfinished">&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Super Grub Disk es un cargador de arranque con diversas tareas de recuperación del MBR y de cargadores de arranque.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; SGD simplemente inicie y ejecute; no requiere de instalación para su uso.</translation>
+        <translation type="obsolete">&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.supergrubdisk.org&quot;&gt;http://www.supergrubdisk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Super Grub Disk es un cargador de arranque con diversas tareas de recuperación del MBR y de cargadores de arranque.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; SGD simplemente inicie y ejecute; no requiere de instalación para su uso.</translation>
     </message>
     <message>
         <source>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://hacktolive.org/wiki/Super_OS&quot;&gt;http://hacktolive.org/wiki/Super_OS&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Super OS is an unofficial derivative of Ubuntu which includes additional software by default. Requires a 2GB USB drive to install.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched.</source>
@@ -1194,131 +1176,71 @@ MEPIS es una distribución basada en Debian. SimplyMEPIS es una opción fácil d
         <translation type="obsolete">&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.zenwalk.org/&quot;&gt;http://www.zenwalk.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Zenwalk es una distribución basada en Slackware que utiliza el escritorio XFCE.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live permite el arranque en modo directo, a partir del que se puede lanzar el instalador.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="33"/>
         <source>&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; EeePCLinuxOS is a user-friendly PCLinuxOS based distribution for the EeePC.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; EeePCLinuxOS es una distribución amigable para EeePC basada en PCLinuxOS.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacio y formateado antes de proceder con la instalación.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/eeepclos.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.eeepclinuxos.com/&quot;&gt;http://www.eeepclinuxos.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; EeePCLinuxOS es una distribución amigable para EeePC basada en PCLinuxOS.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacio y formateado antes de proceder con la instalación.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="41"/>
         <source>&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Ubuntu Eee is not only Ubuntu optimized for the Asus Eee PC. It&apos;s an operating system, using the Netbook Remix interface, which favors the best software available instead of open source alternatives (ie. Skype instead of Ekiga).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Ubuntu Eee no es sólo Ubuntu optimizado para la Asus Eee PC. Es un sistema operativo, que utiliza la interfaz Netbook Remix, que proporciona el mejor software disponible en lugar de las alternativas de código abierto (es decir, Skype en lugar de Ekiga).&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/eeeubuntu.png&quot; style=&quot;float:left;&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.ubuntu-eee.com/&quot;&gt;http://www.ubuntu-eee.com&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Ubuntu Eee no es sólo Ubuntu optimizado para la Asus Eee PC. Es un sistema operativo, que utiliza la interfaz Netbook Remix, que proporciona el mejor software disponible en lugar de las alternativas de código abierto (es decir, Skype en lugar de Ekiga).&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="53"/>
         <source>&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Elive is a Debian-based distribution featuring the Enlightenment window manager.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version allows for booting in Live mode, from which the installer can optionally be launched. The Unstable version, not the &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;Stable version&lt;/a&gt; is installed. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Elive es una distribución basada en Debian con el gestor de ventanas Enlightenment.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live permite el arranque en modo directo, a partir del que puede lanzarse el instalador. Versión inestable, la &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;versión estable&lt;/a&gt; no está instalada. El instalador está basado en &lt;a ref=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/elive.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.elivecd.org/&quot;&gt;http://www.elivecd.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Elive es una distribución basada en Debian con el gestor de ventanas Enlightenment.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live permite el arranque en modo directo, a partir del que puede lanzarse el instalador. Versión inestable, la &lt;a href=&quot;http://www.elivecd.org/Download/Stable&quot;&gt;versión estable&lt;/a&gt; no está instalada. El instalador está basado en &lt;a ref=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="61"/>
         <source>&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Kiwi Linux is an Ubuntu derivative primarily made for Romanian, Hungarian and English speaking users.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Kiwi Linux es un derivado de Ubuntu inicialmente hecho para usuarios de idioma rumano, húngaro e inglés.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/kiwi_logo_ro.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.kiwilinux.org/&quot;&gt;http://www.kiwilinux.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; Kiwi Linux es un derivado de Ubuntu inicialmente hecho para usuarios de idioma rumano, húngaro e inglés.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="69"/>
         <source>&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; gNewSense is a high-quality GNU/Linux distribution that extends and improves Ubuntu to create a completely free operating system without any binary blobs or package trees that contain proprietary software.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Make sure install media is empty and formatted before proceeding with install.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; gNewSense es una distribución GNU/Linux de alta calidad que a partir de Ubuntu la extiende y mejora para crear un sistema operativo completamente libre sin ningún tipo de burbuja binaria o arboles de paquetes que contienen software propietario.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/gnewsense.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.gnewsense.org/&quot;&gt;http://www.gnewsense.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; gNewSense es una distribución GNU/Linux de alta calidad que a partir de Ubuntu la extiende y mejora para crear un sistema operativo completamente libre sin ningún tipo de burbuja binaria o arboles de paquetes que contienen software propietario.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; Asegúrese de que el dispositivo está vacío y formateado antes de proceder con la instalación.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="77"/>
-        <source>&lt;img src=&quot;:/nimblex.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.nimblex.net/&quot;&gt;http://www.nimblex.net&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; NimbleX is a small, versatile Slackware-based distribution. It is built using the linux-live scripts, and features the KDE desktop. It can be booted from CD or flash memory (USB pens or MP3 players), and can easily be customized and extended.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; NimbleX boots in Live mode.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrovercust.cpp" line="85"/>
         <source>&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; SliTaz is a lightweight, desktop-oriented micro distribution.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory, so installation is not required but optional. This installer is based on &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; SliTaz es muy ligera, micro distribución orientada al escritorio.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live carga el sistema enteramente en RAM y arranca desde la memoria, no se necesita instalación siendo esta opcional. El instalador está basado en &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
+        <translation type="obsolete">&lt;img src=&quot;:/slitaz.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.slitaz.org/en/&quot;&gt;http://www.slitaz.org/en&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; SliTaz es muy ligera, micro distribución orientada al escritorio.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live carga el sistema enteramente en RAM y arranca desde la memoria, no se necesita instalación siendo esta opcional. El instalador está basado en &lt;a href=&quot;http://tuxboot.sourceforge.net/&quot;&gt;Tuxboot&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="distrovercust.cpp" line="93"/>
         <source>&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; xPUD is a lightweight distribution featuring a simple kiosk-like interface with a web browser and media player.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; The Live version loads the entire system into RAM and boots from memory.</source>
-        <translation type="unfinished">&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; xPUD es una distribución muy ligera con una interfaz tipo &quot;quiosco&quot; con un navegador y un reproductor multimedia.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live carga el sistema enteramente en RAM y arranca desde la memoria.</translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="45"/>
-        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_stable&quot;&gt;Clonezilla Live Stable at SourceForge&lt;/a&gt;</source>
-        <oldsource>&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The stable branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="53"/>
-        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The testing branch of Clonezilla live are based on Debian&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_testing&quot;&gt;Clonezilla Live Testing at SourceForge&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="61"/>
-        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative&quot;&gt;Clonezilla Live Alternative at SourceForge&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="69"/>
-        <source>&lt;img src=&quot;:/clonezilla.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://clonezilla.org/&quot;&gt;http://clonezilla.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; CloneZilla live is a distribution used for disk backup and imaging. The alternative branch of Clonezilla live are based on Ubuntu&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; CloneZilla live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/clonezilla_live_alternative_testing&quot;&gt;Clonezilla Live Alternative Testing at SourceForge&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="77"/>
-        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-stable/&quot;&gt;GParted Live Stable at SourceForge&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="84"/>
-        <source>&lt;img src=&quot;:/gparted.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://gparted.sf.net/&quot;&gt;http://gparted.sf.net/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; The GParted application is a graphical partition editor for creating, reorganizing, and deleting disk partitions.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; GParted live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/gparted/files/gparted-live-testing/&quot;&gt;GParted Live Testing at SourceForge&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="91"/>
-        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/drbl/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</source>
-        <oldsource>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_stable&quot;&gt;DRBL Live Stable at SourceForge&lt;/a&gt;</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="98"/>
-        <source>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/drbl/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</source>
-        <oldsource>&lt;img src=&quot;:/drbl.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://drbl.org/&quot;&gt;http://drbl.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; DRBL live is a distribution used for diskless clients and Clonezilla SE (Server Edition).&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; DRBL live is booted and run in live mode; no installation is required to use it.&lt;br/&gt;&lt;b&gt;Download Path:&lt;/b&gt; &lt;a href=&quot;http://sourceforge.net/projects/clonezilla/files/drbl_live_testing&quot;&gt;DRBL Live Testing at SourceForge&lt;/a&gt;</oldsource>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="distrover.cpp" line="106"/>
-        <source>&lt;img src=&quot;:/tux2live.png&quot;/&gt;&lt;br/&gt;&lt;b&gt;Homepage:&lt;/b&gt; &lt;a href=&quot;http://tux2live.org/&quot;&gt;http://tux2live.org/&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Description:&lt;/b&gt; Tux2live is toolkit to build your Linux live environment from what you installed in hard disk and it&apos;s easy to customize and configure.&lt;br/&gt;&lt;b&gt;Install Notes:&lt;/b&gt; Please click &quot;ok&quot; to select the iso file that you created via tux2live in file browser.&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation type="obsolete">&lt;img src=&quot;:/xpud.png&quot; /&gt;&lt;br/&gt;&lt;b&gt;Página de inicio:&lt;/b&gt; &lt;a href=&quot;http://www.xpud.org/&quot;&gt;http://www.xpud.org&lt;/a&gt;&lt;br/&gt;&lt;b&gt;Descripción:&lt;/b&gt; xPUD es una distribución muy ligera con una interfaz tipo &quot;quiosco&quot; con un navegador y un reproductor multimedia.&lt;br/&gt;&lt;b&gt;Notas de instalación:&lt;/b&gt; La versión Live carga el sistema enteramente en RAM y arranca desde la memoria.</translation>
     </message>
 </context>
 <context>
     <name>tuxbootui</name>
     <message>
-        <location filename="tuxboot.ui" line="20"/>
+        <location filename="../tuxboot.ui" line="20"/>
         <source>Tuxboot</source>
         <oldsource>Tuxboot</oldsource>
         <translation type="unfinished">Tuxboot</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="44"/>
-        <location filename="tuxboot.ui" line="65"/>
+        <location filename="../tuxboot.ui" line="44"/>
+        <location filename="../tuxboot.ui" line="65"/>
         <source>Select from a list of supported distributions</source>
         <translation>Seleccione de una lista de distribuciones disponibles</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="47"/>
+        <location filename="../tuxboot.ui" line="47"/>
         <source>On-Line Distribution</source>
         <oldsource>&amp;OnLine Distribution</oldsource>
         <translation type="unfinished">&amp;Distribución</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="100"/>
+        <location filename="../tuxboot.ui" line="100"/>
         <source>Update</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="97"/>
+        <location filename="../tuxboot.ui" line="97"/>
         <source>Update distro version list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="147"/>
+        <location filename="../tuxboot.ui" line="147"/>
         <source>Specify a disk image file to load</source>
         <translation>Especifica un archivo de imagen de disco para cargar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="150"/>
+        <location filename="../tuxboot.ui" line="150"/>
         <source>Pre Downloaded</source>
         <oldsource>Pre-Downloaded Disk&amp;image</oldsource>
         <translation type="unfinished">Disco&amp;Imagen</translation>
@@ -1332,12 +1254,12 @@ MEPIS es una distribución basada en Debian. SimplyMEPIS es una opción fácil d
         <translation type="obsolete">&amp;Personalizar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="249"/>
+        <location filename="../tuxboot.ui" line="249"/>
         <source>save iso file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="252"/>
+        <location filename="../tuxboot.ui" line="252"/>
         <source>Save ISO file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1358,109 +1280,109 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">&amp;Formatear Unidad (Borra los datos)</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="328"/>
+        <location filename="../tuxboot.ui" line="328"/>
         <source>OK</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="331"/>
+        <location filename="../tuxboot.ui" line="331"/>
         <source>Return</source>
         <translation>Volver</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="338"/>
+        <location filename="../tuxboot.ui" line="338"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="341"/>
+        <location filename="../tuxboot.ui" line="341"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="386"/>
+        <location filename="../tuxboot.ui" line="386"/>
         <source>Reboot Now</source>
         <translation>Reiniciar ahora</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="393"/>
+        <location filename="../tuxboot.ui" line="393"/>
         <source>Exit</source>
         <translation>Salir</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="485"/>
+        <location filename="../tuxboot.ui" line="485"/>
         <source>1. Downloading Files</source>
         <translation>1. Descargando archivos</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="492"/>
+        <location filename="../tuxboot.ui" line="492"/>
         <source>2. Extracting and Copying Files</source>
         <translation>2. Extrayendo y copiando archivos</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="499"/>
+        <location filename="../tuxboot.ui" line="499"/>
         <source>3. Installing Bootloader</source>
         <translation>3. Instalando el cargador de arranque</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="506"/>
+        <location filename="../tuxboot.ui" line="506"/>
         <source>4. Installation Complete, Reboot</source>
         <translation>4. Se completó la instalación, reiniciar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="302"/>
-        <location filename="tuxboot.ui" line="321"/>
+        <location filename="../tuxboot.ui" line="302"/>
+        <location filename="../tuxboot.ui" line="321"/>
         <source>Select the target drive to install to</source>
         <translation>Seleccionar la unidad de destino donde instalar</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="259"/>
+        <location filename="../tuxboot.ui" line="259"/>
         <source>check iso file with md5sum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="262"/>
+        <location filename="../tuxboot.ui" line="262"/>
         <source>MD5 Check</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="305"/>
+        <location filename="../tuxboot.ui" line="305"/>
         <source>Dri&amp;ve:</source>
         <translation>Unidad:</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="276"/>
-        <location filename="tuxboot.ui" line="295"/>
+        <location filename="../tuxboot.ui" line="276"/>
+        <location filename="../tuxboot.ui" line="295"/>
         <source>Select the installation target type</source>
         <translation>Seleccione el tipo de instalación de destino</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="279"/>
+        <location filename="../tuxboot.ui" line="279"/>
         <source>&amp;Type:</source>
         <translation>&amp;Tipo:</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="81"/>
+        <location filename="../tuxboot.ui" line="81"/>
         <source>Select the distribution version</source>
         <translation>Seleccione la versión de la distribución</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="186"/>
+        <location filename="../tuxboot.ui" line="186"/>
         <source>Specify a CD image (ISO or ZIP) file to load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="218"/>
+        <location filename="../tuxboot.ui" line="218"/>
         <source>Select disk image file</source>
         <translation>Seleccione archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="221"/>
+        <location filename="../tuxboot.ui" line="221"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="172"/>
+        <location filename="../tuxboot.ui" line="172"/>
         <source>Select the disk image type</source>
         <translation>Seleccione el tipo de imagen de disco</translation>
     </message>
@@ -1493,7 +1415,7 @@ p, li { white-space: pre-wrap; }
         <translation type="obsolete">Especifique los parámetros y opciones que pasar al núcleo</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="235"/>
+        <location filename="../tuxboot.ui" line="235"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -1506,7 +1428,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;Esta opción &lt;span style=&quot; font-weight:600;&quot;&gt;potencialmente peligrosa&lt;/span&gt; mostrará todas las unidades en el cuadro desplegable titulado «Unidad». Active esta opción sólo si sabe lo que está haciendo, si usa esta opción la instalación puede fallar o crear problemas de arranque.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="tuxboot.ui" line="242"/>
+        <location filename="../tuxboot.ui" line="242"/>
         <source>Show &amp;All Drives (Use with Care)</source>
         <translation>Mostrar &amp;Todas las Unidades (Utilizar con cuidado)</translation>
     </message>
@@ -1526,32 +1448,32 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>uninstaller</name>
     <message>
-        <location filename="main.cpp" line="155"/>
+        <location filename="../main.cpp" line="155"/>
         <source>Uninstallation Complete</source>
         <translation>Se completó la desinstalación</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="156"/>
+        <location filename="../main.cpp" line="156"/>
         <source>%1 has been uninstalled.</source>
         <translation>%1 se desintaló correctamente.</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="333"/>
+        <location filename="../main.cpp" line="333"/>
         <source>Must run as root</source>
         <translation>Se debe ejecutar como administrador</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="335"/>
+        <location filename="../main.cpp" line="335"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
         <translation>%2 se debe ejecutar como administrador. Ciérrelo, y vuelva a ejecutarlo usando:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;o:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="364"/>
+        <location filename="../main.cpp" line="364"/>
         <source>%1 Uninstaller</source>
         <translation>Desinstalar %1</translation>
     </message>
     <message>
-        <location filename="main.cpp" line="365"/>
+        <location filename="../main.cpp" line="365"/>
         <source>%1 is currently installed. Remove the existing version?</source>
         <translation>Actualmente está instalado %1. ¿Eliminar la versión existente?</translation>
     </message>
