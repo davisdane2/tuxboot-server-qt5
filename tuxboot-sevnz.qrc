@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/" >
+	<file>embedfiles/sevnz.dll</file>
+	<file>embedfiles/sevnz.exe</file>
+    </qresource>
+</RCC>
+

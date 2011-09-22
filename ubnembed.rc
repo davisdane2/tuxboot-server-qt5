@@ -11,21 +11,21 @@ PRODUCTVERSION 1,1,1,1
   {
   BLOCK "040904E4"
    {
-VALUE "CompanyName", "Geza Kovacs"
+VALUE "CompanyName", "NCHC"
 
 VALUE "FileVersion", " "
 
-VALUE "FileDescription", "Tuxboot - Universal Netboot Installer - http://tuxboot.sourceforge.net"
+VALUE "FileDescription", "Tuxboot - Netboot Installer - http://tuxboot.sourceforge.net"
 
-VALUE "InternalName", "Tuxboot - Universal Netboot Installer"
+VALUE "InternalName", "Tuxboot - Netboot Installer"
 
-VALUE "LegalCopyright", "Copyright - Geza Kovacs - License - GNU GPL v2+"
+VALUE "LegalCopyright", "Copyright - Geza Kovacs and Thomas Tsai - License - GNU GPL v2+"
 
 VALUE "LegalTrademarks", " "
 
 VALUE "OriginalFilename", "tuxboot.exe"
 
-VALUE "ProductName", "Tuxboot - Universal Netboot Installer"
+VALUE "ProductName", "Tuxboot - Netboot Installer"
 
 VALUE "ProductVersion", " "
 

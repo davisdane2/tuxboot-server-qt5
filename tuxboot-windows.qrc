@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/" >
+        <file>embedfiles/emtxfile.exe</file>
+        <file>embedfiles/syslinux.exe</file>
+        <file>embedfiles/ubnldr</file>
+        <file>embedfiles/ubnldr.exe</file>
+        <file>embedfiles/ubnldr.mbr</file>
+        <file>embedfiles/md5sum.exe</file>
+	<file>embedfiles/cygiconv-2.dll</file>
+	<file>embedfiles/cygintl-8.dll</file>
+	<file>embedfiles/cygwin1.dll</file>
+    </qresource>
+</RCC>
