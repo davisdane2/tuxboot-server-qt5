@@ -1,0 +1,13 @@
+#!/bin/sh
+
+rvern="$(./vcs-revno)"
+make clean
+rm Makefile*
+rm release/*
+git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.src.tar.gz
+./mkpotfile
+qmake
+make
+strip --strip-all tuxboot
+mv tuxboot release/tuxboot-linux-$rvern
+./upx --lzma release/tuxboot-linux-$rvern
