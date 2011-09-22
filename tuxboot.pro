@@ -3,59 +3,59 @@ TARGET = tuxboot
 DEPENDPATH += .
 INCLUDEPATH += .
 CONFIG += release static
-HEADERS += unetbootin.h
-FORMS += unetbootin.ui
+HEADERS += tuxboot.h
+FORMS += tuxboot.ui
 SOURCES += main.cpp \
-    unetbootin.cpp \
+    tuxboot.cpp \
     distrolst.cpp \
     distrover.cpp \
     distrovercust.cpp
 QT += core \
     gui \
     network
-TRANSLATIONS += unetbootin.ts \
-    unetbootin_am.ts \
-    unetbootin_ar.ts \
-    unetbootin_ast.ts \
-    unetbootin_bg.ts \
-    unetbootin_bn.ts \
-    unetbootin_pt_BR.ts \
-    unetbootin_cs.ts \
-    unetbootin_da.ts \
-    unetbootin_es.ts \
-    unetbootin_et.ts \
-    unetbootin_el.ts \
-    unetbootin_eo.ts \
-    unetbootin_fi.ts \
-    unetbootin_fo.ts \
-    unetbootin_gl.ts \
-    unetbootin_ru.ts \
-    unetbootin_ro.ts \
-    unetbootin_tr.ts \
-    unetbootin_de.ts \
-    unetbootin_he.ts \
-    unetbootin_hu.ts \
-    unetbootin_id.ts \
-    unetbootin_it.ts \
-    unetbootin_lt.ts \
-    unetbootin_lv.ts \
-    unetbootin_zh_CN.ts \
-    unetbootin_zh_TW.ts \
-    unetbootin_fr.ts \
-    unetbootin_ja.ts \
-    unetbootin_vi.ts \
-    unetbootin_uk.ts \
-    unetbootin_be.ts \
-    unetbootin_pt.ts \
-    unetbootin_ms.ts \
-    unetbootin_ml.ts \
-    unetbootin_nan.ts \
-    unetbootin_nb.ts \
-    unetbootin_nl.ts \
-    unetbootin_ca.ts \
-    unetbootin_sk.ts \
-    unetbootin_sl.ts \
-    unetbootin_sv.ts \
-    unetbootin_pl.ts
-RESOURCES += unetbootin.qrc
+TRANSLATIONS += i18n/tuxboot.ts \
+    i18n/tuxboot_am.ts \
+    i18n/tuxboot_ar.ts \
+    i18n/tuxboot_ast.ts \
+    i18n/tuxboot_bg.ts \
+    i18n/tuxboot_bn.ts \
+    i18n/tuxboot_pt_BR.ts \
+    i18n/tuxboot_cs.ts \
+    i18n/tuxboot_da.ts \
+    i18n/tuxboot_es.ts \
+    i18n/tuxboot_et.ts \
+    i18n/tuxboot_el.ts \
+    i18n/tuxboot_eo.ts \
+    i18n/tuxboot_fi.ts \
+    i18n/tuxboot_fo.ts \
+    i18n/tuxboot_gl.ts \
+    i18n/tuxboot_ru.ts \
+    i18n/tuxboot_ro.ts \
+    i18n/tuxboot_tr.ts \
+    i18n/tuxboot_de.ts \
+    i18n/tuxboot_he.ts \
+    i18n/tuxboot_hu.ts \
+    i18n/tuxboot_id.ts \
+    i18n/tuxboot_it.ts \
+    i18n/tuxboot_lt.ts \
+    i18n/tuxboot_lv.ts \
+    i18n/tuxboot_zh_CN.ts \
+    i18n/tuxboot_zh_TW.ts \
+    i18n/tuxboot_fr.ts \
+    i18n/tuxboot_ja.ts \
+    i18n/tuxboot_vi.ts \
+    i18n/tuxboot_uk.ts \
+    i18n/tuxboot_be.ts \
+    i18n/tuxboot_pt.ts \
+    i18n/tuxboot_ms.ts \
+    i18n/tuxboot_ml.ts \
+    i18n/tuxboot_nan.ts \
+    i18n/tuxboot_nb.ts \
+    i18n/tuxboot_nl.ts \
+    i18n/tuxboot_ca.ts \
+    i18n/tuxboot_sk.ts \
+    i18n/tuxboot_sl.ts \
+    i18n/tuxboot_sv.ts \
+    i18n/tuxboot_pl.ts
+RESOURCES += tuxboot.qrc
 VERSION = _b1
