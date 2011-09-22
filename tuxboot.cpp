@@ -211,13 +211,11 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	if (diskimagetypeselect->findText(tr("ISO")) != -1)
 		diskimagetypeselect->removeItem(diskimagetypeselect->findText(tr("ISO")));
 	#endif
-	#include "distrovercust.cpp"
 	#ifdef STDtuxboot
 	optionslayer->setEnabled(true);
 	optionslayer->show();
 	#include "distrover.cpp"
 	#endif
-	#include "customdistselect.cpp"
 	#ifdef Q_OS_UNIX
 	if (QFile::exists("/sbin/fdisk"))
 		fdiskcommand = "/sbin/fdisk";
@@ -3365,7 +3363,6 @@ void tuxboot::runinst()
 		}
 		QString cpuarch;
 		QString relname = nameVersion.toLower();
-		#include "customdistrolst.cpp"
 		if (QFile::exists(QString("%1sevnz.exe").arg(ubntmpf)))
 		{
 			rmFile(QString("%1sevnz.exe").arg(ubntmpf));

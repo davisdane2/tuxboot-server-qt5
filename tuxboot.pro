@@ -8,8 +8,7 @@ FORMS += tuxboot.ui
 SOURCES += main.cpp \
     tuxboot.cpp \
     distrolst.cpp \
-    distrover.cpp \
-    distrovercust.cpp
+    distrover.cpp
 QT += core \
     gui \
     network
