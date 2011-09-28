@@ -3018,12 +3018,12 @@ void tuxboot::installsvzip()
 	{
 		rmFile(QString("%1\\7z.dll").arg(ubntmpf));
 	}
-	instIndvfl("sevnz.dll", QString("%1\\7z.dll").arg(ubntmpf));
+	instIndvfl("embedfiles/sevnz.dll", QString("%1\\7z.dll").arg(ubntmpf));
 	if (QFile::exists(QString("%1sevnz.exe").arg(ubntmpf)))
 	{
 		rmFile(QString("%1sevnz.exe").arg(ubntmpf));
 	}
-	instIndvfl("sevnz.exe", QString("%1sevnz.exe").arg(ubntmpf));
+	instIndvfl("embedfiles/sevnz.exe", QString("%1sevnz.exe").arg(ubntmpf));
 	sevzcommand = QString("%1sevnz.exe").arg(ubntmpf);
 }
 
@@ -3097,7 +3097,7 @@ void tuxboot::vistabcdEdit()
 	bool warch64 = false;
 	if (!QProcess::systemEnvironment().filter("ProgramW6432").isEmpty())
 		warch64 = true;
-	instIndvfl("emtxfile.exe", QString("%1emtxfile.exe").arg(targetPath));
+	instIndvfl("embedfiles/emtxfile.exe", QString("%1emtxfile.exe").arg(targetPath));
 	QFile vbcdEditF1(QString("%1vbcdedit.bat").arg(targetPath));
 	vbcdEditF1.open(QIODevice::ReadWrite | QIODevice::Text);
 	QTextStream vbcdEditS1(&vbcdEditF1);

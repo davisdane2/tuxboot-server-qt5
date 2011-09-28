@@ -9,5 +9,7 @@
 	<file>embedfiles/cygiconv-2.dll</file>
 	<file>embedfiles/cygintl-8.dll</file>
 	<file>embedfiles/cygwin1.dll</file>
+	<file>embedfiles/sevnz.dll</file>
+	<file>embedfiles/sevnz.exe</file>
     </qresource>
 </RCC>
