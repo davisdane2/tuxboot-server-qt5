@@ -68,6 +68,14 @@ tuxboot::tr("<img src=\":/drbl.png\"/><br/>"
 	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/drbl/files/drbl_live_testing\">DRBL Live Testing at SourceForge</a>") <<
 "current"));
 
+distroselect->addItem("Cloudboot", (QStringList() << "current" <<
+tuxboot::tr("<img src=\":/cloudboot.png\"/><br/>"
+"<b>Homepage:</b> <a href=\"http://cloudboot.org/\">http://cloudboot.org/</a><br/>"
+	"<b>Description:</b> <br/>"
+	"<b>Install Notes:</b> Cloudboot is booted and run in live mode; no installation is required to use it.<br/>"
+	"<b>Download Path:</b> <a href=\"http://sourceforge.net/projects/drbl/files/cloudboot_img\">Cloudboot iso at SourceForge</a>")<<
+"current"));
+
 distroselect->addItem("Tux2Live", (QStringList() << "custom" <<
 tuxboot::tr("<img src=\":/tux2live.png\"/><br/>"
 "<b>Homepage:</b> <a href=\"http://tux2live.org/\">http://tux2live.org/</a><br/>"

@@ -45,6 +45,14 @@ if (nameDistro.startsWith("drbl_live"))
 	extractiso(isotmpf, targetPath);
 }
 
+
+if (nameDistro.startsWith("cloudboot"))
+{
+	downloadfile(QString("http://prdownloads.sourceforge.net/cloudboot/cloudboot_%1.iso").arg(relname), isotmpf);
+	//checkisofile(QString("http://free.nchc.org.tw/drbl-live/stable/MD5SUMS"), isotmpf, QString("drbl-live-xfce-%1.iso").arg(relname));
+	extractiso(isotmpf, targetPath);
+}
+
 if (nameDistro == "Tux2Live")
 {
     radioFloppy->setChecked(true);

@@ -616,6 +616,11 @@ QStringList tuxboot::update_info(){
 	token = "..-";
 	pattern = "";
 	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
+    }else if (nameDistro == "Cloudboot"){
+	fileurl = QString("http://cloudboot.nchc.org.tw/cloudboot/cloudboot_img/");
+	token = ".-";
+	pattern = "";
+	regexp = ">cloudboot_(.*).iso</a>";
 /*    }else{
 	fileurl = "";
 	token = "";
