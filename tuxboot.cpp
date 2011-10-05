@@ -618,7 +618,7 @@ QStringList tuxboot::update_info(){
 	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
     }else if (nameDistro == "Cloudboot"){
 	fileurl = QString("http://cloudboot.nchc.org.tw/cloudboot/cloudboot_img/");
-	token = ".-";
+	token = ".";
 	pattern = "";
 	regexp = ">cloudboot_(.*).iso</a>";
 /*    }else{
@@ -2428,7 +2428,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 
 void tuxboot::downloadfile(QString fileurl, QString targetfile)
 {
-	printf("%s\n", qPrintable(fileurl));
+	//printf("%s\n", qPrintable(fileurl));
 	if (fileurl.isEmpty())
 		return;
 	if (QFile::exists(targetfile))

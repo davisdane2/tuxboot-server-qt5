@@ -46,7 +46,7 @@ if (nameDistro.startsWith("drbl_live"))
 }
 
 
-if (nameDistro.startsWith("cloudboot"))
+if (nameDistro.startsWith("Cloudboot"))
 {
 	downloadfile(QString("http://prdownloads.sourceforge.net/cloudboot/cloudboot_%1.iso").arg(relname), isotmpf);
 	//checkisofile(QString("http://free.nchc.org.tw/drbl-live/stable/MD5SUMS"), isotmpf, QString("drbl-live-xfce-%1.iso").arg(relname));
