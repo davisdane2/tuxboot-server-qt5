@@ -7,10 +7,11 @@ This program is free software: you can redistribute it and/or modify it under th
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License at <http://www.gnu.org/licenses/> for more details.
 */
 
-#ifdef STDtuxboot
 
+#ifdef CLONEZILLA
 if (nameDistro.startsWith("clonezilla_live"))
 {
+	printf("download clonezilla??\n");
 	downloadfile(QString("http://prdownloads.sourceforge.net/clonezilla/clonezilla-live-%1.iso").arg(relname), isotmpf);
 	if (nameDistro == "clonezilla_live_stable")
 	    checkisofile(QString("http://free.nchc.org.tw/clonezilla-live/stable/MD5SUMS"), isotmpf, QString("clonezilla-live-%1.iso").arg(relname));

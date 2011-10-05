@@ -523,38 +523,38 @@ Reboot now?</source>
     <name>tuxboot</name>
     <message>
         <location filename="../tuxboot.cpp" line="187"/>
+        <location filename="../tuxboot.cpp" line="263"/>
         <location filename="../tuxboot.cpp" line="264"/>
-        <location filename="../tuxboot.cpp" line="265"/>
-        <location filename="../tuxboot.cpp" line="309"/>
-        <location filename="../tuxboot.cpp" line="403"/>
-        <location filename="../tuxboot.cpp" line="495"/>
-        <location filename="../tuxboot.cpp" line="3231"/>
-        <location filename="../tuxboot.cpp" line="3259"/>
-        <location filename="../tuxboot.cpp" line="3394"/>
-        <location filename="../tuxboot.cpp" line="3885"/>
+        <location filename="../tuxboot.cpp" line="308"/>
+        <location filename="../tuxboot.cpp" line="402"/>
+        <location filename="../tuxboot.cpp" line="494"/>
+        <location filename="../tuxboot.cpp" line="3237"/>
+        <location filename="../tuxboot.cpp" line="3265"/>
+        <location filename="../tuxboot.cpp" line="3402"/>
+        <location filename="../tuxboot.cpp" line="3893"/>
         <source>Hard Disk</source>
         <translation>Disco duro</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="188"/>
-        <location filename="../tuxboot.cpp" line="245"/>
+        <location filename="../tuxboot.cpp" line="243"/>
+        <location filename="../tuxboot.cpp" line="260"/>
         <location filename="../tuxboot.cpp" line="261"/>
-        <location filename="../tuxboot.cpp" line="262"/>
-        <location filename="../tuxboot.cpp" line="311"/>
-        <location filename="../tuxboot.cpp" line="407"/>
-        <location filename="../tuxboot.cpp" line="499"/>
-        <location filename="../tuxboot.cpp" line="786"/>
-        <location filename="../tuxboot.cpp" line="802"/>
-        <location filename="../tuxboot.cpp" line="1025"/>
-        <location filename="../tuxboot.cpp" line="1556"/>
-        <location filename="../tuxboot.cpp" line="1614"/>
-        <location filename="../tuxboot.cpp" line="1627"/>
+        <location filename="../tuxboot.cpp" line="310"/>
+        <location filename="../tuxboot.cpp" line="406"/>
+        <location filename="../tuxboot.cpp" line="498"/>
+        <location filename="../tuxboot.cpp" line="785"/>
+        <location filename="../tuxboot.cpp" line="801"/>
+        <location filename="../tuxboot.cpp" line="1024"/>
+        <location filename="../tuxboot.cpp" line="1555"/>
+        <location filename="../tuxboot.cpp" line="1613"/>
+        <location filename="../tuxboot.cpp" line="1626"/>
         <location filename="../tuxboot.cpp" line="2459"/>
         <location filename="../tuxboot.cpp" line="2501"/>
-        <location filename="../tuxboot.cpp" line="3231"/>
-        <location filename="../tuxboot.cpp" line="3259"/>
-        <location filename="../tuxboot.cpp" line="3399"/>
-        <location filename="../tuxboot.cpp" line="3885"/>
+        <location filename="../tuxboot.cpp" line="3237"/>
+        <location filename="../tuxboot.cpp" line="3265"/>
+        <location filename="../tuxboot.cpp" line="3407"/>
+        <location filename="../tuxboot.cpp" line="3893"/>
         <source>USB Drive</source>
         <translation>Unidad USB</translation>
     </message>
@@ -562,18 +562,18 @@ Reboot now?</source>
         <location filename="../tuxboot.cpp" line="189"/>
         <location filename="../tuxboot.cpp" line="211"/>
         <location filename="../tuxboot.cpp" line="212"/>
-        <location filename="../tuxboot.cpp" line="298"/>
-        <location filename="../tuxboot.cpp" line="524"/>
-        <location filename="../tuxboot.cpp" line="526"/>
-        <location filename="../tuxboot.cpp" line="3307"/>
+        <location filename="../tuxboot.cpp" line="297"/>
+        <location filename="../tuxboot.cpp" line="523"/>
+        <location filename="../tuxboot.cpp" line="525"/>
+        <location filename="../tuxboot.cpp" line="3313"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="190"/>
-        <location filename="../tuxboot.cpp" line="531"/>
-        <location filename="../tuxboot.cpp" line="533"/>
-        <location filename="../tuxboot.cpp" line="3307"/>
+        <location filename="../tuxboot.cpp" line="530"/>
+        <location filename="../tuxboot.cpp" line="532"/>
+        <location filename="../tuxboot.cpp" line="3313"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -583,36 +583,36 @@ Reboot now?</source>
         <location filename="../tuxboot.cpp" line="204"/>
         <location filename="../tuxboot.cpp" line="207"/>
         <location filename="../tuxboot.cpp" line="208"/>
-        <location filename="../tuxboot.cpp" line="303"/>
+        <location filename="../tuxboot.cpp" line="302"/>
+        <location filename="../tuxboot.cpp" line="537"/>
         <location filename="../tuxboot.cpp" line="538"/>
-        <location filename="../tuxboot.cpp" line="539"/>
-        <location filename="../tuxboot.cpp" line="3299"/>
+        <location filename="../tuxboot.cpp" line="3305"/>
         <source>Floppy</source>
         <translation>Disquete</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="223"/>
-        <location filename="../tuxboot.cpp" line="227"/>
-        <location filename="../tuxboot.cpp" line="231"/>
-        <location filename="../tuxboot.cpp" line="235"/>
-        <location filename="../tuxboot.cpp" line="241"/>
-        <location filename="../tuxboot.cpp" line="253"/>
-        <location filename="../tuxboot.cpp" line="254"/>
+        <location filename="../tuxboot.cpp" line="221"/>
+        <location filename="../tuxboot.cpp" line="225"/>
+        <location filename="../tuxboot.cpp" line="229"/>
+        <location filename="../tuxboot.cpp" line="233"/>
+        <location filename="../tuxboot.cpp" line="239"/>
+        <location filename="../tuxboot.cpp" line="251"/>
+        <location filename="../tuxboot.cpp" line="252"/>
         <source>either</source>
         <translation>cualquiera</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="520"/>
+        <location filename="../tuxboot.cpp" line="519"/>
         <source>Open Disk Image File</source>
         <translation>Abrir el archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="520"/>
+        <location filename="../tuxboot.cpp" line="519"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1635"/>
+        <location filename="../tuxboot.cpp" line="1634"/>
         <source>All Files (*)</source>
         <translation>Todos los Archivos</translation>
     </message>
@@ -629,42 +629,42 @@ Reboot now?</source>
         <translation type="obsolete">Abrir el archivo de configuración del cargador de arranque</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="790"/>
+        <location filename="../tuxboot.cpp" line="789"/>
         <source>Insert a USB flash drive</source>
         <translation>Inserte una unidad flash USB</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="791"/>
+        <location filename="../tuxboot.cpp" line="790"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>No se encontró ninguna unidad USB. Si ha insertado ya una unidad USB, pruebe a formatearlo como FAT32.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="806"/>
+        <location filename="../tuxboot.cpp" line="805"/>
         <source>%1 not mounted</source>
         <translation>%1 no está montado</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="807"/>
+        <location filename="../tuxboot.cpp" line="806"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Primero debe montar la unidad USB %1 en un punto de montaje. Muchas distribuciones harán esto automáticamente cuando quite y vuelva a insertar la unidad USB.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="822"/>
+        <location filename="../tuxboot.cpp" line="821"/>
         <source>Select a distro</source>
         <translation>Seleccione una distribución</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="823"/>
+        <location filename="../tuxboot.cpp" line="822"/>
         <source>You must select a distribution to load.</source>
         <translation>Debe seleccionar una distribución para cargar.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="837"/>
+        <location filename="../tuxboot.cpp" line="836"/>
         <source>Select a disk image file</source>
         <translation>Seleccione un archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="838"/>
+        <location filename="../tuxboot.cpp" line="837"/>
         <source>You must select a disk image file to load.</source>
         <translation>Debe seleccionar un archivo de imagen de disco para cargar.</translation>
     </message>
@@ -677,12 +677,12 @@ Reboot now?</source>
         <translation type="obsolete">Debe seleccionar un núcleo o un archivo initrd para cargar.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="852"/>
+        <location filename="../tuxboot.cpp" line="851"/>
         <source>Diskimage file not found</source>
         <translation>Non se encuentra el archivo de imagen de disco</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="853"/>
+        <location filename="../tuxboot.cpp" line="852"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>El archivo de imagen de disco %1 no existe.</translation>
     </message>
@@ -703,74 +703,74 @@ Reboot now?</source>
         <translation type="obsolete">El archivo initrd %1 no existe.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="867"/>
+        <location filename="../tuxboot.cpp" line="866"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="971"/>
+        <location filename="../tuxboot.cpp" line="970"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 ya existe, ¿sobreescribirlo?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="972"/>
+        <location filename="../tuxboot.cpp" line="971"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>El archivo %1 ya existe. Prulse «Si a todo» para sobreescribirlo y que no sea solicitado de nuevo, «Si» para sobreescribir los archivos de forma individual, y «No» para conservar la versión existente. En caso de duda, pulse «Si a todo».</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="998"/>
+        <location filename="../tuxboot.cpp" line="997"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 no dispone de espacio, ¿cancelar la instalación?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="999"/>
+        <location filename="../tuxboot.cpp" line="998"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>El directorio %1 no dispone de espacio. Pulse «Sí» para interrumpir la instalación, «No» para ignorar este error y tratar de continuar la instalación, y «No a todos» para hacer caso omiso de todos los mensajes de error sobre el espacio disponible.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1093"/>
+        <location filename="../tuxboot.cpp" line="1092"/>
         <source>Locating kernel file in %1</source>
         <translation>Ubicando archivo del kernel en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1134"/>
+        <location filename="../tuxboot.cpp" line="1133"/>
         <source>Copying kernel file from %1</source>
         <translation>Copiando el archivo del kernel desde %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1140"/>
+        <location filename="../tuxboot.cpp" line="1139"/>
         <source>Locating initrd file in %1</source>
         <translation>Ubicando archivo initrd en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1181"/>
+        <location filename="../tuxboot.cpp" line="1180"/>
         <source>Copying initrd file from %1</source>
         <translation>Copiando archivo initrd desde %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1187"/>
-        <location filename="../tuxboot.cpp" line="1247"/>
+        <location filename="../tuxboot.cpp" line="1186"/>
+        <location filename="../tuxboot.cpp" line="1246"/>
         <source>Extracting bootloader configuration</source>
         <translation>Extrayendo configuración del cargador de inicio (bootloader)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1462"/>
-        <location filename="../tuxboot.cpp" line="1488"/>
+        <location filename="../tuxboot.cpp" line="1461"/>
+        <location filename="../tuxboot.cpp" line="1487"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Extrayendo iso comprimida:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1635"/>
+        <location filename="../tuxboot.cpp" line="1634"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1735"/>
+        <location filename="../tuxboot.cpp" line="1734"/>
         <source>Copying file, please wait...</source>
         <translation>Copiando archivo, por favor, espere...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1738"/>
+        <location filename="../tuxboot.cpp" line="1737"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; 0 bytes</translation>
     </message>
@@ -790,52 +790,52 @@ Reboot now?</source>
         <translation>&lt;b&gt;Copiado:&lt;/b&gt; %1 de %2</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3707"/>
+        <location filename="../tuxboot.cpp" line="3715"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3710"/>
+        <location filename="../tuxboot.cpp" line="3718"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1776"/>
+        <location filename="../tuxboot.cpp" line="1775"/>
         <source>Extracting files, please wait...</source>
         <translation>Extrayendo archivos, por favor espere...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1777"/>
+        <location filename="../tuxboot.cpp" line="1776"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archivo:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1778"/>
+        <location filename="../tuxboot.cpp" line="1777"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1779"/>
+        <location filename="../tuxboot.cpp" line="1778"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1780"/>
+        <location filename="../tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Extraídos:&lt;/b&gt; 0 de %1 archivos</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1783"/>
+        <location filename="../tuxboot.cpp" line="1782"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1784"/>
+        <location filename="../tuxboot.cpp" line="1783"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1785"/>
+        <location filename="../tuxboot.cpp" line="1784"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Extraídos:&lt;/b&gt; %1 de %2 archivos</translation>
     </message>
@@ -845,19 +845,19 @@ Reboot now?</source>
         <translation>Descargando archivos, por favor espere...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1736"/>
+        <location filename="../tuxboot.cpp" line="1735"/>
         <location filename="../tuxboot.cpp" line="2444"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Origen:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="868"/>
+        <location filename="../tuxboot.cpp" line="867"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1737"/>
+        <location filename="../tuxboot.cpp" line="1736"/>
         <location filename="../tuxboot.cpp" line="2445"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Destino:&lt;/b&gt; %1</translation>
@@ -896,27 +896,27 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
 Instala el paquete «%3» o el equivalente en tu distribución.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3206"/>
+        <location filename="../tuxboot.cpp" line="3212"/>
         <source>(Current)</source>
         <translation>(Actual)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3207"/>
+        <location filename="../tuxboot.cpp" line="3213"/>
         <source>(Done)</source>
         <translation>(Hecho)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3474"/>
+        <location filename="../tuxboot.cpp" line="3482"/>
         <source>Configuring grub2 on %1</source>
         <translation>Configurando grub2 en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3486"/>
+        <location filename="../tuxboot.cpp" line="3494"/>
         <source>Configuring grldr on %1</source>
         <translation>Configurando grldr en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3514"/>
+        <location filename="../tuxboot.cpp" line="3522"/>
         <source>Configuring grub on %1</source>
         <translation>Configurando grub en %1</translation>
     </message>
@@ -925,18 +925,18 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Instalando syslinux en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3744"/>
+        <location filename="../tuxboot.cpp" line="3752"/>
         <source>Installing extlinux to %1</source>
         <translation>Instalando extlinux en %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3754"/>
+        <location filename="../tuxboot.cpp" line="3762"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3868"/>
+        <location filename="../tuxboot.cpp" line="3876"/>
         <source>Syncing filesystems</source>
         <translation>Sincronizando el sistema de archivos</translation>
     </message>
@@ -945,7 +945,7 @@ Instala el paquete «%3» o el equivalente en tu distribución.</translation>
         <translation type="obsolete">Después de reiniciar, seleccione el </translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3887"/>
+        <location filename="../tuxboot.cpp" line="3895"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Después de reiniciar, seleccionar la opción de arranque por USB en el menú de arranque de la BIOS.%1
@@ -994,7 +994,7 @@ Reboot now?</source>
 *IMPORTANTE* Después de reiniciar, ignore cualquier mensaje de error y elija nuevamente si se le solicita un CD, dirijase al menú principal, seleccione la opción &quot;Iniciar la instalación&quot; elija &quot;Red&quot; como origen, cambie a &quot;HTTP&quot; como protocolo, ingrese «download.opensuse.org» cuando se le solicite un servidor, y escriba «/distribution/%1/repo/oss» cuando se le pregunte por la carpeta.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="818"/>
+        <location filename="../tuxboot.cpp" line="817"/>
         <source>== Select Distribution ==</source>
         <translation>== Seleccionar la Distribucion ==</translation>
     </message>
@@ -1454,8 +1454,27 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../main.cpp" line="156"/>
+        <source>Tuxboot has been uninstalled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="335"/>
+        <source>Tuxboot must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="364"/>
+        <source>Tuxboot Uninstaller</source>
+        <translation type="unfinished">Tuxboot Desinstalador</translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="365"/>
+        <source>Tuxboot is currently installed. Remove the existing version?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>%1 has been uninstalled.</source>
-        <translation>%1 se desintaló correctamente.</translation>
+        <translation type="obsolete">%1 se desintaló correctamente.</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="333"/>
@@ -1463,19 +1482,16 @@ p, li { white-space: pre-wrap; }
         <translation>Se debe ejecutar como administrador</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="335"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
-        <translation>%2 se debe ejecutar como administrador. Ciérrelo, y vuelva a ejecutarlo usando:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;o:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
+        <translation type="obsolete">%2 se debe ejecutar como administrador. Ciérrelo, y vuelva a ejecutarlo usando:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;o:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="364"/>
         <source>%1 Uninstaller</source>
-        <translation>Desinstalar %1</translation>
+        <translation type="obsolete">Desinstalar %1</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="365"/>
         <source>%1 is currently installed. Remove the existing version?</source>
-        <translation>Actualmente está instalado %1. ¿Eliminar la versión existente?</translation>
+        <translation type="obsolete">Actualmente está instalado %1. ¿Eliminar la versión existente?</translation>
     </message>
 </context>
 </TS>

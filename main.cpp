@@ -153,7 +153,7 @@ void ubnUninst()
 	QMessageBox finmsgb;
 	finmsgb.setIcon(QMessageBox::Information);
 	finmsgb.setWindowTitle(uninstaller::tr("Uninstallation Complete"));
-	finmsgb.setText(uninstaller::tr("%1 has been uninstalled.").arg(tuxbootB));
+	finmsgb.setText(uninstaller::tr("Tuxboot has been uninstalled."));
  	finmsgb.setStandardButtons(QMessageBox::Ok);
  	switch (finmsgb.exec())
  	{
@@ -332,7 +332,7 @@ int main(int argc, char **argv)
 			rootmsgb.setIcon(QMessageBox::Warning);
 			rootmsgb.setWindowTitle(uninstaller::tr("Must run as root"));
 			rootmsgb.setTextFormat(Qt::RichText);
-			rootmsgb.setText(uninstaller::tr("%2 must be run as root. Close it, and re-run using either:<br/><b>sudo %1</b><br/>or:<br/><b>su -c '%1'</b>").arg(app.applicationFilePath()).arg(tuxbootB));
+			rootmsgb.setText(uninstaller::tr("Tuxboot must be run as root. Close it, and re-run using either:<br/><b>sudo %1</b><br/>or:<br/><b>su -c '%1'</b>").arg(app.applicationFilePath()));
 			rootmsgb.setStandardButtons(QMessageBox::Ok);
 			switch (rootmsgb.exec())
 			{
@@ -345,12 +345,12 @@ int main(int argc, char **argv)
 	}
 	#endif
 	#ifdef Q_OS_WIN32
-		QString Compatkey = QString("%1").arg(QDir::toNativeSeparators(app.arguments().at(0)));
+		QString Compatkey = QDir::toNativeSeparators(QString("%1").arg(app.arguments().at(0)));
 		QSettings CompatFlags("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Layers", QSettings::NativeFormat);
-		CompatFlags.setValue(QDir::toNativeSeparators(Compatkey), "VISTARTM");
+		CompatFlags.setValue(Compatkey, "VISTARTM");
 		CompatFlags.sync();
 		QSettings CompatAssist("HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Persisted", QSettings::NativeFormat);
-		CompatAssist.setValue(Compatkey, "0");
+		CompatAssist.setValue(Compatkey, 1);
 		CompatAssist.sync();
 	QSettings chkinst("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Tuxboot", QSettings::NativeFormat);
 	#endif
@@ -361,8 +361,8 @@ int main(int argc, char **argv)
 	{
 		QMessageBox uninstmsgb;
 		uninstmsgb.setIcon(QMessageBox::Information);
-		uninstmsgb.setWindowTitle(uninstaller::tr("%1 Uninstaller").arg(tuxbootB));
-		uninstmsgb.setText(uninstaller::tr("%1 is currently installed. Remove the existing version?").arg(tuxbootB));
+		uninstmsgb.setWindowTitle(uninstaller::tr("Tuxboot Uninstaller"));
+		uninstmsgb.setText(uninstaller::tr("Tuxboot is currently installed. Remove the existing version?"));
  		uninstmsgb.setStandardButtons(QMessageBox::Ok | QMessageBox::Cancel);
  		switch (uninstmsgb.exec())
  		{

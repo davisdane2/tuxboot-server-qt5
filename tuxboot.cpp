@@ -211,11 +211,9 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	if (diskimagetypeselect->findText(tr("ISO")) != -1)
 		diskimagetypeselect->removeItem(diskimagetypeselect->findText(tr("ISO")));
 	#endif
-	#ifdef STDtuxboot
 	optionslayer->setEnabled(true);
 	optionslayer->show();
 	#include "distrover.cpp"
-	#endif
 	#ifdef Q_OS_UNIX
 	if (QFile::exists("/sbin/fdisk"))
 		fdiskcommand = "/sbin/fdisk";
@@ -257,6 +255,7 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	#ifdef Q_OS_WIN32
 	ubntmpf = QDir::toNativeSeparators(QString("%1/").arg(QDir::tempPath()));
 	installmd5sum();
+	installsvzip();
 	#endif
 	if (typeselect->findText(tr("USB Drive")) != -1)
 		typeselect->setCurrentIndex(typeselect->findText(tr("USB Drive")));
@@ -2424,6 +2423,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 
 void tuxboot::downloadfile(QString fileurl, QString targetfile)
 {
+	printf("%s\n", qPrintable(fileurl));
 	if (fileurl.isEmpty())
 		return;
 	if (QFile::exists(targetfile))
@@ -3018,12 +3018,12 @@ void tuxboot::installsvzip()
 	{
 		rmFile(QString("%1\\7z.dll").arg(ubntmpf));
 	}
-	instIndvfl("embedfiles/sevnz.dll", QString("%1\\7z.dll").arg(ubntmpf));
+	instIndvfl("sevnz.dll", QString("%1\\7z.dll").arg(ubntmpf));
 	if (QFile::exists(QString("%1sevnz.exe").arg(ubntmpf)))
 	{
 		rmFile(QString("%1sevnz.exe").arg(ubntmpf));
 	}
-	instIndvfl("embedfiles/sevnz.exe", QString("%1sevnz.exe").arg(ubntmpf));
+	instIndvfl("sevnz.exe", QString("%1sevnz.exe").arg(ubntmpf));
 	sevzcommand = QString("%1sevnz.exe").arg(ubntmpf);
 }
 
@@ -3041,7 +3041,7 @@ void tuxboot::configsysEdit()
 	QString configsysText = QString("[menu]\n"
 	"menucolor=15,0\n"
 	"menuitem=windows,Windows\n"
-	"menuitem=grub,"tuxbootB"\n"
+	"menuitem=grub,tuxboot\n"
 	"menudefault=windows,30\n"
 	"[grub]\n"
 	"device=ubnldr.exe\n"
@@ -3083,7 +3083,7 @@ void tuxboot::bootiniEdit()
 		}
 	}
 	QString bootiniCurText = bootiniCurTextL.join("\n");
-	QString bootiniText = QString("%1\n%2=\""tuxbootB"\"").arg(bootiniCurText).arg(QDir::toNativeSeparators(QString("%1ubnldr.mbr").arg(targetDrive)));
+	QString bootiniText = QString("%1\n%2=\"tuxboot\"").arg(bootiniCurText).arg(QDir::toNativeSeparators(QString("%1ubnldr.mbr").arg(targetDrive)));
 	bootnwOut << bootiniText << endl;
 	if (!QFile::copy(QString("%1bootnw.txt").arg(targetPath), QDir::toNativeSeparators(QString("%1boot.ini").arg(targetDrive))))
 	{
@@ -3097,11 +3097,11 @@ void tuxboot::vistabcdEdit()
 	bool warch64 = false;
 	if (!QProcess::systemEnvironment().filter("ProgramW6432").isEmpty())
 		warch64 = true;
-	instIndvfl("embedfiles/emtxfile.exe", QString("%1emtxfile.exe").arg(targetPath));
+	instIndvfl("emtxfile.exe", QString("%1emtxfile.exe").arg(targetPath));
 	QFile vbcdEditF1(QString("%1vbcdedit.bat").arg(targetPath));
 	vbcdEditF1.open(QIODevice::ReadWrite | QIODevice::Text);
 	QTextStream vbcdEditS1(&vbcdEditF1);
-	vbcdEditS1 << QString("bcdedit /create /d \""tuxbootB"\" /application bootsector > %1tmpbcdid").arg(targetPath) << endl;
+	vbcdEditS1 << QString("bcdedit /create /d \"tuxboot\" /application bootsector > %1tmpbcdid").arg(targetPath) << endl;
 	vbcdEditF1.close();
 	if (!warch64)
 		callexternapp(QString("%1vbcdedit.bat").arg(targetPath), "");
@@ -3166,6 +3166,12 @@ void tuxboot::instIndvfl(QString srcfName, QString dstfName)
 	QFile dstF(dstfName);
 	dstF.open(QIODevice::WriteOnly);
 	QFile srcF(QString(":/%1").arg(srcfName));
+	//QFileInfo srcFinfo = QFileInfo(srcF);
+	//if (srcFinfo.isFile() == true ) {
+	//    
+	//} else {
+	//    exit(0);
+	//}
 	#ifdef CLONEZILLA
 	#ifdef Q_OS_WIN32 
 	if (srcfName == "specSyslinux")
@@ -3363,6 +3369,8 @@ void tuxboot::runinst()
 		}
 		QString cpuarch;
 		QString relname = nameVersion.toLower();
+		#include "distrolst.cpp"
+
 		if (QFile::exists(QString("%1sevnz.exe").arg(ubntmpf)))
 		{
 			rmFile(QString("%1sevnz.exe").arg(ubntmpf));
@@ -3437,7 +3445,7 @@ void tuxboot::writegrub2cfg()
 	QString menulstxt = QString(
 	"%9\n\n"
 #ifndef NODEFAULTBOOT
-	"\nmenuentry \""tuxbootB"\" {\n"
+	"\nmenuentry \"tuxboot\" {\n"
 	"\tset root=%8\n"
 	"\t%1 %2 %3 %4\n"
 	"\t%5 %6 %7\n"
@@ -3558,7 +3566,7 @@ void tuxboot::runinsthdd()
 	"timeout 10\n"
 	#endif
 #ifndef NODEFAULTBOOT
-	"\ntitle "tuxbootB"\n"
+	"\ntitle tuxboot\n"
 	#ifdef Q_OS_WIN32
 	"find --set-root %3\n"
 	#endif
@@ -3878,7 +3886,7 @@ void tuxboot::fininstall()
 	/*
 	if (installType == tr("Hard Disk"))
 	{
-		rebootmsgtext->setText(tr("After rebooting, select the "tuxbootB" menu entry to boot.%1\nReboot now?").arg(postinstmsg));
+		rebootmsgtext->setText(tr("After rebooting, select the "tuxboot" menu entry to boot.%1\nReboot now?").arg(postinstmsg));
 	}
 	if (installType == tr("USB Drive"))
 	*/

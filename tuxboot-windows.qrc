@@ -1,15 +1,15 @@
 <RCC>
     <qresource prefix="/" >
-        <file>embedfiles/emtxfile.exe</file>
-        <file>embedfiles/syslinux.exe</file>
-        <file>embedfiles/ubnldr</file>
-        <file>embedfiles/ubnldr.exe</file>
-        <file>embedfiles/ubnldr.mbr</file>
-        <file>embedfiles/md5sum.exe</file>
-	<file>embedfiles/cygiconv-2.dll</file>
-	<file>embedfiles/cygintl-8.dll</file>
-	<file>embedfiles/cygwin1.dll</file>
-	<file>embedfiles/sevnz.dll</file>
-	<file>embedfiles/sevnz.exe</file>
+        <file alias="emtxfile.exe">embedfiles/emtxfile.exe</file>
+        <file alias="syslinux.exe">embedfiles/syslinux.exe</file>
+        <file alias="ubnldr">embedfiles/ubnldr</file>
+        <file alias="ubnldr.exe">embedfiles/ubnldr.exe</file>
+        <file alias="ubnldr.mbr">embedfiles/ubnldr.mbr</file>
+        <file alias="md5sum.exe">embedfiles/md5sum.exe</file>
+	<file alias="cygiconv-2.dll">embedfiles/cygiconv-2.dll</file>
+	<file alias="cygintl-8.dll">embedfiles/cygintl-8.dll</file>
+	<file alias="cygwin1.dll">embedfiles/cygwin1.dll</file>
+	<file alias="sevnz.dll">embedfiles/sevnz.dll</file>
+	<file alias="sevnz.exe">embedfiles/sevnz.exe</file>
     </qresource>
 </RCC>

@@ -30,82 +30,13 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #include <sys/vfs.h>
 #endif
 
-#ifdef AUTOSUPERGRUBDISK
-#define tuxbootB "Auto Super Grub Disk"
-#define NOEXTERN
-//#define NOISO
-#define HDDINSTALL
-#endif
-
-#ifdef EEEPCLOS
-#define tuxbootB "tuxboot-EeePCLinuxOS"
-#define NOMANUAL
-#define NOFLOPPY
+#ifndef tuxboot
+#define CLONEZILLA
 //#define USBINSTALL
-#endif
-
-#ifdef EEEUBUNTU
-#define tuxbootB "tuxboot-Ubuntu Eee"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef ELIVE
-#define tuxbootB "Elive USB Installer"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef GNEWSENSE
-#define tuxbootB "FUSBi"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef KIWILINUX
-#define tuxbootB "Kiwi pe USB"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef NIMBLEX
-#define tuxbootB "NimbleX Installer"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef SLITAZ
-#define tuxbootB "SliTaz Installer"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#endif
-
-#ifdef XPUD
-#define tuxbootB "xPUD USB Installer"
-#define NOMANUAL
-#define NOFLOPPY
-//#define USBINSTALL
-#define NOEXTRACTKERNEL
-#define NOEXTRACTINITRD
-#define NODEFAULTBOOT
-#define NODEFAULTKERNEL
-#define NOINITRD
 #endif
 
 #ifdef CLONEZILLA
 #define NODEFAULTBOOT
-#endif
-
-#ifndef tuxbootB
-#define tuxbootB "Tuxboot"
-#define STDtuxboot
-//#define USBINSTALL
 #endif
 
 class customver : public QObject

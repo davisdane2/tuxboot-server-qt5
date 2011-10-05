@@ -488,38 +488,38 @@ Reboot now?</source>
     <name>tuxboot</name>
     <message>
         <location filename="../tuxboot.cpp" line="187"/>
+        <location filename="../tuxboot.cpp" line="263"/>
         <location filename="../tuxboot.cpp" line="264"/>
-        <location filename="../tuxboot.cpp" line="265"/>
-        <location filename="../tuxboot.cpp" line="309"/>
-        <location filename="../tuxboot.cpp" line="403"/>
-        <location filename="../tuxboot.cpp" line="495"/>
-        <location filename="../tuxboot.cpp" line="3231"/>
-        <location filename="../tuxboot.cpp" line="3259"/>
-        <location filename="../tuxboot.cpp" line="3394"/>
-        <location filename="../tuxboot.cpp" line="3885"/>
+        <location filename="../tuxboot.cpp" line="308"/>
+        <location filename="../tuxboot.cpp" line="402"/>
+        <location filename="../tuxboot.cpp" line="494"/>
+        <location filename="../tuxboot.cpp" line="3237"/>
+        <location filename="../tuxboot.cpp" line="3265"/>
+        <location filename="../tuxboot.cpp" line="3402"/>
+        <location filename="../tuxboot.cpp" line="3893"/>
         <source>Hard Disk</source>
         <translation>Merevlemez</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="188"/>
-        <location filename="../tuxboot.cpp" line="245"/>
+        <location filename="../tuxboot.cpp" line="243"/>
+        <location filename="../tuxboot.cpp" line="260"/>
         <location filename="../tuxboot.cpp" line="261"/>
-        <location filename="../tuxboot.cpp" line="262"/>
-        <location filename="../tuxboot.cpp" line="311"/>
-        <location filename="../tuxboot.cpp" line="407"/>
-        <location filename="../tuxboot.cpp" line="499"/>
-        <location filename="../tuxboot.cpp" line="786"/>
-        <location filename="../tuxboot.cpp" line="802"/>
-        <location filename="../tuxboot.cpp" line="1025"/>
-        <location filename="../tuxboot.cpp" line="1556"/>
-        <location filename="../tuxboot.cpp" line="1614"/>
-        <location filename="../tuxboot.cpp" line="1627"/>
+        <location filename="../tuxboot.cpp" line="310"/>
+        <location filename="../tuxboot.cpp" line="406"/>
+        <location filename="../tuxboot.cpp" line="498"/>
+        <location filename="../tuxboot.cpp" line="785"/>
+        <location filename="../tuxboot.cpp" line="801"/>
+        <location filename="../tuxboot.cpp" line="1024"/>
+        <location filename="../tuxboot.cpp" line="1555"/>
+        <location filename="../tuxboot.cpp" line="1613"/>
+        <location filename="../tuxboot.cpp" line="1626"/>
         <location filename="../tuxboot.cpp" line="2459"/>
         <location filename="../tuxboot.cpp" line="2501"/>
-        <location filename="../tuxboot.cpp" line="3231"/>
-        <location filename="../tuxboot.cpp" line="3259"/>
-        <location filename="../tuxboot.cpp" line="3399"/>
-        <location filename="../tuxboot.cpp" line="3885"/>
+        <location filename="../tuxboot.cpp" line="3237"/>
+        <location filename="../tuxboot.cpp" line="3265"/>
+        <location filename="../tuxboot.cpp" line="3407"/>
+        <location filename="../tuxboot.cpp" line="3893"/>
         <source>USB Drive</source>
         <translation>USB meghajtó</translation>
     </message>
@@ -527,18 +527,18 @@ Reboot now?</source>
         <location filename="../tuxboot.cpp" line="189"/>
         <location filename="../tuxboot.cpp" line="211"/>
         <location filename="../tuxboot.cpp" line="212"/>
-        <location filename="../tuxboot.cpp" line="298"/>
-        <location filename="../tuxboot.cpp" line="524"/>
-        <location filename="../tuxboot.cpp" line="526"/>
-        <location filename="../tuxboot.cpp" line="3307"/>
+        <location filename="../tuxboot.cpp" line="297"/>
+        <location filename="../tuxboot.cpp" line="523"/>
+        <location filename="../tuxboot.cpp" line="525"/>
+        <location filename="../tuxboot.cpp" line="3313"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="190"/>
-        <location filename="../tuxboot.cpp" line="531"/>
-        <location filename="../tuxboot.cpp" line="533"/>
-        <location filename="../tuxboot.cpp" line="3307"/>
+        <location filename="../tuxboot.cpp" line="530"/>
+        <location filename="../tuxboot.cpp" line="532"/>
+        <location filename="../tuxboot.cpp" line="3313"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
@@ -548,36 +548,36 @@ Reboot now?</source>
         <location filename="../tuxboot.cpp" line="204"/>
         <location filename="../tuxboot.cpp" line="207"/>
         <location filename="../tuxboot.cpp" line="208"/>
-        <location filename="../tuxboot.cpp" line="303"/>
+        <location filename="../tuxboot.cpp" line="302"/>
+        <location filename="../tuxboot.cpp" line="537"/>
         <location filename="../tuxboot.cpp" line="538"/>
-        <location filename="../tuxboot.cpp" line="539"/>
-        <location filename="../tuxboot.cpp" line="3299"/>
+        <location filename="../tuxboot.cpp" line="3305"/>
         <source>Floppy</source>
         <translation>Floppy</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="223"/>
-        <location filename="../tuxboot.cpp" line="227"/>
-        <location filename="../tuxboot.cpp" line="231"/>
-        <location filename="../tuxboot.cpp" line="235"/>
-        <location filename="../tuxboot.cpp" line="241"/>
-        <location filename="../tuxboot.cpp" line="253"/>
-        <location filename="../tuxboot.cpp" line="254"/>
+        <location filename="../tuxboot.cpp" line="221"/>
+        <location filename="../tuxboot.cpp" line="225"/>
+        <location filename="../tuxboot.cpp" line="229"/>
+        <location filename="../tuxboot.cpp" line="233"/>
+        <location filename="../tuxboot.cpp" line="239"/>
+        <location filename="../tuxboot.cpp" line="251"/>
+        <location filename="../tuxboot.cpp" line="252"/>
         <source>either</source>
         <translation>akármelyik</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="520"/>
+        <location filename="../tuxboot.cpp" line="519"/>
         <source>Open Disk Image File</source>
         <translation>Lemezképfájl megnyitása</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="520"/>
+        <location filename="../tuxboot.cpp" line="519"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1635"/>
+        <location filename="../tuxboot.cpp" line="1634"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -594,42 +594,42 @@ Reboot now?</source>
         <translation type="obsolete">Rendszerbetöltő beállítófájljának megnyitása</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="790"/>
+        <location filename="../tuxboot.cpp" line="789"/>
         <source>Insert a USB flash drive</source>
         <translation>Csatlakoztasson egy USB-s flash meghajtót</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="791"/>
+        <location filename="../tuxboot.cpp" line="790"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Nem található USB-s flash meghajtó. Ha már csatlakoztatta, de mégsem látható, próbálja meg újraformázni FAT32 fájlrendszerre.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="806"/>
+        <location filename="../tuxboot.cpp" line="805"/>
         <source>%1 not mounted</source>
         <translation>A(z) %1 nincs felcsatolva</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="807"/>
+        <location filename="../tuxboot.cpp" line="806"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Először csatolja az USB-s meghajtót a(z) %1 csatolási ponthoz. A legtöbb disztribúció automatikusan elvégzi ezt az USB-s eszköz eltávolítása, majd újbóli csatlakoztatásakor.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="822"/>
+        <location filename="../tuxboot.cpp" line="821"/>
         <source>Select a distro</source>
         <translation>Válasszon egy disztribúciót</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="823"/>
+        <location filename="../tuxboot.cpp" line="822"/>
         <source>You must select a distribution to load.</source>
         <translation>Ki kell választania a betöltendő disztribúciót.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="837"/>
+        <location filename="../tuxboot.cpp" line="836"/>
         <source>Select a disk image file</source>
         <translation>Válasszon egy lemezképfájlt</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="838"/>
+        <location filename="../tuxboot.cpp" line="837"/>
         <source>You must select a disk image file to load.</source>
         <translation>Ki kell választania a betöltendő lemezképfájlt.</translation>
     </message>
@@ -642,12 +642,12 @@ Reboot now?</source>
         <translation type="obsolete">Ki kell választania a betöltendő kernel és/vagy initrd fájlt</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="852"/>
+        <location filename="../tuxboot.cpp" line="851"/>
         <source>Diskimage file not found</source>
         <translation>A lemezképfájl nem található</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="853"/>
+        <location filename="../tuxboot.cpp" line="852"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>A megadott %1 lemezképfájl nem létezik.</translation>
     </message>
@@ -668,74 +668,74 @@ Reboot now?</source>
         <translation type="obsolete">A megadott %1 initrd fájl nem létezik.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="867"/>
+        <location filename="../tuxboot.cpp" line="866"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="971"/>
+        <location filename="../tuxboot.cpp" line="970"/>
         <source>%1 exists, overwrite?</source>
         <translation>A(z) %1 létezik, felülírja?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="972"/>
+        <location filename="../tuxboot.cpp" line="971"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>A %1 fájl már létezik. Nyomja meg a &apos;Yes to All&apos; gombot az összes fájl felülírásához, a &apos;Yes&apos; gombot a fájlok egyesével történő felülírásához, vagy a &apos;No&apos; gombot a jelenlegi verzió megtartásához. Ha nem tud dönteni, nyomja meg a &apos;Yes to All&apos; gombot.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="998"/>
+        <location filename="../tuxboot.cpp" line="997"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>A(z) %1 eszközön kevés a szabad hely, megszakítja a telepítést?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="999"/>
+        <location filename="../tuxboot.cpp" line="998"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>A(z) %1 könyvtárban kevés a szabad hely. Nyomja meg a &apos;Yes&apos; gombot a telepítése megszakításához, a &apos;No&apos; gombot a hiba figyelmen kívül hagyásához és a telepítés folytatásához, vagy a &apos;No to All&apos; gombot az összes &apos;kevés szabad hely&apos; hibaüzenet figyelmen kívül hagyásához.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1093"/>
+        <location filename="../tuxboot.cpp" line="1092"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1134"/>
+        <location filename="../tuxboot.cpp" line="1133"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1140"/>
+        <location filename="../tuxboot.cpp" line="1139"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1181"/>
+        <location filename="../tuxboot.cpp" line="1180"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1187"/>
-        <location filename="../tuxboot.cpp" line="1247"/>
+        <location filename="../tuxboot.cpp" line="1186"/>
+        <location filename="../tuxboot.cpp" line="1246"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1462"/>
-        <location filename="../tuxboot.cpp" line="1488"/>
+        <location filename="../tuxboot.cpp" line="1461"/>
+        <location filename="../tuxboot.cpp" line="1487"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Tömörített ISO fájl kicsomagolása:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1635"/>
+        <location filename="../tuxboot.cpp" line="1634"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1735"/>
+        <location filename="../tuxboot.cpp" line="1734"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1738"/>
+        <location filename="../tuxboot.cpp" line="1737"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
@@ -755,52 +755,52 @@ Reboot now?</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3707"/>
+        <location filename="../tuxboot.cpp" line="3715"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3710"/>
+        <location filename="../tuxboot.cpp" line="3718"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1776"/>
+        <location filename="../tuxboot.cpp" line="1775"/>
         <source>Extracting files, please wait...</source>
         <translation>Fájlok kicsomagolása, kérem várjon...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1777"/>
+        <location filename="../tuxboot.cpp" line="1776"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Archívum:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1778"/>
+        <location filename="../tuxboot.cpp" line="1777"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Forrás:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1779"/>
+        <location filename="../tuxboot.cpp" line="1778"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Cél:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1780"/>
+        <location filename="../tuxboot.cpp" line="1779"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Kicsomagolt fájlok:&lt;/b&gt; 0/%1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1783"/>
+        <location filename="../tuxboot.cpp" line="1782"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Forrás:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1784"/>
+        <location filename="../tuxboot.cpp" line="1783"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Cél:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1785"/>
+        <location filename="../tuxboot.cpp" line="1784"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Kicsomagolt fájlok:&lt;/b&gt; %1/%2</translation>
     </message>
@@ -810,19 +810,19 @@ Reboot now?</source>
         <translation>Fájlok letöltése, kérem várjon...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1736"/>
+        <location filename="../tuxboot.cpp" line="1735"/>
         <location filename="../tuxboot.cpp" line="2444"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Forrás:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="868"/>
+        <location filename="../tuxboot.cpp" line="867"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1737"/>
+        <location filename="../tuxboot.cpp" line="1736"/>
         <location filename="../tuxboot.cpp" line="2445"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Cél:&lt;/b&gt; %1</translation>
@@ -861,27 +861,27 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
 Telepítse a(z) &quot;%3&quot; csomagot, vagy az ön disztribúciójában található megfelelőjét.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3206"/>
+        <location filename="../tuxboot.cpp" line="3212"/>
         <source>(Current)</source>
         <translation>(folyamatban)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3207"/>
+        <location filename="../tuxboot.cpp" line="3213"/>
         <source>(Done)</source>
         <translation>(kész)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3474"/>
+        <location filename="../tuxboot.cpp" line="3482"/>
         <source>Configuring grub2 on %1</source>
         <translation>Grub2 konfigurálása itt: %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3486"/>
+        <location filename="../tuxboot.cpp" line="3494"/>
         <source>Configuring grldr on %1</source>
         <translation>Grldr konfigurálása itt: %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3514"/>
+        <location filename="../tuxboot.cpp" line="3522"/>
         <source>Configuring grub on %1</source>
         <translation>Grub konfigurálása itt: %1</translation>
     </message>
@@ -890,18 +890,18 @@ Telepítse a(z) &quot;%3&quot; csomagot, vagy az ön disztribúciójában talál
         <translation type="obsolete">Syslinux telepítése ide: %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3744"/>
+        <location filename="../tuxboot.cpp" line="3752"/>
         <source>Installing extlinux to %1</source>
         <translation>Extlinux telepítése ide: %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3754"/>
+        <location filename="../tuxboot.cpp" line="3762"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3868"/>
+        <location filename="../tuxboot.cpp" line="3876"/>
         <source>Syncing filesystems</source>
         <translation>Fájlrendszerek szinkronizálása</translation>
     </message>
@@ -910,7 +910,7 @@ Telepítse a(z) &quot;%3&quot; csomagot, vagy az ön disztribúciójában talál
         <translation type="obsolete">Újraindítás után, válassza a </translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3887"/>
+        <location filename="../tuxboot.cpp" line="3895"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Újraindítás után válassza az USB boot opciót a BIOS boot menüjében.%1
@@ -947,7 +947,7 @@ Reboot now?</source>
 *FONTOS* Újraindítás után hagyjon figyelmen kívül minden hibaüzenetet és válassza a &apos;back&apos; (vissza) opciót, ha a számítógép CD-t kérne. Ezután lépjen vissza a főmenübe és válassza a &apos;Start Installation&apos; (telepítése elkezdése) opciót. Válassza a &apos;Network&apos; (internet) lehetőséget forrásként és a &apos;HTTP&apos;-t protokollnak. Írja be a következő címet szervernek: &apos;download.opensuse.org&apos;, majd írja be mappának a következőt: &apos;/distribution/%1/repo/oss&apos;. (Mindkettőt idézőjelek nélkül.)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="818"/>
+        <location filename="../tuxboot.cpp" line="817"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
@@ -1350,8 +1350,27 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location filename="../main.cpp" line="156"/>
+        <source>Tuxboot has been uninstalled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="335"/>
+        <source>Tuxboot must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="364"/>
+        <source>Tuxboot Uninstaller</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="365"/>
+        <source>Tuxboot is currently installed. Remove the existing version?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>%1 has been uninstalled.</source>
-        <translation>A(z) %1 el lett távolítva.</translation>
+        <translation type="obsolete">A(z) %1 el lett távolítva.</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="333"/>
@@ -1359,19 +1378,16 @@ p, li { white-space: pre-wrap; }
         <translation>Adminisztrátorként kell futnia</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="335"/>
         <source>%2 must be run as root. Close it, and re-run using either:&lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt;or:&lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</source>
-        <translation>A(z) %2 adminisztrátorként kell hogy fusson. Zárja be és indítsa el újból az alábbi parancsok egyikével: &lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt; vagy: &lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
+        <translation type="obsolete">A(z) %2 adminisztrátorként kell hogy fusson. Zárja be és indítsa el újból az alábbi parancsok egyikével: &lt;br/&gt;&lt;b&gt;sudo %1&lt;/b&gt;&lt;br/&gt; vagy: &lt;br/&gt;&lt;b&gt;su -c &apos;%1&apos;&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="364"/>
         <source>%1 Uninstaller</source>
-        <translation>%1 eltávolító</translation>
+        <translation type="obsolete">%1 eltávolító</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="365"/>
         <source>%1 is currently installed. Remove the existing version?</source>
-        <translation>A(z) %1 jelenleg telepítve van. Eltávolítja a meglévő verziót?</translation>
+        <translation type="obsolete">A(z) %1 jelenleg telepítve van. Eltávolítja a meglévő verziót?</translation>
     </message>
 </context>
 </TS>
