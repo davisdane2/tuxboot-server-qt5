@@ -580,12 +580,12 @@ QStringList tuxboot::update_info(){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_testing"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso</a>";
+	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_alternative"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/alternative/stable/");
 	token = "";
@@ -610,7 +610,7 @@ QStringList tuxboot::update_info(){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = ">drbl-live-xfce-(.*).iso</a>";
+	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_testing"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/testing/");
 	token = "..-";
@@ -637,7 +637,7 @@ QString tuxboot::update_dist_version()
     QString laestver;
     QString defaultver;
     QStringList updateInfo;
-    QString default_arch = QString("686");
+    QString default_arch = QString("486");
 
     /*
     ex:

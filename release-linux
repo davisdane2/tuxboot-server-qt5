@@ -4,7 +4,8 @@ rvern="$(./vcs-revno)"
 machine=$(uname -m)
 make clean
 rm Makefile*
-rm release/*
+rm release/*.gz
+rm release/*linux*
 git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > release/tuxboot-$rvern.src.tar.gz
 ./mkpotfile
 qmake
