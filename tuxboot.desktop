@@ -9,4 +9,4 @@ Type=Application
 Name[en_US]=Tuxboot
 GenericName[en_US]=Tuxboot
 Comment[en_US]=Tool for creating Live USB drives
-ICON=tuxboot
+Icon=tuxboot
