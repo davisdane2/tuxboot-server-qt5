@@ -1,2 +1,3 @@
 tuxboot usr/bin
 tuxboot.desktop usr/share/applications
+tuxboot.xpm usr/share/pixmaps
