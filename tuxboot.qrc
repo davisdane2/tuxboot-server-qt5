@@ -2,6 +2,7 @@
     <qresource prefix="/">
         <file alias="memdisk">embedfiles/memdisk</file>
         <file alias="menu.c32">embedfiles/menu.c32</file>
+        <file alias="mbr.bin">embedfiles/mbr.bin</file>
         <file>i18n/tuxboot_am.qm</file>
         <file>i18n/tuxboot_ar.qm</file>
         <file>i18n/tuxboot_ast.qm</file>

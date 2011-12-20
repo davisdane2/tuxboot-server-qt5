@@ -3762,10 +3762,11 @@ void tuxboot::runinstusb()
 			#ifdef CLONEZILLA
 		        QString specSyslinux = QString("%1/utils/linux/syslinux").arg(targetPath);
 			if (QFile::exists(specSyslinux)){
-				syslinuxcommand = instTempfl("specSyslinux", "clonezilla");
+				syslinuxcommand = instTempfl("specSyslinux", "clonezilla-syslinux");
 				QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
 				pdesc1->setText(tr("Running special syslinux %1 on %2").arg(syslinuxcommand).arg(targetDev));
-				callexternapp(syslinuxcommand, QString("-f -i %1").arg(targetDev));
+				callexternapp(syslinuxcommand, QString(" -f -i %1").arg(targetDev));
+				
 				rmFile(syslinuxcommand);
 				fininstall();
 			}
@@ -3774,6 +3775,7 @@ void tuxboot::runinstusb()
 		}
 	if (rawtargetDev != targetDev)
 	{
+	printf("%s\n", qPrintable(rawtargetDev));
 		callexternapp(sfdiskcommand, QString("%1 -A%2").arg(rawtargetDev, QString(targetDev).remove(rawtargetDev)));
 		QFile usbmbrF(rawtargetDev);
 		QFile mbrbinF(":/mbr.bin");
