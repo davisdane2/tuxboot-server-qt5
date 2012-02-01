@@ -1,10 +1,14 @@
-#!/bin/sh
+#!/bin/bash
+base_path="/qt/tuxboot"
 release_path="/qt/tuxboot-release/"
-rvern="0.2"
+pushd $base_path
+rvern=`cat $base_path/version`
 make clean
 rm Makefile*
 rm release/*.gz
 rm release/*linux*
 git clean -d -f
+set -e
 mkdir -p $release_path/$rvern/
-git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > $release_path/$rvern/tuxboot-$rvern.src.tar.gz
+git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > $release_path/tuxboot-$rvern.src.tar.gz
+popd
