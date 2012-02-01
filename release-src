@@ -1,6 +1,6 @@
 #!/bin/sh
 release_path="/qt/tuxboot-release/"
-rvern="0.1"
+rvern="0.2"
 make clean
 rm Makefile*
 rm release/*.gz

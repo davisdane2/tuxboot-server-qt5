@@ -1,3 +1,10 @@
+tuxboot (0.1ubuntu1) oneiric; urgency=low
+
+  * release 0.2
+  * nothing update for linux
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Tue, 31 Jan 2012 23:24:40 -0800
+
 tuxboot (0.1) oneiric; urgency=low
 
   * Initial release.
