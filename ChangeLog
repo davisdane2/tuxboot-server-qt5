@@ -1,6 +1,10 @@
 2012-02-01  Thomas Tsai  <thomas@nchc.org.tw>
 
+	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
+
 	update log and release 0.2
+
+	update release script
 
 2012-01-31  Thomas Tsai  <thomas@nchc.org.tw>
 
