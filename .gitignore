@@ -1,14 +1,7 @@
-release
 *.o
+moc_tuxboot.cpp
+qrc_tuxboot.cpp
+ui_tuxboot.h
 Makefile
 Makefile.Debug
 Makefile.Release
-embedfiles/7zS.sfx
-embedfiles/sevnz.dll
-embedfiles/sevnz.exe
-i18n/tuxboot.qm
-i18n/tuxboot.ts
-tuxboot
-winbuild/qt4-win
-winbuild/qt4-x11
-
