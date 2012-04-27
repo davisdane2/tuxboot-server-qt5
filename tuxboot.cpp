@@ -189,7 +189,6 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	diskimagetypeselect->addItem(tr("ISO"));
 	diskimagetypeselect->addItem(tr("7zs"));
 	diskimagetypeselect->addItem(tr("Floppy"));
-	bool hideCustom = true;
 	#ifdef NOEXTERN
 	optionslayer->setEnabled(false);
 	optionslayer->hide();
@@ -315,13 +314,6 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 			if (driveidx != -1)
 			{
 				this->driveselect->setCurrentIndex(driveidx);
-			}
-		}
-		else if (pfirst.contains("showcustom", Qt::CaseInsensitive))
-		{
-			if (psecond.contains('y', Qt::CaseInsensitive))
-			{
-				hideCustom = false;
 			}
 		}
 		else if (pfirst.contains("nodistro", Qt::CaseInsensitive))
@@ -631,11 +623,17 @@ QStringList tuxboot::update_info(){
     return updateInfo;
 }
 
-QString tuxboot::update_dist_version()
+QString tuxboot::update_dist_version(){
+
+    QString sub_directory = "";
+    QStringList newversion;
+    return update_dist_version(sub_directory, newversion);
+
+}
+QString tuxboot::update_dist_version(QString sub_directory, QStringList newversion)
 {
     QString nameDistro = distroselect->currentText();
     QString targetfile = randtmpfile::getrandfilename(ubntmpf, "html");
-    QStringList newversion;
     QStringList allfiles;
     QStringList laestver_file;
     QStringList default_arch_files;
@@ -649,8 +647,9 @@ QString tuxboot::update_dist_version()
     QString fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
     QString token = "..-";
     QString pattern = "";
-    QRegExp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso"); /// cap(1) for version, cap(2) for arch
+    Exp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso"); /// cap(1) for version, cap(2) for arch
     */
+    QRegExp sub_directory_rx("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version
     updateInfo = update_info();
     QString fileurl = updateInfo[0];
     QString token   = updateInfo[1];
@@ -658,6 +657,8 @@ QString tuxboot::update_dist_version()
     QRegExp rx(updateInfo[3]);
     int vercount = 3;
 
+    if (sub_directory.length() > 0)
+	fileurl = QString("%1/%2").arg(fileurl).arg(sub_directory);
     downloadfile(fileurl, targetfile);
     QFile file(targetfile);
     if(!file.open(QIODevice::ReadOnly|QIODevice::Text))
@@ -670,6 +671,17 @@ QString tuxboot::update_dist_version()
         QString line = file.readLine();
 	QString isoname;
         rx.setMinimal(true);
+	sub_directory_rx.setMinimal(true);
+	
+	if (sub_directory_rx.indexIn(line) != -1){
+	    sub_directory = QString("%1").arg(sub_directory_rx.cap(1));
+	    if (sub_directory != "Parent Directory"){
+		//printf("Not Parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
+		QString ver = update_dist_version(sub_directory, newversion);
+	    }
+
+	}
+
         if (rx.indexIn(line) != -1){
 	    if((newversion.contains(rx.cap(1))) == false)
 		newversion<<rx.cap(1);
@@ -677,6 +689,8 @@ QString tuxboot::update_dist_version()
 		isoname = QString("%1-%2").arg(rx.cap(1)).arg(rx.cap(2));
 	    else
 		isoname = QString("%1").arg(rx.cap(1));
+
+	    //printf("ISO %s\n", qPrintable(isoname));
 
 	    if(allfiles.contains(isoname) == false)
 		allfiles<<isoname;
@@ -714,6 +728,11 @@ QString tuxboot::update_dist_version()
 	    dverL<<laestver_file[i];
 	}
     }
+
+    if (defaultver.length() <= 0)
+	defaultver = dverselect->currentText();
+
+    dverL.removeDuplicates();
     distroselect->removeItem(distroIndex);
     distroselect->insertItem(distroIndex, nameDistro, dverL);
     distroselect->setCurrentIndex(distroselect->findText(nameDistro));
@@ -3775,7 +3794,7 @@ void tuxboot::runinstusb()
 		}
 	if (rawtargetDev != targetDev)
 	{
-	printf("%s\n", qPrintable(rawtargetDev));
+	//printf("%s\n", qPrintable(rawtargetDev));
 		callexternapp(sfdiskcommand, QString("%1 -A%2").arg(rawtargetDev, QString(targetDev).remove(rawtargetDev)));
 		QFile usbmbrF(rawtargetDev);
 		QFile mbrbinF(":/mbr.bin");

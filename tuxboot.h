@@ -235,6 +235,7 @@ public:
 	void mvFile(QFile &fn, QFile &outfn);
 	QStringList update_info();
 	QString update_dist_version();
+	QString update_dist_version(QString sub_directory, QStringList newversion);
 	QString latest_version(QStringList allversion, QString token, QString pattern);
 
 private slots:
