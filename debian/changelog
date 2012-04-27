@@ -1,3 +1,9 @@
+tuxboot (0.3ubuntu2) oneiric; urgency=low
+
+  * add scan sub directory support.
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Fri, 27 Apr 2012 04:44:48 -0700
+
 tuxboot (0.2ubuntu1) oneiric; urgency=low
 
   * release 0.2

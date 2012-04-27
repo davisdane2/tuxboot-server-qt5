@@ -1,4 +1,12 @@
+2012-04-27  Thomas Tsai  <thomas@nchc.org.tw>
+
+	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
+
+	add sub directory support
+
 2012-02-01  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update log and release 0.2
 
 	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
 
