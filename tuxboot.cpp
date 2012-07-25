@@ -649,7 +649,8 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     QString pattern = "";
     Exp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso"); /// cap(1) for version, cap(2) for arch
     */
-    QRegExp sub_directory_rx("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version
+    QRegExp sub_directory_rx_lighttp("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version for lighttp
+    QRegExp sub_directory_rx_apache2(".*folder.*<a href=.*>(\\d.*)</a>"); ///  cap(1) is directory and arch text is version for apache2.2
     updateInfo = update_info();
     QString fileurl = updateInfo[0];
     QString token   = updateInfo[1];
@@ -671,15 +672,24 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
         QString line = file.readLine();
 	QString isoname;
         rx.setMinimal(true);
-	sub_directory_rx.setMinimal(true);
-	
-	if (sub_directory_rx.indexIn(line) != -1){
-	    sub_directory = QString("%1").arg(sub_directory_rx.cap(1));
-	    if (sub_directory != "Parent Directory"){
-		//printf("Not Parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
+	sub_directory_rx_lighttp.setMinimal(true);
+	sub_directory_rx_apache2.setMinimal(true);
+		
+	if (sub_directory_rx_lighttp.indexIn(line) != -1){
+	    sub_directory = QString("%1").arg(sub_directory_rx_lighttp.cap(1));
+	    if (sub_directory != "parent directory"){
+		printf("not parent %s\n", qPrintable(sub_directory));
+		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
 		QString ver = update_dist_version(sub_directory, newversion);
 	    }
 
+	} else if (sub_directory_rx_apache2.indexIn(line) != -1){
+	    sub_directory = QString("%1").arg(sub_directory_rx_apache2.cap(1));
+	    if (sub_directory != "parent directory"){
+		printf("not parent %s\n", qPrintable(sub_directory));
+		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
+		QString ver = update_dist_version(sub_directory, newversion);
+	    }
 	}
 
         if (rx.indexIn(line) != -1){
@@ -690,7 +700,7 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	    else
 		isoname = QString("%1").arg(rx.cap(1));
 
-	    //printf("ISO %s\n", qPrintable(isoname));
+	    printf("ISO %s\n", qPrintable(isoname));
 
 	    if(allfiles.contains(isoname) == false)
 		allfiles<<isoname;
