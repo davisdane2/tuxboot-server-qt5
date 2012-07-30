@@ -678,7 +678,7 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	if (sub_directory_rx_lighttp.indexIn(line) != -1){
 	    sub_directory = QString("%1").arg(sub_directory_rx_lighttp.cap(1));
 	    if (sub_directory != "parent directory"){
-		printf("not parent %s\n", qPrintable(sub_directory));
+		//printf("not parent %s\n", qPrintable(sub_directory));
 		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
 		QString ver = update_dist_version(sub_directory, newversion);
 	    }
@@ -686,7 +686,7 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	} else if (sub_directory_rx_apache2.indexIn(line) != -1){
 	    sub_directory = QString("%1").arg(sub_directory_rx_apache2.cap(1));
 	    if (sub_directory != "parent directory"){
-		printf("not parent %s\n", qPrintable(sub_directory));
+		//printf("not parent %s\n", qPrintable(sub_directory));
 		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
 		QString ver = update_dist_version(sub_directory, newversion);
 	    }
@@ -700,7 +700,8 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	    else
 		isoname = QString("%1").arg(rx.cap(1));
 
-	    printf("ISO %s\n", qPrintable(isoname));
+	    //printf("ISO %s at %s\n", qPrintable(isoname), qPrintable(fileurl));
+	    md5hash.insert(isoname, fileurl);
 
 	    if(allfiles.contains(isoname) == false)
 		allfiles<<isoname;
@@ -3403,6 +3404,7 @@ void tuxboot::runinst()
 		}
 		QString cpuarch;
 		QString relname = nameVersion.toLower();
+		QString iso_relname_md5 = QString("%1/MD5SUMS").arg(md5hash[relname]);
 		#include "distrolst.cpp"
 
 		if (QFile::exists(QString("%1sevnz.exe").arg(ubntmpf)))
