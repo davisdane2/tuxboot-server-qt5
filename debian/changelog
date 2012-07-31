@@ -1,3 +1,10 @@
+tuxboot (0.4ubuntu1) UNRELEASED; urgency=low
+
+  * update for access md5sum file
+  * update trac version from sub directory
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Tue, 31 Jul 2012 16:36:34 +0800
+
 tuxboot (0.3ubuntu2) oneiric; urgency=low
 
   * add scan sub directory support.

@@ -114,6 +114,7 @@ public:
 	QString nameDistro;
 	QString nameVersion;
         QString userhomeDir;
+	QHash<QString, QString> md5hash;
 	bool isarch64;
 	bool islivecd;
 	bool isnetinstall;
