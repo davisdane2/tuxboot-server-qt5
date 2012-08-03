@@ -10,5 +10,5 @@ rm release/*linux*
 git clean -d -f
 set -e
 mkdir -p $release_path/$rvern/
-git archive --format=tar --prefix=tuxboot-$rvern/  HEAD | gzip > $release_path/tuxboot-$rvern.src.tar.gz
+git archive --format=tar --prefix=tuxboot-$rvern/  $rvern | gzip > $release_path/tuxboot-$rvern.src.tar.gz
 popd
