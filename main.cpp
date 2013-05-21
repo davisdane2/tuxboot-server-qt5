@@ -170,9 +170,10 @@ QString checkforgraphicalsu(QString graphicalsu)
 	whereiscommand.start(QString("which %1").arg(graphicalsu));
 	whereiscommand.waitForFinished(-1);
 	QString commandbinpath = QString(whereiscommand.readAll()).trimmed();
-	if (!commandbinpath.isEmpty() && QFile::exists(commandbinpath))
+	if (!commandbinpath.isEmpty() && QFile::exists(commandbinpath)){
+		//printf("sudo is %s\n", qPrintable(commandbinpath));
 		return commandbinpath;
-	else
+	} else
 		return "REQCNOTFOUND";
 }
 
@@ -301,6 +302,15 @@ int main(int argc, char **argv)
 			}
                         argsconc += "'rootcheck=no' ";
                         argsconc += QString("\"homepath=%1\" ").arg(current_home_path);
+			QString gksudolocation = checkforgraphicalsu("gksudo");
+			if (gksudolocation != "REQCNOTFOUND")
+			{
+                                //note: disable -k option for bug with ubuntu 10.10.; get HOME before su to avoid HOME path changed
+                                //QString suOption = "-k";
+                                //QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksudolocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
+                                QProcess::startDetached(QString("%1 %2 %3").arg(gksudolocation).arg(app.applicationFilePath()).arg(argsconc));
+				return 0;
+			}
 			QString gksulocation = checkforgraphicalsu("gksu");
 			if (gksulocation != "REQCNOTFOUND")
 			{

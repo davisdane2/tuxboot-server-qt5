@@ -592,12 +592,12 @@ QStringList tuxboot::update_info(){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/stable/");
 	token = "..-";
 	pattern = "";
-	regexp = ">gparted-live-(.*).iso</a>";
+	regexp = ">gparted-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "gparted-live-testing"){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/testing/");
 	token = "..-";
 	pattern = "";
-	regexp = ">gparted-live-(.*).iso</a>";
+	regexp = ">gparted-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_stable"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
 	token = "..-";
@@ -640,14 +640,14 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     QString laestver;
     QString defaultver;
     QStringList updateInfo;
-    QString default_arch = QString("486");
+    QString default_arch = QString("i486");
 
     /*
     ex:
     QString fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
     QString token = "..-";
     QString pattern = "";
-    Exp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64).iso"); /// cap(1) for version, cap(2) for arch
+    Exp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64|i686-pae).iso"); /// cap(1) for version, cap(2) for arch
     */
     QRegExp sub_directory_rx_lighttp("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version for lighttp
     QRegExp sub_directory_rx_apache2(".*folder.*<a href=.*>(\\d.*)</a>"); ///  cap(1) is directory and arch text is version for apache2.2
@@ -662,8 +662,10 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	fileurl = QString("%1/%2").arg(fileurl).arg(sub_directory);
     downloadfile(fileurl, targetfile);
     QFile file(targetfile);
+    //printf("download file %s\n", qPrintable(fileurl));
     if(!file.open(QIODevice::ReadOnly|QIODevice::Text))
     {
+	//printf("can't download file %s\n", qPrintable(fileurl));
 	return QString("Could not update!");
     }
 

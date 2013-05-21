@@ -59,4 +59,6 @@ TRANSLATIONS += i18n/tuxboot.ts \
     i18n/tuxboot_sv.ts \
     i18n/tuxboot_pl.ts
 RESOURCES += tuxboot.qrc \
+ win32 {
     tuxboot-windows.qrc
+ }

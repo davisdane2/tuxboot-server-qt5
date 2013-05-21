@@ -37,96 +37,96 @@ X-Generator: Launchpad (build Unknown)
     <name>tuxboot</name>
     <message>
         <location filename="../tuxboot.cpp" line="187"/>
+        <location filename="../tuxboot.cpp" line="262"/>
         <location filename="../tuxboot.cpp" line="263"/>
-        <location filename="../tuxboot.cpp" line="264"/>
-        <location filename="../tuxboot.cpp" line="308"/>
-        <location filename="../tuxboot.cpp" line="402"/>
-        <location filename="../tuxboot.cpp" line="494"/>
-        <location filename="../tuxboot.cpp" line="3242"/>
-        <location filename="../tuxboot.cpp" line="3270"/>
-        <location filename="../tuxboot.cpp" line="3407"/>
-        <location filename="../tuxboot.cpp" line="3898"/>
+        <location filename="../tuxboot.cpp" line="307"/>
+        <location filename="../tuxboot.cpp" line="394"/>
+        <location filename="../tuxboot.cpp" line="486"/>
+        <location filename="../tuxboot.cpp" line="3272"/>
+        <location filename="../tuxboot.cpp" line="3300"/>
+        <location filename="../tuxboot.cpp" line="3438"/>
+        <location filename="../tuxboot.cpp" line="3931"/>
         <source>Hard Disk</source>
         <translation>Harðdiskur</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="188"/>
-        <location filename="../tuxboot.cpp" line="243"/>
+        <location filename="../tuxboot.cpp" line="242"/>
+        <location filename="../tuxboot.cpp" line="259"/>
         <location filename="../tuxboot.cpp" line="260"/>
-        <location filename="../tuxboot.cpp" line="261"/>
-        <location filename="../tuxboot.cpp" line="310"/>
-        <location filename="../tuxboot.cpp" line="406"/>
-        <location filename="../tuxboot.cpp" line="498"/>
-        <location filename="../tuxboot.cpp" line="790"/>
-        <location filename="../tuxboot.cpp" line="806"/>
-        <location filename="../tuxboot.cpp" line="1029"/>
-        <location filename="../tuxboot.cpp" line="1560"/>
-        <location filename="../tuxboot.cpp" line="1618"/>
-        <location filename="../tuxboot.cpp" line="1631"/>
-        <location filename="../tuxboot.cpp" line="2464"/>
-        <location filename="../tuxboot.cpp" line="2506"/>
-        <location filename="../tuxboot.cpp" line="3242"/>
-        <location filename="../tuxboot.cpp" line="3270"/>
-        <location filename="../tuxboot.cpp" line="3412"/>
-        <location filename="../tuxboot.cpp" line="3898"/>
+        <location filename="../tuxboot.cpp" line="309"/>
+        <location filename="../tuxboot.cpp" line="398"/>
+        <location filename="../tuxboot.cpp" line="490"/>
+        <location filename="../tuxboot.cpp" line="820"/>
+        <location filename="../tuxboot.cpp" line="836"/>
+        <location filename="../tuxboot.cpp" line="1059"/>
+        <location filename="../tuxboot.cpp" line="1590"/>
+        <location filename="../tuxboot.cpp" line="1648"/>
+        <location filename="../tuxboot.cpp" line="1661"/>
+        <location filename="../tuxboot.cpp" line="2494"/>
+        <location filename="../tuxboot.cpp" line="2536"/>
+        <location filename="../tuxboot.cpp" line="3272"/>
+        <location filename="../tuxboot.cpp" line="3300"/>
+        <location filename="../tuxboot.cpp" line="3443"/>
+        <location filename="../tuxboot.cpp" line="3931"/>
         <source>USB Drive</source>
         <translation>Geymi</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="189"/>
+        <location filename="../tuxboot.cpp" line="210"/>
         <location filename="../tuxboot.cpp" line="211"/>
-        <location filename="../tuxboot.cpp" line="212"/>
-        <location filename="../tuxboot.cpp" line="297"/>
-        <location filename="../tuxboot.cpp" line="523"/>
-        <location filename="../tuxboot.cpp" line="525"/>
-        <location filename="../tuxboot.cpp" line="3318"/>
+        <location filename="../tuxboot.cpp" line="296"/>
+        <location filename="../tuxboot.cpp" line="515"/>
+        <location filename="../tuxboot.cpp" line="517"/>
+        <location filename="../tuxboot.cpp" line="3348"/>
         <source>ISO</source>
         <translation>ISO</translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="190"/>
-        <location filename="../tuxboot.cpp" line="530"/>
-        <location filename="../tuxboot.cpp" line="532"/>
-        <location filename="../tuxboot.cpp" line="3318"/>
+        <location filename="../tuxboot.cpp" line="522"/>
+        <location filename="../tuxboot.cpp" line="524"/>
+        <location filename="../tuxboot.cpp" line="3348"/>
         <source>7zs</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../tuxboot.cpp" line="191"/>
+        <location filename="../tuxboot.cpp" line="202"/>
         <location filename="../tuxboot.cpp" line="203"/>
-        <location filename="../tuxboot.cpp" line="204"/>
+        <location filename="../tuxboot.cpp" line="206"/>
         <location filename="../tuxboot.cpp" line="207"/>
-        <location filename="../tuxboot.cpp" line="208"/>
-        <location filename="../tuxboot.cpp" line="302"/>
-        <location filename="../tuxboot.cpp" line="537"/>
-        <location filename="../tuxboot.cpp" line="538"/>
-        <location filename="../tuxboot.cpp" line="3310"/>
+        <location filename="../tuxboot.cpp" line="301"/>
+        <location filename="../tuxboot.cpp" line="529"/>
+        <location filename="../tuxboot.cpp" line="530"/>
+        <location filename="../tuxboot.cpp" line="3340"/>
         <source>Floppy</source>
         <translation>Diskil</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="221"/>
-        <location filename="../tuxboot.cpp" line="225"/>
-        <location filename="../tuxboot.cpp" line="229"/>
-        <location filename="../tuxboot.cpp" line="233"/>
-        <location filename="../tuxboot.cpp" line="239"/>
+        <location filename="../tuxboot.cpp" line="220"/>
+        <location filename="../tuxboot.cpp" line="224"/>
+        <location filename="../tuxboot.cpp" line="228"/>
+        <location filename="../tuxboot.cpp" line="232"/>
+        <location filename="../tuxboot.cpp" line="238"/>
+        <location filename="../tuxboot.cpp" line="250"/>
         <location filename="../tuxboot.cpp" line="251"/>
-        <location filename="../tuxboot.cpp" line="252"/>
         <source>either</source>
         <translation>annahvørt</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="519"/>
+        <location filename="../tuxboot.cpp" line="511"/>
         <source>Open Disk Image File</source>
         <translation>Lat upp diskmyndafílu</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="519"/>
+        <location filename="../tuxboot.cpp" line="511"/>
         <source>All Files (*.iso *.zip *.img *.gz *.bz2 *.tar *.Z *.lzh *.lzma *.rar)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1639"/>
+        <location filename="../tuxboot.cpp" line="1669"/>
         <source>All Files (*)</source>
         <translation></translation>
     </message>
@@ -143,42 +143,42 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Lat upp byrjunarløðara samansetingafílu</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="794"/>
+        <location filename="../tuxboot.cpp" line="824"/>
         <source>Insert a USB flash drive</source>
         <translation>Set inn ein geyma</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="795"/>
+        <location filename="../tuxboot.cpp" line="825"/>
         <source>No USB flash drives were found. If you have already inserted a USB drive, try reformatting it as FAT32.</source>
         <translation>Eingin geymi funnin. Um tú longu hevur sett ein geyma inn, royn at endursniða hann sum FAT32.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="810"/>
+        <location filename="../tuxboot.cpp" line="840"/>
         <source>%1 not mounted</source>
         <translation>%1 ikki ísett</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="811"/>
+        <location filename="../tuxboot.cpp" line="841"/>
         <source>You must first mount the USB drive %1 to a mountpoint. Most distributions will do this automatically after you remove and reinsert the USB drive.</source>
         <translation>Tú mást fyrst seta geyman í %1 eitt ísetingastað. Tær flestu linux útgávurnar gerða hetta sjálvvirknar, eftir at tú tekur geyman út og setur hann inn aftur.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="826"/>
+        <location filename="../tuxboot.cpp" line="856"/>
         <source>Select a distro</source>
         <translation>Vel ein linux útgávu</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="827"/>
+        <location filename="../tuxboot.cpp" line="857"/>
         <source>You must select a distribution to load.</source>
         <translation>Tú mást velja eina linux útgávu at løða.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="841"/>
+        <location filename="../tuxboot.cpp" line="871"/>
         <source>Select a disk image file</source>
         <translation>Vel eina diskmyndafílu</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="842"/>
+        <location filename="../tuxboot.cpp" line="872"/>
         <source>You must select a disk image file to load.</source>
         <translation>Tú mást velja eina diskmyndafílu at løða.</translation>
     </message>
@@ -191,12 +191,12 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Tú mást velja ein kjarna og/ella initrd fílu at løða.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="856"/>
+        <location filename="../tuxboot.cpp" line="886"/>
         <source>Diskimage file not found</source>
         <translation>Diskmyndafíla ikki funnin</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="857"/>
+        <location filename="../tuxboot.cpp" line="887"/>
         <source>The specified diskimage file %1 does not exist.</source>
         <translation>Tann tilskilaða diskmyndafílan %1 finnst ikki.</translation>
     </message>
@@ -217,219 +217,219 @@ X-Generator: Launchpad (build Unknown)
         <translation type="obsolete">Tann tilskilaða initrd fían %1 finnst ikki.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="871"/>
+        <location filename="../tuxboot.cpp" line="901"/>
         <source>7z command not found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="975"/>
+        <location filename="../tuxboot.cpp" line="1005"/>
         <source>%1 exists, overwrite?</source>
         <translation>%1 finnst, skriva omaná?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="976"/>
+        <location filename="../tuxboot.cpp" line="1006"/>
         <source>The file %1 already exists. Press &apos;Yes to All&apos; to overwrite it and not be prompted again, &apos;Yes&apos; to overwrite files on an individual basis, and &apos;No&apos; to retain your existing version. If in doubt, press &apos;Yes to All&apos;.</source>
         <translation>Fílan %1 finnst longu. Trýst &apos;Ja til alt&apos; fyri at skriva omaná, og ikki verða ámint/ur aftur, &apos;Ja&apos; fyri at skriva omaná fílur á einum einstøkum føri, og &apos;Nei&apos; fyri at varveita núverandi útgávu. Er tú í iva, trýst &apos;Ja til alt&apos;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1002"/>
+        <location filename="../tuxboot.cpp" line="1032"/>
         <source>%1 is out of space, abort installation?</source>
         <translation>%1 hevur ikki pláss, gevst við innlegging?</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1003"/>
+        <location filename="../tuxboot.cpp" line="1033"/>
         <source>The directory %1 is out of space. Press &apos;Yes&apos; to abort installation, &apos;No&apos; to ignore this error and attempt to continue installation, and &apos;No to All&apos; to ignore all out-of-space errors.</source>
         <translation>Fíluskráin %1 hevur ikki pláss. Trýst &apos;Ja&apos; fyri at gevast við innlegging. &apos;Nei&apos; fyri at síggja burtur frá hesari villu, og royna at halda á við innlegging; og &apos;Nei til allt&apos; fyri at síggja burtur frá øllum pláss-trots-villum.</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1097"/>
+        <location filename="../tuxboot.cpp" line="1127"/>
         <source>Locating kernel file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1138"/>
+        <location filename="../tuxboot.cpp" line="1168"/>
         <source>Copying kernel file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1144"/>
+        <location filename="../tuxboot.cpp" line="1174"/>
         <source>Locating initrd file in %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1185"/>
+        <location filename="../tuxboot.cpp" line="1215"/>
         <source>Copying initrd file from %1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1191"/>
-        <location filename="../tuxboot.cpp" line="1251"/>
+        <location filename="../tuxboot.cpp" line="1221"/>
+        <location filename="../tuxboot.cpp" line="1281"/>
         <source>Extracting bootloader configuration</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1466"/>
-        <location filename="../tuxboot.cpp" line="1492"/>
+        <location filename="../tuxboot.cpp" line="1496"/>
+        <location filename="../tuxboot.cpp" line="1522"/>
         <source>&lt;b&gt;Extracting compressed iso:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Pakki út stappaða iso:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1639"/>
+        <location filename="../tuxboot.cpp" line="1669"/>
         <source>Save ISO File to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1739"/>
+        <location filename="../tuxboot.cpp" line="1769"/>
         <source>Copying file, please wait...</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1742"/>
+        <location filename="../tuxboot.cpp" line="1772"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; 0 bytes</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2575"/>
+        <location filename="../tuxboot.cpp" line="2605"/>
         <source>MD5 Checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2576"/>
+        <location filename="../tuxboot.cpp" line="2606"/>
         <source>md5 check error: %1 Faile! </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2630"/>
+        <location filename="../tuxboot.cpp" line="2660"/>
         <source>&lt;b&gt;Copied:&lt;/b&gt; %1 of %2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3720"/>
+        <location filename="../tuxboot.cpp" line="3751"/>
         <source>Running special %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3723"/>
+        <location filename="../tuxboot.cpp" line="3754"/>
         <source>Running syslinux %1 on %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1780"/>
+        <location filename="../tuxboot.cpp" line="1810"/>
         <source>Extracting files, please wait...</source>
         <translation>Pakki út fílur, vinarliga bíða...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1781"/>
+        <location filename="../tuxboot.cpp" line="1811"/>
         <source>&lt;b&gt;Archive:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Skjalasavn:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1782"/>
+        <location filename="../tuxboot.cpp" line="1812"/>
         <source>&lt;b&gt;Source:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Kelda:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1783"/>
+        <location filename="../tuxboot.cpp" line="1813"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt;</source>
         <translation>&lt;b&gt;Móttøkustaður:&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1784"/>
+        <location filename="../tuxboot.cpp" line="1814"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; 0 of %1 files</source>
         <translation>&lt;b&gt;Útpakkað:&lt;/b&gt; 0 of %1 fílur</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1787"/>
+        <location filename="../tuxboot.cpp" line="1817"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; %1 (%2)</source>
         <translation>&lt;b&gt;Kelda:&lt;/b&gt; %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1788"/>
+        <location filename="../tuxboot.cpp" line="1818"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1%2</source>
         <translation>&lt;b&gt;Móttøkustaður:&lt;/b&gt; %1%2</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1789"/>
+        <location filename="../tuxboot.cpp" line="1819"/>
         <source>&lt;b&gt;Extracted:&lt;/b&gt; %1 of %2 files</source>
         <translation>&lt;b&gt;Útpakkað:&lt;/b&gt; %1 of %2 fílur</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2448"/>
+        <location filename="../tuxboot.cpp" line="2478"/>
         <source>Downloading files, please wait...</source>
         <translation>Niðurtaki fílur, vinarliga bíða...</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1740"/>
-        <location filename="../tuxboot.cpp" line="2449"/>
+        <location filename="../tuxboot.cpp" line="1770"/>
+        <location filename="../tuxboot.cpp" line="2479"/>
         <source>&lt;b&gt;Source:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>&lt;b&gt;Kelda:&lt;/b&gt; &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="872"/>
+        <location filename="../tuxboot.cpp" line="902"/>
         <source>Please Install p7zip-full or p7zip-plugins first!</source>
         <oldsource>Please Install p7zip-full for dpkg or p7zip p7zip-plugins for rpm based package first!</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="1741"/>
-        <location filename="../tuxboot.cpp" line="2450"/>
+        <location filename="../tuxboot.cpp" line="1771"/>
+        <location filename="../tuxboot.cpp" line="2480"/>
         <source>&lt;b&gt;Destination:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Móttøkustaður:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2451"/>
+        <location filename="../tuxboot.cpp" line="2481"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; 0 bytes</source>
         <translation>&lt;b&gt;Niðurtikið:&lt;/b&gt; 0 bytes</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2600"/>
-        <location filename="../tuxboot.cpp" line="2615"/>
+        <location filename="../tuxboot.cpp" line="2630"/>
+        <location filename="../tuxboot.cpp" line="2645"/>
         <source>&lt;b&gt;Downloaded:&lt;/b&gt; %1 of %2</source>
         <translation>&lt;b&gt;Niðurtikið:&lt;/b&gt; %1 of %2</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2706"/>
+        <location filename="../tuxboot.cpp" line="2736"/>
         <source>Searching in &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</source>
         <translation>Leiti í &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2710"/>
+        <location filename="../tuxboot.cpp" line="2740"/>
         <source>%1/%2 matches in &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</source>
         <translation>%1/%2 samsvar í &lt;a href=&quot;%3&quot;&gt;%3&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2895"/>
+        <location filename="../tuxboot.cpp" line="2925"/>
         <source>%1 not found</source>
         <translation>%1 ikki funnin</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="2896"/>
+        <location filename="../tuxboot.cpp" line="2926"/>
         <source>%1 not found. This is required for %2 install mode.
 Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3217"/>
+        <location filename="../tuxboot.cpp" line="3247"/>
         <source>(Current)</source>
         <translation>(Núverandi)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3218"/>
+        <location filename="../tuxboot.cpp" line="3248"/>
         <source>(Done)</source>
         <translation>(Liðugt)</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3487"/>
+        <location filename="../tuxboot.cpp" line="3518"/>
         <source>Configuring grub2 on %1</source>
         <translation>Samanseti grub2 á %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3499"/>
+        <location filename="../tuxboot.cpp" line="3530"/>
         <source>Configuring grldr on %1</source>
         <translation>Samanseti grldr á %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3527"/>
+        <location filename="../tuxboot.cpp" line="3558"/>
         <source>Configuring grub on %1</source>
         <translation>Samanseti grub á %1</translation>
     </message>
@@ -438,18 +438,18 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Innleggi syslinux á %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3757"/>
+        <location filename="../tuxboot.cpp" line="3788"/>
         <source>Installing extlinux to %1</source>
         <translation>Innleggi extlinux á %1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3767"/>
+        <location filename="../tuxboot.cpp" line="3798"/>
         <source>Running special syslinux %1 on %2</source>
         <oldsource>Running CDG syslinux %1 on %2</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3881"/>
+        <location filename="../tuxboot.cpp" line="3914"/>
         <source>Syncing filesystems</source>
         <translation>Stevjavni fílukervi</translation>
     </message>
@@ -458,13 +458,13 @@ Install the &quot;%3&quot; package or your distribution&apos;s equivalent.</sour
         <translation type="obsolete">Eftir endurbyrjan, vel </translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="3900"/>
+        <location filename="../tuxboot.cpp" line="3933"/>
         <source>After rebooting, select the USB boot option in the BIOS boot menu.%1
 Reboot now?</source>
         <translation>Eftir endurbyrjan, vel USB/geymu byrjanarkostin í BIOS byrjanarvalmyndini.%1</translation>
     </message>
     <message>
-        <location filename="../tuxboot.cpp" line="822"/>
+        <location filename="../tuxboot.cpp" line="852"/>
         <source>== Select Distribution ==</source>
         <translation></translation>
     </message>
