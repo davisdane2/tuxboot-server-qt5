@@ -2,6 +2,7 @@
 #define APP_MANIFEST 1
 
 APP_MANIFEST RT_MANIFEST tuxboot.exe.manifest
+IDI_ICON1 ICON DISCARDABLE "tuxboot.ico"
 
 1 VERSIONINFO
 FILEVERSION 1,1,1,1
@@ -11,21 +12,21 @@ PRODUCTVERSION 1,1,1,1
   {
   BLOCK "040904E4"
    {
-VALUE "CompanyName", "NCHC"
+VALUE "CompanyName", "Thomas Tsai"
 
 VALUE "FileVersion", " "
 
-VALUE "FileDescription", "Tuxboot - Tuxboot Installer - http://tuxboot.sourceforge.net"
+VALUE "FileDescription", "tuxboot - http://tuxboot.sourceforge.net"
 
-VALUE "InternalName", "Tuxboot - Installer"
+VALUE "InternalName", "Tuxboot"
 
-VALUE "LegalCopyright", "Copyright - Geza Kovacs and Thomas Tsai - License - GNU GPL v2+"
+VALUE "LegalCopyright", "Copyright - Geza Kovacs+Thomas Tsai - License - GNU GPL v2+"
 
 VALUE "LegalTrademarks", " "
 
 VALUE "OriginalFilename", "tuxboot.exe"
 
-VALUE "ProductName", "Tuxboot - Installer"
+VALUE "ProductName", "Tuxboot"
 
 VALUE "ProductVersion", " "
 

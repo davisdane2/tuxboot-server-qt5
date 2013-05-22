@@ -2,7 +2,7 @@ TEMPLATE = app
 TARGET = tuxboot
 QMAKE_CXXFLAGS_RELEASE += -g -O2 -fstack-protector --param=ssp-buffer-size=4 -Wformat -Werror=format-security
 win32 {
-QMAKE_LFLAGS_RELEASE += -Wl
+QMAKE_LFLAGS_RELEASE += -Wl,subsystem,windows
 } else {
 QMAKE_LFLAGS_RELEASE += -Wl,-z,relro
 }
@@ -65,4 +65,5 @@ TRANSLATIONS += i18n/tuxboot.ts \
 RESOURCES += tuxboot.qrc
 win32 {
     RESOURCES += tuxboot-windows.qrc
+    RC_FILE = embedfiles/tuxboot-win.rc
 }
