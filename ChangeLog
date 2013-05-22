@@ -1,4 +1,50 @@
+2013-05-21  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update gparted version checker
+
+	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
+
+	update tuxboot.pro and remove tuxboot.qm
+
+2012-08-14  Yu-Chin Tsai  <thomas@nchc.org.tw>
+
+	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
+
+	update tuxboot.pro for windows qt
+
+2012-08-14  unknown  <thomas@WIN-SEQ2MFAB3R1.(none)>
+
+	update tuxboot.pro for windows qt
+
+2012-08-03  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update release script
+
+2012-08-03  thomas  <thomas@debian.localdomain>
+
+	apply buiild-machine
+
+2012-07-31  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update changelog
+
+	update debian/changelog
+
+	update log and release 0.4
+
+2012-07-30  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update version to 0.4
+
+	update for access md5sum file
+
+2012-07-25  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update trac version from sub directory
+
 2012-04-27  Thomas Tsai  <thomas@nchc.org.tw>
+
+	release 0.3
 
 	Merge branch 'master' of ssh://git.code.sf.net/p/tuxboot/git
 
@@ -14,47 +60,45 @@
 
 	update release script
 
-2012-01-31  Thomas Tsai  <thomas@nchc.org.tw>
-
 	update changelog
 
 	release 0.2
 
 	update pro
 
-2012-01-31  unknown  <thomas@WIN-SEQ2MFAB3R1.(none)>
+2012-02-01  unknown  <thomas@WIN-SEQ2MFAB3R1.(none)>
 
 	add sevnz
 
-2011-12-27  Thomas Tsai  <thomas@nchc.org.tw>
+2011-12-28  Thomas Tsai  <thomas@nchc.org.tw>
 
 	ready to release 0.1
 
-2011-12-19  Thomas Tsai  <thomas@nchc.org.tw>
+2011-12-20  Thomas Tsai  <thomas@nchc.org.tw>
 
 	fix linux boot fail
 
-2011-12-14  Thomas Tsai  <thomas@nchc.org.tw>
+2011-12-15  Thomas Tsai  <thomas@nchc.org.tw>
 
 	try to add windows ico
 
-	merge
+2011-12-14  Thomas Tsai  <thomas@nchc.org.tw>
 
-2011-12-13  Thomas Tsai  <thomas@nchc.org.tw>
+	merge
 
 	source of logo
 
 	update log
 
-2011-12-12  Thomas Tsai  <thomas@nchc.org.tw>
+2011-12-13  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update icon
 
-2011-12-12  thomas  <thomas@ubuntu.(none)>
+2011-12-13  thomas  <thomas@ubuntu.(none)>
 
 	package for test done
 
-2011-12-12  Thomas Tsai  <thomas@nchc.org.tw>
+2011-12-13  Thomas Tsai  <thomas@nchc.org.tw>
 
 	app tuxboot.xpm
 
@@ -67,8 +111,6 @@
 2011-10-05  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update for cloudboot
-
-2011-10-04  Thomas Tsai  <thomas@nchc.org.tw>
 
 	initial add cloudbot
 
@@ -106,33 +148,33 @@
 
 	add -f -i option for syslinux
 
-2011-06-13  Thomas Tsai  <thomas@nchc.org.tw>
-
 	update for windows 7 and cloudboot
 
 2011-03-18  thomas  <thomas@thomas-T52.(none)>
 
 	update build script
 
-2011-03-16  Thomas Tsai  <thomas@nchc.org.tw>
+2011-03-17  Thomas Tsai  <thomas@nchc.org.tw>
 
 	translate 中文
 
-2011-03-03  Thomas Tsai  <thomas@nchc.org.tw>
+2011-03-04  Thomas Tsai  <thomas@nchc.org.tw>
 
 	fixbug: retrive clonezilla-alternatice-testing fail
 
-2011-01-19  Thomas Tsai  <thomas@nchc.org.tw>
+2011-01-20  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update build script
 
 	using cygwim based md5sum
 
-2011-01-18  Thomas Tsai  <thomas@nchc.org.tw>
+2011-01-19  Thomas Tsai  <thomas@nchc.org.tw>
 
 	remove moc and uic generated files
 
 	md5sum for all supported distro
+
+2011-01-18  Thomas Tsai  <thomas@nchc.org.tw>
 
 	md5sum support done for windows and linux
 
@@ -146,13 +188,11 @@
 
 	lost some updated files
 
-2011-01-12  Thomas Tsai  <thomas@nchc.org.tw>
-
 	add drbl download path
 
 	fix layout and add some distribution icon
 
-2011-01-09  Thomas Tsai  <thomas@nchc.org.tw>
+2011-01-10  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update interface, remove unnecessary button and layout. bug fix: Ubuntu 10.10 can't start tuxboot add option homepath to replace env home path
 
@@ -160,11 +200,11 @@
 
 	add tuxboot.pro
 
-2010-12-29  Thomas Tsai  <thomas@nchc.org.tw>
+2010-12-30  Thomas Tsai  <thomas@nchc.org.tw>
 
 	add syslinux option -f for harddisk boot
 
-2010-12-23  Thomas Tsai  <thomas@nchc.org.tw>
+2010-12-24  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update version checker
 
@@ -172,13 +212,13 @@
 
 	add -k option for gksu to get right homePath runinst before you install p7zip-full, otherwise, will not going
 
-2010-10-22  Thomas Tsai  <thomas@nchc.org.tw>
+2010-10-23  Thomas Tsai  <thomas@nchc.org.tw>
 
 	add gksudo
 
 	add save iso option, add 7zs type
 
-2010-10-21  Thomas Tsai  <thomas@nchc.org.tw>
+2010-10-22  Thomas Tsai  <thomas@nchc.org.tw>
 
 	rewrite makefile
 
