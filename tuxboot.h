@@ -18,6 +18,7 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 //#include <QtDebug>
 
 #include "ui_tuxboot.h"
+#include "version.h"
 
 #ifdef Q_OS_WIN32
 #define WIN32_LEAN_AND_MEAN

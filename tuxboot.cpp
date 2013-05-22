@@ -182,7 +182,8 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	secondlayer->hide();
 	firstlayer->setEnabled(true);
 	firstlayer->show();
-	this->setWindowTitle("Tuxboot");
+	QString tuxboot_version = QString("Tuxboot %1").arg(VERSION);
+	this->setWindowTitle(tuxboot_version);
 	overwriteall = false;
 	typeselect->addItem(tr("Hard Disk"));
 	typeselect->addItem(tr("USB Drive"));
