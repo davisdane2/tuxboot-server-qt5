@@ -1,4 +1,11 @@
-tuxboot (0.4ubuntu1) UNRELEASED; urgency=low
+tuxboot (0.5ubuntu1) quantal; urgency=low
+
+  * update gparted version parser.
+  * add version number.
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Tue, 31 Jul 2012 16:36:34 +0800
+
+tuxboot (0.4ubuntu1) oneiric; urgency=low
 
   * update for access md5sum file
   * update trac version from sub directory
