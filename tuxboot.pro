@@ -2,7 +2,7 @@ TEMPLATE = app
 TARGET = tuxboot
 QMAKE_CXXFLAGS_RELEASE += -g -O2 -fstack-protector --param=ssp-buffer-size=4 -Wformat -Werror=format-security
 win32 {
-QMAKE_LFLAGS_RELEASE += -Wl,subsystem,windows
+QMAKE_LFLAGS_RELEASE += -Wl,-subsystem,windows
 } else {
 QMAKE_LFLAGS_RELEASE += -Wl,-z,relro
 }
