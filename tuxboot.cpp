@@ -733,6 +733,8 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 		    defaultver = default_arch_files[0];
 		else
 		    defaultver = laestver_file[0];
+	    }else if (laestver_file.count() == 0){
+		printf("unknow version %s\n", qPrintable(laestver));
 	    }else
 		defaultver = laestver_file[0];
 	}
@@ -762,8 +764,11 @@ QString tuxboot::latest_version(QStringList allversion, QString token, QString p
     QList<int> latest_tmp;
     QStringList version_tmp;
     QString allversion_tmp;
+    QString latest_version_let;
     bool ok;
     int max = 0;
+    QString maxx;
+    int latest_tmp_int = 0;
 
     sptoken = token.split("", QString::SkipEmptyParts);
     for (int y = 0; y < sptoken.size(); ++y){
@@ -775,18 +780,22 @@ QString tuxboot::latest_version(QStringList allversion, QString token, QString p
                 if (y < (sptoken.size()-1))
                     if ((sptoken[y] != sptoken[y+1]))
                         allversion_tmp.replace(sptoken[y+1], sptoken[y]);
-                version_tmp = allversion_tmp.split(sptoken[y]);
-                latest_tmp<<version_tmp[0].toInt(&ok, 10);
-            }else{
+            }else
                 allversion_tmp = allversion[i];
-                version_tmp = allversion_tmp.split(sptoken[y]);
-                latest_tmp<<version_tmp[0].toInt(&ok, 10);
-            }
+            
+	    version_tmp = allversion_tmp.split(sptoken[y]);
+
+	    //latest_tmp<<version_tmp[0].toInt(&ok, 10);
+	    latest_tmp_int = version_tmp[0].toInt(&ok, 16);
+	    if(ok == true){
+		latest_tmp<<latest_tmp_int;
+	    }
         }
         for (int i = 0; i < latest_tmp.size(); ++i){
             max = qMax(max, latest_tmp[i]);
         }
-        latest<<QString("%1").arg(max);
+	maxx.setNum(max, 16);
+        latest<<QString("%1").arg(maxx);
         if (pattern.length() == 0)
             pattern = QString("%1%2").arg(latest[y]).arg(sptoken[y]);
         else
@@ -796,19 +805,25 @@ QString tuxboot::latest_version(QStringList allversion, QString token, QString p
     ///last token
     latest_tmp.clear();
     max = 0;
+    latest_tmp_int = 0;
     for (int i = 0; i < allversion.size(); ++i){
         if (allversion[i].startsWith(pattern) && (pattern.length() > 0)){
             allversion_tmp = allversion[i].mid(pattern.length());
-            latest_tmp<<allversion_tmp.toInt(&ok, 10);
+	    latest_version_let = allversion_tmp;
+	    
 	} else {
-	    latest_tmp<<allversion[i].toInt(&ok, 10);
+	    latest_version_let = allversion[i];
         }
+	latest_tmp_int = latest_version_let.toInt(&ok, 16);
+	if (ok == true)
+	    latest_tmp << latest_tmp_int;
+
     }
     for (int i = 0; i < latest_tmp.size(); ++i){
         max = qMax(max, latest_tmp[i]);
     }
-    pattern = QString("%1%2").arg(pattern).arg(max);
-
+    maxx.setNum(max, 16);
+    pattern = QString("%1%2").arg(pattern).arg(maxx);
     return pattern;
 }
 
