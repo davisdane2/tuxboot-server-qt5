@@ -1,3 +1,9 @@
+tuxboot (0.6ubuntu1) quantal; urgency=low
+
+  * update for gparted parser
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Mon, 14 Oct 2013 17:35:53 +0800
+
 tuxboot (0.5ubuntu1) quantal; urgency=low
 
   * update gparted version parser.

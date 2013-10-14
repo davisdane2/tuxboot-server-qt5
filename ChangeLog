@@ -1,3 +1,25 @@
+2013-10-14  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update version to 0.6
+
+	fix gparted-live-0.16.2-1b-amd64.iso
+
+2013-05-22  Thomas Tsai  <thomas@nchc.org.tw>
+
+	update readme
+
+	update pro
+
+	add rcfile
+
+	update deboian version
+
+	add version in title
+
+	update pro for windows build
+
+	update version
+
 2013-05-21  Thomas Tsai  <thomas@nchc.org.tw>
 
 	update gparted version checker
