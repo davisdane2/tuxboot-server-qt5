@@ -89,6 +89,7 @@ void callexternappT::run()
 	#endif
 	#ifdef Q_OS_UNIX
 	QProcess lnexternapp;
+	printf("%s\n", qPrintable(QString("%1 %2").arg(execFile).arg(execParm)));
 	lnexternapp.start(QString("%1 %2").arg(execFile).arg(execParm));
 	lnexternapp.waitForFinished(-1);
 	retnValu = QString(lnexternapp.readAll());
@@ -227,6 +228,10 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 		sfdiskcommand = "/sbin/sfdisk";
 	else
 		sfdiskcommand = locatecommand("sfdisk", tr("either"), "util-linux");
+	if (QFile::exists("/bin/bash"))
+		bashcommand = "/bin/bash";
+	else
+		bashcommand = locatecommand("bash", tr("either"), "util-linux");
 	if (QFile::exists("/lib/udev/vol_id"))
 		volidcommand = "/lib/udev/vol_id";
 	else
@@ -240,7 +245,7 @@ bool tuxboot::ubninitialize(QList<QPair<QString, QString> > oppairs)
 	}
 	else
 		blkidcommand = "/sbin/blkid";
-	locatecommand("mtools", tr("USB Drive"), "mtools");
+		locatecommand("mtools", tr("USB Drive"), "mtools");
 		syslinuxcommand = "/usr/bin/ubnsylnx";
 		extlinuxcommand = "/usr/bin/ubnexlnx";
 	#ifdef NOSTATIC
@@ -424,7 +429,7 @@ QStringList tuxboot::listsanedrives()
 					{
 						if (!volidcommand.isEmpty())
 						{
-							if (QString(callexternapp(volidcommand, QString("-t %2").arg(usbfileinfoL.at(i).canonicalFilePath()))).contains(QRegExp("(vfat|ext2|ext3|ext4)")))
+							if (QString(callexternapp(volidcommand, QString("-t %2").arg(usbfileinfoL.at(i).canonicalFilePath()))).contains(QRegExp("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
 								fulldrivelist.append(usbfileinfoL.at(i).canonicalFilePath());
 						}
 						else
@@ -432,7 +437,7 @@ QStringList tuxboot::listsanedrives()
 							QString tstrblk = QString(callexternapp(blkidcommand, QString("-s TYPE %2").arg(usbfileinfoL.at(i).canonicalFilePath())));
 							if (tstrblk.contains('='))
 							{
-								if (tstrblk.section('=', -1, -1).remove('"').contains(QRegExp("(vfat|ext2|ext3|ext4)")))
+								if (tstrblk.section('=', -1, -1).remove('"').contains(QRegExp("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
 									fulldrivelist.append(usbfileinfoL.at(i).canonicalFilePath());
 							}
 						}
@@ -3759,31 +3764,31 @@ void tuxboot::runinstusb()
 {
 	this->tprogress->setValue(this->tprogress->maximum()/3);
 	#ifdef Q_OS_WIN32
-	QString sysltfloc;
-	#ifdef CLONEZILLA
+		QString sysltfloc;
+		#ifdef CLONEZILLA
 
-	QString specSyslinux = QString("%1utils\\win32\\syslinux.exe").arg(targetPath);
-	if (QFile::exists(specSyslinux)){
-	    sysltfloc = instTempfl("specSyslinux", "exe");
-	}
-	pdesc1->setText(tr("Running special %1 on %2").arg(specSyslinux).arg(targetDev));
-	#else
-	sysltfloc = instTempfl("syslinux.exe", "exe");
-	pdesc1->setText(tr("Running syslinux %1 on %2").arg(sysltfloc).arg(targetDev));
-	#endif
-	callexternapp(sysltfloc, QString("-mafi %1").arg(targetDev));
-	//rmFile(sysltfloc);
+			QString specSyslinux = QString("%1utils\\win32\\syslinux.exe").arg(targetPath);
+			if (QFile::exists(specSyslinux)){
+			    sysltfloc = instTempfl("specSyslinux", "exe");
+			}
+			pdesc1->setText(tr("Running special %1 on %2").arg(specSyslinux).arg(targetDev));
+		#else
+			sysltfloc = instTempfl("syslinux.exe", "exe");
+			pdesc1->setText(tr("Running syslinux %1 on %2").arg(sysltfloc).arg(targetDev));
+		#endif
+		callexternapp(sysltfloc, QString("-mafi %1").arg(targetDev));
+		//rmFile(sysltfloc);
 	#endif
 	#ifdef STATICLINUX
-	if (QFile::exists(syslinuxcommand))
-		rmFile(syslinuxcommand);
-	instIndvfl("ubnsylnx", syslinuxcommand);
-	QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
-//	chmod(syslinuxcommand, S_IRUSR|S_IRGRP|S_IROTH|S_IRWXU);
-	if (QFile::exists(extlinuxcommand))
-	    rmFile(extlinuxcommand);
-	instIndvfl("ubnexlnx", extlinuxcommand);
-	QFile::setPermissions(extlinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
+		if (QFile::exists(syslinuxcommand))
+			rmFile(syslinuxcommand);
+		instIndvfl("ubnsylnx", syslinuxcommand);
+		QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
+		//	chmod(syslinuxcommand, S_IRUSR|S_IRGRP|S_IROTH|S_IRWXU);
+		if (QFile::exists(extlinuxcommand))
+		    rmFile(extlinuxcommand);
+		instIndvfl("ubnexlnx", extlinuxcommand);
+		QFile::setPermissions(extlinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
 	#endif
 	#ifdef Q_OS_UNIX
 		isext2 = false;
@@ -3801,27 +3806,22 @@ void tuxboot::runinstusb()
 					isext2 = true;
 			}
 		}
-		if (isext2)
+
+	        QString specMakebootlinux = QString("%1/utils/linux/makeboot.sh").arg(targetPath);
+		if (QFile::exists(specMakebootlinux)){
+			callexternapp(bashcommand, QString("%1 -b %2").arg(specMakebootlinux, targetDev));
+			pdesc1->setText(tr("Running makeboot %1 on %2").arg(specMakebootlinux).arg(targetDev));
+			
+			fininstall();
+		}
+		else if (isext2)
 		{
 			pdesc1->setText(tr("Installing extlinux to %1").arg(targetDev));
 			callexternapp(extlinuxcommand, QString("-i %1").arg(targetPath));
 		}
 		else
-		{
-			#ifdef CLONEZILLA
-		        QString specSyslinux = QString("%1/utils/linux/syslinux").arg(targetPath);
-			if (QFile::exists(specSyslinux)){
-				syslinuxcommand = instTempfl("specSyslinux", "clonezilla-syslinux");
-				QFile::setPermissions(syslinuxcommand, QFile::ReadOwner|QFile::ExeOwner|QFile::ReadGroup|QFile::ExeGroup|QFile::ReadOther|QFile::ExeOther|QFile::WriteOwner);
-				pdesc1->setText(tr("Running special syslinux %1 on %2").arg(syslinuxcommand).arg(targetDev));
-				callexternapp(syslinuxcommand, QString(" -f -i %1").arg(targetDev));
-				
-				rmFile(syslinuxcommand);
-				fininstall();
-			}
-			#endif
 				callexternapp(syslinuxcommand, targetDev);
-		}
+
 	if (rawtargetDev != targetDev)
 	{
 	//printf("%s\n", qPrintable(rawtargetDev));

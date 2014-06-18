@@ -380,13 +380,13 @@ p, li { white-space: pre-wrap; }
            <property name="leftMargin">
             <number>300</number>
            </property>
-           <item>
+           <!-- item>
             <widget class="QPushButton" name="frebootbutton">
              <property name="text">
               <string>Reboot Now</string>
              </property>
             </widget>
-           </item>
+           </item -->
            <item>
             <widget class="QPushButton" name="fexitbutton">
              <property name="text">
@@ -536,8 +536,8 @@ p, li { white-space: pre-wrap; }
   <tabstop>driveselect</tabstop>
   <tabstop>okbutton</tabstop>
   <tabstop>cancelbutton</tabstop>
-  <tabstop>frebootbutton</tabstop>
   <tabstop>fexitbutton</tabstop>
+  <!-- tabstop>frebootbutton</tabstop -->
   <tabstop>intromessage</tabstop>
   <tabstop>rebootmsgtext</tabstop>
  </tabstops>

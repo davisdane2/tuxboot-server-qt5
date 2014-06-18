@@ -1,12 +1,16 @@
 [Desktop Entry]
 Version=1.0
 Name=Tuxboot
-Comment=Tool for creating Live USB drives
+Comment=Tool for creating Live dUSB drives
 Categories=Application;System;
-Exec=/usr/bin/tuxboot
+#Exec=/usr/bin/tuxboot
+Exec=tuxboot-pkexec
 Terminal=false
 Type=Application
 Name[en_US]=Tuxboot
 GenericName[en_US]=Tuxboot
 Comment[en_US]=Tool for creating Live USB drives
 Icon=tuxboot
+StartupNotify=true
+X-Ubuntu-Gettext-Domain=tuxboot
+X-GNOME-FullName=Tuxboot Live creator

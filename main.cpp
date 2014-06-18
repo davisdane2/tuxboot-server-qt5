@@ -302,6 +302,15 @@ int main(int argc, char **argv)
 			}
                         argsconc += "'rootcheck=no' ";
                         argsconc += QString("\"homepath=%1\" ").arg(current_home_path);
+			/* markup by Ceasar
+			QString pkexeclocation = checkforgraphicalsu("pkexec");
+			if (pkexeclocation != "REQCNOTFOUND")
+			{
+				printf("%s\n", qPrintable(QString("%1 env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY  %2 %3").arg(pkexeclocation).arg(app.applicationFilePath()).arg(argsconc)));
+                                QProcess::startDetached(QString("%1 env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY  %2 %3").arg(pkexeclocation).arg(app.applicationFilePath()).arg(argsconc));
+				return 0;
+			}
+			*/
 			QString gksudolocation = checkforgraphicalsu("gksudo");
 			if (gksudolocation != "REQCNOTFOUND")
 			{
@@ -314,9 +323,6 @@ int main(int argc, char **argv)
 			QString gksulocation = checkforgraphicalsu("gksu");
 			if (gksulocation != "REQCNOTFOUND")
 			{
-                                //note: disable -k option for bug with ubuntu 10.10.; get HOME before su to avoid HOME path changed
-                                //QString suOption = "-k";
-                                //QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksulocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
                                 QProcess::startDetached(QString("%1 %2 %3").arg(gksulocation).arg(app.applicationFilePath()).arg(argsconc));
 				return 0;
 			}

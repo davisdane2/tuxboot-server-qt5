@@ -144,6 +144,7 @@ public:
 	QString fdiskcommand;
 	QString dfcommand;
 	QString sfdiskcommand;
+	QString bashcommand;
 	QString blkidcommand;
 	QString volidcommand;
 	QString syslinuxcommand;
