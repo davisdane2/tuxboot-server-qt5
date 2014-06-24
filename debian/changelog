@@ -1,3 +1,11 @@
+tuxboot (0.7ubuntu1) UNRELEASED; urgency=medium
+
+  * update for makeboot process in Linux
+  * fix ext2-4 bootable issue
+  * add to create bootable flash with partition in NTFS, Btrfs, XFS
+
+ -- Ceasar Sun <ceasar.sun@gmail.com>  Tue, 24 Jun 2014 11:37:47 +0800
+
 tuxboot (0.6ubuntu1) quantal; urgency=low
 
   * update for gparted parser
