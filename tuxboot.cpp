@@ -610,11 +610,10 @@ QStringList tuxboot::update_info(){
 QString tuxboot::update_dist_version(){
 
     QString sub_directory = "";
-    QStringList newversion;
-    return update_dist_version(sub_directory, newversion);
+    return update_dist_version(sub_directory);
 
 }
-QString tuxboot::update_dist_version(QString sub_directory, QStringList newversion)
+QString tuxboot::update_dist_version(QString sub_directory)
 {
     QString nameDistro = distroselect->currentText();
     QString targetfile = randtmpfile::getrandfilename(ubntmpf, "html");
@@ -636,7 +635,6 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     updateInfo = update_info();
     QString fileurl = updateInfo[0];
     QRegExp rx(updateInfo[1]);
-    int vercount = 10;
 
     if (sub_directory.length() > 0)
 	fileurl = QString("%1/%2").arg(fileurl).arg(sub_directory);
@@ -662,7 +660,7 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	    if (sub_directory != "parent directory"){
 		//printf("not parent %s\n", qPrintable(sub_directory));
 		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
-		QString ver = update_dist_version(sub_directory, newversion);
+		QString ver = update_dist_version(sub_directory);
 	    }
 
 	} else if (sub_directory_rx_apache2.indexIn(line) != -1){
@@ -670,14 +668,14 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	    if (sub_directory != "parent directory"){
 		//printf("not parent %s\n", qPrintable(sub_directory));
 		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
-		QString ver = update_dist_version(sub_directory, newversion);
+		QString ver = update_dist_version(sub_directory);
 	    }
 	}
 
         if (rx.indexIn(line) != -1){
 	    isoname = QString("%1").arg(rx.cap(1));
 
-	    //printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
+	   // printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
 	    md5hash.insert(isoname, fileurl);
 
 	    if(allfiles.contains(isoname) == false)
@@ -686,7 +684,6 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     }
     file.close();
     file.remove();
-
 
     /// sort and update menu
     int distroIndex = distroselect->currentIndex();
@@ -700,7 +697,7 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 
 	foreach (eachiso, allfiles){
 	    dverL<<eachiso;
-	    //printf("iso %s\n", qPrintable(eachiso));
+	   // printf("iso %s\n", qPrintable(eachiso));
 	}
 
 	if (defaultver.length() <= 0)
