@@ -601,7 +601,7 @@ QStringList tuxboot::update_info(){
 	regexp = ">gparted-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "gparted-live-testing"){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/testing/");
-	token = "..-";
+	token = "";
 	pattern = "";
 	regexp = ">gparted-live-(.*)-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_stable"){
