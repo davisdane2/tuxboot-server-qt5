@@ -1,6 +1,8 @@
 #!/bin/bash
 base_path="/home/thomas/package/tuxboot/source"
 release_path="/home/thomas/package/tuxboot/tuxboot-release/"
+mkdir -p $base_path
+mkdir -p $release_path
 pushd $base_path
 rvern=`cat $base_path/version`
 make clean
