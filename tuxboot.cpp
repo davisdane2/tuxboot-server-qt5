@@ -89,7 +89,7 @@ void callexternappT::run()
 	#endif
 	#ifdef Q_OS_UNIX
 	QProcess lnexternapp;
-	printf("%s\n", qPrintable(QString("%1 %2").arg(execFile).arg(execParm)));
+	//printf("%s\n", qPrintable(QString("%1 %2").arg(execFile).arg(execParm)));
 	lnexternapp.start(QString("%1 %2").arg(execFile).arg(execParm));
 	lnexternapp.waitForFinished(-1);
 	retnValu = QString(lnexternapp.readAll());
@@ -570,62 +570,40 @@ QStringList tuxboot::update_info(){
     QString nameDistro = distroselect->currentText();
     QStringList updateInfo;
     QString fileurl;
-    QString token;
-    QString pattern;
     QString regexp;
 
     if (nameDistro == "clonezilla_live_stable"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/stable/");
-	token = "..-";
-	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_testing"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/testing/");
-	token = "..-";
-	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_alternative"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/alternative/stable/");
-	token = "";
-	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*).iso</a>";
     }else if (nameDistro == "clonezilla_live_alternative_testing"){
 	fileurl = QString("http://free.nchc.org.tw/clonezilla-live/alternative/testing/");
-	token = "";
-	pattern = "";
-	regexp = ">clonezilla-live-(.*)-(.*).iso</a>";
+	regexp = ">clonezilla-live-(.*).iso</a>";
     }else if (nameDistro == "gparted-live-stable"){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/stable/");
-	token = "..-";
-	pattern = "";
-	regexp = ">gparted-live-(.*)-(.*).iso</a>";
+	regexp = ">gparted-live-(.*).iso</a>";
     }else if (nameDistro == "gparted-live-testing"){
 	fileurl = QString("http://free.nchc.org.tw/gparted-live/testing/");
-	token = "";
-	pattern = "";
-	regexp = ">gparted-live-(.*)-(.*).iso</a>";
+	regexp = ">gparted-live-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_stable"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/stable/");
-	token = "..-";
-	pattern = "";
-	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
+	regexp = ">drbl-live-xfce-(.*).iso</a>";
     }else if (nameDistro == "drbl_live_testing"){
 	fileurl = QString("http://free.nchc.org.tw/drbl-live/testing/");
-	token = "..-";
-	pattern = "";
-	regexp = ">drbl-live-xfce-(.*)-(.*).iso</a>";
+	regexp = ">drbl-live-xfce-(.*).iso</a>";
     }else if (nameDistro == "Cloudboot"){
 	fileurl = QString("http://cloudboot.nchc.org.tw/cloudboot/cloudboot_img/");
-	token = ".";
-	pattern = "";
 	regexp = ">cloudboot_(.*).iso</a>";
 /*    }else{
 	fileurl = "";
-	token = "";
-	pattern = "";
 	regexp = "";*/
     }
-    updateInfo<<fileurl<<token<<pattern<<regexp;
+    updateInfo<<fileurl<<regexp;
     return updateInfo;
 }
 
@@ -651,18 +629,14 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     /*
     ex:
     QString fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
-    QString token = "..-";
-    QString pattern = "";
-    Exp rx("clonezilla-live-(.*)-(486|686|i486|i686|amd64|i686-pae).iso"); /// cap(1) for version, cap(2) for arch
+    Exp rx("clonezilla-live-(.*).iso"); /// cap(1) for isoname
     */
     QRegExp sub_directory_rx_lighttp("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version for lighttp
     QRegExp sub_directory_rx_apache2(".*folder.*<a href=.*>(\\d.*)</a>"); ///  cap(1) is directory and arch text is version for apache2.2
     updateInfo = update_info();
     QString fileurl = updateInfo[0];
-    QString token   = updateInfo[1];
-    QString pattern = updateInfo[2];
-    QRegExp rx(updateInfo[3]);
-    int vercount = 3;
+    QRegExp rx(updateInfo[1]);
+    int vercount = 10;
 
     if (sub_directory.length() > 0)
 	fileurl = QString("%1/%2").arg(fileurl).arg(sub_directory);
@@ -701,14 +675,9 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
 	}
 
         if (rx.indexIn(line) != -1){
-	    if((newversion.contains(rx.cap(1))) == false)
-		newversion<<rx.cap(1);
-	    if (rx.cap(2).length() > 0)
-		isoname = QString("%1-%2").arg(rx.cap(1)).arg(rx.cap(2));
-	    else
-		isoname = QString("%1").arg(rx.cap(1));
+	    isoname = QString("%1").arg(rx.cap(1));
 
-	    //printf("ISO %s at %s\n", qPrintable(isoname), qPrintable(fileurl));
+	    //printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
 	    md5hash.insert(isoname, fileurl);
 
 	    if(allfiles.contains(isoname) == false)
@@ -717,121 +686,40 @@ QString tuxboot::update_dist_version(QString sub_directory, QStringList newversi
     }
     file.close();
     file.remove();
-    /// sort
-    if (vercount > newversion.size())
-	vercount = newversion.size();
+
+
+    /// sort and update menu
     int distroIndex = distroselect->currentIndex();
     QStringList dverL = distroselect->itemData(distroIndex).value<QStringList>();
-    for (int i = 0; i < vercount; ++i){
-	if (laestver.length() != 0){
-	    for (int v = 0; v < newversion.size(); v++){
-		if (newversion[v] == laestver)
-		    newversion.removeAt(v);
-	    }
-	}
-	laestver = latest_version(newversion, token, pattern);
-	laestver_file = allfiles.filter(laestver);
-	if (defaultver.isEmpty()){
-	    if (laestver_file.count() > 1){
-		default_arch_files = laestver_file.filter(default_arch);
-		if (default_arch_files.count() > 0)
-		    defaultver = default_arch_files[0];
-		else
-		    defaultver = laestver_file[0];
-	    }else if (laestver_file.count() == 0){
-		printf("unknow version %s\n", qPrintable(laestver));
-	    }else
-		defaultver = laestver_file[0];
+
+    if (allfiles.count() > 0 ){
+	allfiles.sort();
+	for(int k = 0; k < (allfiles.size()/2); k++) allfiles.swap(k,allfiles.size()-(1+k));
+
+	QString eachiso;
+
+	foreach (eachiso, allfiles){
+	    dverL<<eachiso;
+	    //printf("iso %s\n", qPrintable(eachiso));
 	}
 
-	for (int i = 0; i<laestver_file.size(); ++i){
-	    //dverselect->insertItem(0, laestver_file[i]);//update menu
-	    dverL<<laestver_file[i];
-	}
+	if (defaultver.length() <= 0)
+	    defaultver = allfiles[0];
+
+	dverL.removeDuplicates();
+	distroselect->removeItem(distroIndex);
+	distroselect->insertItem(distroIndex, nameDistro, dverL);
+	distroselect->setCurrentIndex(distroselect->findText(nameDistro));
+	dverselect->setCurrentIndex(dverselect->findText(defaultver));
+	return defaultver;
+
+    } else {
+	
+        return "";
+
     }
-
-    if (defaultver.length() <= 0)
-	defaultver = dverselect->currentText();
-
-    dverL.removeDuplicates();
-    distroselect->removeItem(distroIndex);
-    distroselect->insertItem(distroIndex, nameDistro, dverL);
-    distroselect->setCurrentIndex(distroselect->findText(nameDistro));
-    dverselect->setCurrentIndex(dverselect->findText(defaultver));
-    return defaultver;
 
 }
-
-QString tuxboot::latest_version(QStringList allversion, QString token, QString pattern)
-{
-    QStringList sptoken;
-    QStringList latest;
-    QList<int> latest_tmp;
-    QStringList version_tmp;
-    QString allversion_tmp;
-    QString latest_version_let;
-    bool ok;
-    int max = 0;
-    QString maxx;
-    int latest_tmp_int = 0;
-
-    sptoken = token.split("", QString::SkipEmptyParts);
-    for (int y = 0; y < sptoken.size(); ++y){
-	latest_tmp.clear();
-        max = 0;
-        for (int i = 0; i < allversion.size(); ++i){ ///sort
-            if (allversion[i].startsWith(pattern) && (pattern.length() > 0)){
-                allversion_tmp = allversion[i].mid(pattern.length());
-                if (y < (sptoken.size()-1))
-                    if ((sptoken[y] != sptoken[y+1]))
-                        allversion_tmp.replace(sptoken[y+1], sptoken[y]);
-            }else
-                allversion_tmp = allversion[i];
-            
-	    version_tmp = allversion_tmp.split(sptoken[y]);
-
-	    //latest_tmp<<version_tmp[0].toInt(&ok, 10);
-	    latest_tmp_int = version_tmp[0].toInt(&ok, 16);
-	    if(ok == true){
-		latest_tmp<<latest_tmp_int;
-	    }
-        }
-        for (int i = 0; i < latest_tmp.size(); ++i){
-            max = qMax(max, latest_tmp[i]);
-        }
-	maxx.setNum(max, 16);
-        latest<<QString("%1").arg(maxx);
-        if (pattern.length() == 0)
-            pattern = QString("%1%2").arg(latest[y]).arg(sptoken[y]);
-        else
-            pattern = QString("%1%2%3").arg(pattern).arg(latest[y]).arg(sptoken[y]);
-    }
-
-    ///last token
-    latest_tmp.clear();
-    max = 0;
-    latest_tmp_int = 0;
-    for (int i = 0; i < allversion.size(); ++i){
-        if (allversion[i].startsWith(pattern) && (pattern.length() > 0)){
-            allversion_tmp = allversion[i].mid(pattern.length());
-	    latest_version_let = allversion_tmp;
-	    
-	} else {
-	    latest_version_let = allversion[i];
-        }
-	latest_tmp_int = latest_version_let.toInt(&ok, 16);
-	if (ok == true)
-	    latest_tmp << latest_tmp_int;
-
-    }
-    for (int i = 0; i < latest_tmp.size(); ++i){
-        max = qMax(max, latest_tmp[i]);
-    }
-    maxx.setNum(max, 16);
-    pattern = QString("%1%2").arg(pattern).arg(maxx);
-    return pattern;
-}
-
 
 void tuxboot::on_cancelbutton_clicked()
 {
