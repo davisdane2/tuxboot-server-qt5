@@ -1,6 +1,6 @@
 #!/bin/bash
-base_path="/home/thomas/tuxboot/source"
-release_path="/home/thomas/tuxboot/tuxboot-release/"
+base_path="/home/thomas/work_house/tuxboot/"
+release_path="/home/thomas/work_house/tuxboot/tuxboot-release/"
 mkdir -p $base_path
 mkdir -p $release_path
 pushd $base_path

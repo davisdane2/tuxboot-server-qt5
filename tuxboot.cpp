@@ -675,7 +675,7 @@ QString tuxboot::update_dist_version(QString sub_directory)
         if (rx.indexIn(line) != -1){
 	    isoname = QString("%1").arg(rx.cap(1));
 
-	   // printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
+	    //printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
 	    md5hash.insert(isoname, fileurl);
 
 	    if(allfiles.contains(isoname) == false)
