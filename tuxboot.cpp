@@ -9,59 +9,59 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #include <stdio.h>
 #include "tuxboot.h"
 
-static const QList<QRegExp> ignoredtypesbothRL = QList<QRegExp>()
-<< QRegExp("isolinux.bin$", Qt::CaseInsensitive)
-<< QRegExp("isolinux.cfg$", Qt::CaseInsensitive)
-<< QRegExp("memtest$", Qt::CaseInsensitive)
-<< QRegExp("memtest.bin$", Qt::CaseInsensitive)
-<< QRegExp("memtest86$", Qt::CaseInsensitive)
-<< QRegExp("memtest86.bin$", Qt::CaseInsensitive)
-<< QRegExp("memtest+$", Qt::CaseInsensitive)
-<< QRegExp("memtest+.bin$", Qt::CaseInsensitive)
-<< QRegExp("memtest86+$", Qt::CaseInsensitive)
-<< QRegExp("memtest86+.bin$", Qt::CaseInsensitive)
-<< QRegExp("memtestplus$", Qt::CaseInsensitive)
-<< QRegExp("memtestplus.bin$", Qt::CaseInsensitive)
-<< QRegExp("memtest86plus$", Qt::CaseInsensitive)
-<< QRegExp("memtest86plus.bin$", Qt::CaseInsensitive)
-<< QRegExp("mt86plus$", Qt::CaseInsensitive)
-<< QRegExp("mt86+$", Qt::CaseInsensitive)
-<< QRegExp("mt86.bin$", Qt::CaseInsensitive)
-<< QRegExp("mt86plus.bin$", Qt::CaseInsensitive)
-<< QRegExp("mt86+.bin$", Qt::CaseInsensitive)
-<< QRegExp("system.map$", Qt::CaseInsensitive)
-<< QRegExp(".efimg$", Qt::CaseInsensitive)
-<< QRegExp(".html$", Qt::CaseInsensitive)
-<< QRegExp(".jpg$", Qt::CaseInsensitive)
-<< QRegExp(".png$", Qt::CaseInsensitive)
-<< QRegExp(".pdf$", Qt::CaseInsensitive)
-<< QRegExp(".pcx$", Qt::CaseInsensitive)
-<< QRegExp(".rle$", Qt::CaseInsensitive)
-<< QRegExp(".fnt$", Qt::CaseInsensitive)
-<< QRegExp(".psd$", Qt::CaseInsensitive)
-<< QRegExp(".xcf$", Qt::CaseInsensitive)
-<< QRegExp(".bmp$", Qt::CaseInsensitive)
-<< QRegExp(".svg$", Qt::CaseInsensitive)
-<< QRegExp(".md5$", Qt::CaseInsensitive)
-<< QRegExp(".md5sum$", Qt::CaseInsensitive)
-<< QRegExp(".sha1$", Qt::CaseInsensitive)
-<< QRegExp(".sha1sum$", Qt::CaseInsensitive)
-<< QRegExp(".c32$", Qt::CaseInsensitive)
-<< QRegExp(".sig$", Qt::CaseInsensitive)
-<< QRegExp(".msg$", Qt::CaseInsensitive)
-<< QRegExp(".cat$", Qt::CaseInsensitive)
-<< QRegExp(".txt$", Qt::CaseInsensitive)
-<< QRegExp(".tar$", Qt::CaseInsensitive)
-<< QRegExp(".efi$", Qt::CaseInsensitive)
-<< QRegExp(".exe$", Qt::CaseInsensitive)
-<< QRegExp("system.map", Qt::CaseInsensitive);
+static const QList<QRegularExpression> ignoredtypesbothRL = QList<QRegularExpression>()
+<< QRegularExpression("isolinux.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("isolinux.cfg$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest+$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest+.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86+$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86+.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtestplus$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtestplus.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86plus$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("memtest86plus.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("mt86plus$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("mt86+$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("mt86.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("mt86plus.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("mt86+.bin$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("system.map$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".efimg$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".html$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".jpg$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".png$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".pdf$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".pcx$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".rle$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".fnt$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".psd$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".xcf$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".bmp$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".svg$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".md5$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".md5sum$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".sha1$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".sha1sum$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".c32$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".sig$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".msg$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".cat$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".txt$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".tar$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".efi$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression(".exe$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("system.map", QRegularExpression::CaseInsensitiveOption);
 
-static const QList<QRegExp> ignoredtypeskernelRL = QList<QRegExp>()
-<< QRegExp("initrd.gz$", Qt::CaseInsensitive)
-<< QRegExp("initrd.img$", Qt::CaseInsensitive);
+static const QList<QRegularExpression> ignoredtypeskernelRL = QList<QRegularExpression>()
+<< QRegularExpression("initrd.gz$", QRegularExpression::CaseInsensitiveOption)
+<< QRegularExpression("initrd.img$", QRegularExpression::CaseInsensitiveOption);
 
-static const QList<QRegExp> ignoredtypesinitrdRL = QList<QRegExp>()
-<< QRegExp("bzImage$", Qt::CaseInsensitive);
+static const QList<QRegularExpression> ignoredtypesinitrdRL = QList<QRegularExpression>()
+<< QRegularExpression("bzImage$", QRegularExpression::CaseInsensitiveOption);
 
 void callexternappT::run()
 {
@@ -69,8 +69,7 @@ void callexternappT::run()
 	SHELLEXECUTEINFO ShExecInfo = {0};
 	ShExecInfo.cbSize = sizeof(SHELLEXECUTEINFO);
 	ShExecInfo.fMask = SEE_MASK_NOCLOSEPROCESS;
-	ShExecInfo.hwnd = NULL;
-	if (QSysInfo::WindowsVersion == QSysInfo::WV_NT || QSysInfo::WindowsVersion == QSysInfo::WV_2000 || QSysInfo::WindowsVersion == QSysInfo::WV_XP || QSysInfo::WindowsVersion == QSysInfo::WV_2003 )
+	if (QOperatingSystemVersion::current().type() == QOperatingSystemVersion::Windows && QOperatingSystemVersion::current().majorVersion() >= 6)
 	{
 		ShExecInfo.lpVerb = NULL;
 	}
@@ -90,7 +89,7 @@ void callexternappT::run()
 	#ifdef Q_OS_UNIX
 	QProcess lnexternapp;
 	//printf("%s\n", qPrintable(QString("%1 %2").arg(execFile).arg(execParm)));
-	lnexternapp.start(QString("%1 %2").arg(execFile).arg(execParm));
+	lnexternapp.start(execFile, QStringList() << execParm);
 	lnexternapp.waitForFinished(-1);
 	retnValu = QString(lnexternapp.readAll());
 	#endif
@@ -121,15 +120,7 @@ void copyfileT::run()
 	emit finished();
 }
 
-ubngetrequestheader::ubngetrequestheader(QString urhost, QString urpath)
-{
-	this->setRequest("GET", urpath);
-	this->setValue("HOST", urhost);
-	this->setValue("User-Agent", "tuxboot/1.1.1");
-//	this->setValue("User-Agent", "Wget/1.10.2");
-	this->setValue("Accept", "*/*");
-	this->setValue("Connection", "Keep-Alive");
-}
+
 
 randtmpfile::randtmpfile(QString rfpath, QString rfextn)
 {
@@ -139,15 +130,15 @@ randtmpfile::randtmpfile(QString rfpath, QString rfextn)
 
 QString randtmpfile::getrandfilename(QString rfpath, QString rfextn)
 {
-	qsrand((unsigned int)time(0));
-	QString basefn = QString("%1un%2.%3").arg(rfpath).arg(qrand() % 999999).arg(rfextn);
+	QString basefn = QString("%1un%2.%3").arg(rfpath).arg(QRandomGenerator::global()->generate() % 999999).arg(rfextn);
 	while (QFile::exists(basefn))
 	{
-		basefn = QString("%1%2.%3").arg(rfpath).arg(qrand() % 999999).arg(rfextn);
+		basefn = QString("%1%2.%3").arg(rfpath).arg(QRandomGenerator::global()->generate() % 999999).arg(rfextn);
 	}
 	return basefn;
 }
 
+/*
 void nDirListStor::sAppendSelfUrlInfoList(QUrlInfo curDirUrl)
 {
 	if (curDirUrl.isValid() && curDirUrl.isReadable() && curDirUrl.isFile() && curDirUrl.size() > nMinFileSizeBytes && curDirUrl.size() < nMaxFileSizeBytes)
@@ -159,6 +150,7 @@ void nDirListStor::sAppendSelfUrlInfoList(QUrlInfo curDirUrl)
 		nDirFileListSL.append(curDirUrl.name());
 	}
 }
+*/
 
 tuxboot::tuxboot(QWidget *parent)
 	: QWidget(parent)
@@ -425,11 +417,11 @@ QStringList tuxboot::listsanedrives()
 //                    {
 //                        fulldrivelist.append(usbfileinfoL.at(i).canonicalFilePath());
 //                    }
-					if (usbfileinfoL.at(i).fileName().contains(QRegExp("^usb-\\S{1,}$")))
+					if (usbfileinfoL.at(i).fileName().contains(QRegularExpression("^usb-\\S{1,}$")))
 					{
 						if (!volidcommand.isEmpty())
 						{
-							if (QString(callexternapp(volidcommand, QString("-t %2").arg(usbfileinfoL.at(i).canonicalFilePath()))).contains(QRegExp("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
+							if (QString(callexternapp(volidcommand, QString("-t %2").arg(usbfileinfoL.at(i).canonicalFilePath()))).contains(QRegularExpression("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
 								fulldrivelist.append(usbfileinfoL.at(i).canonicalFilePath());
 						}
 						else
@@ -437,7 +429,7 @@ QStringList tuxboot::listsanedrives()
 							QString tstrblk = QString(callexternapp(blkidcommand, QString("-s TYPE %2").arg(usbfileinfoL.at(i).canonicalFilePath())));
 							if (tstrblk.contains('='))
 							{
-								if (tstrblk.section('=', -1, -1).remove('"').contains(QRegExp("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
+								if (tstrblk.section('=', -1, -1).remove('"').contains(QRegularExpression("(vfat|ext2|ext3|ext4|ntfs|btrfs|xfs|ufs|ffs)")))
 									fulldrivelist.append(usbfileinfoL.at(i).canonicalFilePath());
 							}
 						}
@@ -630,11 +622,11 @@ QString tuxboot::update_dist_version(QString sub_directory)
     QString fileurl = QString("http://sourceforge.net/projects/clonezilla/files/%1").arg(nameDistro);
     Exp rx("clonezilla-live-(.*).iso"); /// cap(1) for isoname
     */
-    QRegExp sub_directory_rx_lighttp("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version for lighttp
-    QRegExp sub_directory_rx_apache2(".*folder.*<a href=.*>(\\d.*)</a>"); ///  cap(1) is directory and arch text is version for apache2.2
+    QRegularExpression sub_directory_rx_lighttp("<a href=.*>(\\d.*)</a>.*Directory"); ///  cap(1) is directory and arch text is version for lighttp
+    QRegularExpression sub_directory_rx_apache2(".*folder.*<a href=.*>(\\d.*)</a>"); ///  cap(1) is directory and arch text is version for apache2.2
     updateInfo = update_info();
     QString fileurl = updateInfo[0];
-    QRegExp rx(updateInfo[1]);
+    QRegularExpression rx(updateInfo[1]);
 
     if (sub_directory.length() > 0)
 	fileurl = QString("%1/%2").arg(fileurl).arg(sub_directory);
@@ -651,29 +643,27 @@ QString tuxboot::update_dist_version(QString sub_directory)
 
         QString line = file.readLine();
 	QString isoname;
-        rx.setMinimal(true);
-	sub_directory_rx_lighttp.setMinimal(true);
-	sub_directory_rx_apache2.setMinimal(true);
-		
-	if (sub_directory_rx_lighttp.indexIn(line) != -1){
-	    sub_directory = QString("%1").arg(sub_directory_rx_lighttp.cap(1));
-	    if (sub_directory != "parent directory"){
-		//printf("not parent %s\n", qPrintable(sub_directory));
-		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
-		QString ver = update_dist_version(sub_directory);
-	    }
+        QRegularExpressionMatch match = sub_directory_rx_lighttp.match(line);
+		if (match.hasMatch()){
+		    sub_directory = match.captured(1);
+		    if (sub_directory != "parent directory"){
+			//printf("not parent %s\n", qPrintable(sub_directory));
+			// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
+			QString ver = update_dist_version(sub_directory);
+		    }
 
-	} else if (sub_directory_rx_apache2.indexIn(line) != -1){
-	    sub_directory = QString("%1").arg(sub_directory_rx_apache2.cap(1));
-	    if (sub_directory != "parent directory"){
-		//printf("not parent %s\n", qPrintable(sub_directory));
-		// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
-		QString ver = update_dist_version(sub_directory);
-	    }
-	}
+		} else if (match = sub_directory_rx_apache2.match(line); match.hasMatch()){
+		    sub_directory = match.captured(1);
+		    if (sub_directory != "parent directory"){
+			//printf("not parent %s\n", qPrintable(sub_directory));
+			// for debug print //printf("not parent %s clear %i index %i\n", qPrintable(sub_directory), clear, index);
+			QString ver = update_dist_version(sub_directory);
+		    }
+		}
 
-        if (rx.indexIn(line) != -1){
-	    isoname = QString("%1").arg(rx.cap(1));
+        match = rx.match(line);
+        if (match.hasMatch()){
+	    isoname = match.captured(1);
 
 	    //printf("ISO %s at %s %s\n", qPrintable(isoname), qPrintable(fileurl), qPrintable(line));
 	    md5hash.insert(isoname, fileurl);
@@ -1333,7 +1323,7 @@ QString tuxboot::getfullarchivepath(QString relativefilepath, QStringList archiv
 			curarchiveitem = QString("/%1").arg(curarchiveitem);
 //		if (!curarchiveitem.endsWith('/'))
 //			curarchiveitem = QString("%1/").arg(curarchiveitem);
-		if (curarchiveitem.contains(QRegExp(relativefilepath+"$", Qt::CaseInsensitive)))
+		if (curarchiveitem.contains(QRegularExpression(relativefilepath+"$", QRegularExpression::CaseInsensitiveOption)))
 			pfoundmatches.append(curarchiveitem);
 	}
 	if (pfoundmatches.isEmpty())
@@ -1344,14 +1334,14 @@ QString tuxboot::getfullarchivepath(QString relativefilepath, QStringList archiv
 	}
 }
 
-QString tuxboot::filteroutlist(QString listofdata, QList<QRegExp> listofmatches)
+QString tuxboot::filteroutlist(QString listofdata, QList<QRegularExpression> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return "";
 	return filteroutlist(QStringList() << listofdata, listofmatches);
 }
 
-QString tuxboot::filteroutlist(QStringList listofdata, QList<QRegExp> listofmatches)
+QString tuxboot::filteroutlist(QStringList listofdata, QList<QRegularExpression> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return "";
@@ -1362,7 +1352,7 @@ QString tuxboot::filteroutlist(QStringList listofdata, QList<QRegExp> listofmatc
 		return "";
 }
 
-QStringList tuxboot::filteroutlistL(QStringList listofdata, QList<QRegExp> listofmatches)
+QStringList tuxboot::filteroutlistL(QStringList listofdata, QList<QRegularExpression> listofmatches)
 {
 	if (listofdata.isEmpty())
 		return QStringList();
@@ -1418,7 +1408,7 @@ void tuxboot::extractiso(QString isofile, QString exoutputdir)
 		quint64 isofileSizeThreeFourth = isofileSizeOneFourth * 3;
 		for (int i = 0; i < listfilesizedirpair.first.first.size() && i < listfilesizedirpair.first.second.size(); ++i)
 		{
-			if (listfilesizedirpair.first.first.at(i).contains(QRegExp(".iso$", Qt::CaseInsensitive)))
+			if (listfilesizedirpair.first.first.at(i).contains(QRegularExpression(".iso$", QRegularExpression::CaseInsensitiveOption)))
 			{
 				if (foundiso)
 					break;
@@ -1536,7 +1526,7 @@ void tuxboot::extractiso(QString isofile, QString exoutputdir)
 	QTextStream ubnpathlS(&ubnpathlF);
 	for (int i = createdpaths.size() - 1; i > -1; i--)
 	{
-		ubnpathlS << createdpaths.at(i) << endl;
+		ubnpathlS << createdpaths.at(i) << Qt::endl;
 	}
 	ubnpathlF.close();
 	QStringList extractedfiles = extractallfiles(isofile, targetDrive, listfilesizedirpair.first, filepathnames);
@@ -1549,7 +1539,7 @@ void tuxboot::extractiso(QString isofile, QString exoutputdir)
 	QTextStream ubnfilelS(&ubnfilelF);
 	for (int i = 0; i < extractedfiles.size(); ++i)
 	{
-		ubnfilelS << extractedfiles.at(i) << endl;
+		ubnfilelS << extractedfiles.at(i) << Qt::endl;
 	}
 	ubnfilelF.close();
 #ifdef CLONEZILLA
@@ -1640,7 +1630,7 @@ void tuxboot::extractiso_krd10(QString isofile, QString exoutputdir)
 	QTextStream ubnpathlS(&ubnpathlF);
 	for (int i = createdpaths.size() - 1; i > -1; i--)
 	{
-		ubnpathlS << createdpaths.at(i) << endl;
+		ubnpathlS << createdpaths.at(i) << Qt::endl;
 	}
 	ubnpathlF.close();
 	QStringList extractedfiles = extractallfiles(isofile, targetDrive, bootfiles, listfilesizedirpair.first.first);
@@ -1665,7 +1655,7 @@ void tuxboot::extractiso_krd10(QString isofile, QString exoutputdir)
 	QTextStream ubnfilelS(&ubnfilelF);
 	for (int i = 0; i < extractedfiles.size(); ++i)
 	{
-		ubnfilelS << extractedfiles.at(i) << endl;
+		ubnfilelS << extractedfiles.at(i) << Qt::endl;
 	}
 	ubnfilelF.close();
 	rmFile(isofile);
@@ -1753,9 +1743,9 @@ QString tuxboot::getgrubcfgargs(QString cfgfile)
 		{
 			cfgfileCL = cfgfileCL.left(cfgfileCL.indexOf("#")).trimmed();
 		}
-		if (cfgfileCL.contains(QRegExp("^kernel\\s{1,}\\S{1,}\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^kernel\\s{1,}\\S{1,}\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegExp("^kernel\\s{1,}\\S{1,}\\s{1,}", Qt::CaseInsensitive)));
+			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegularExpression("^kernel\\s{1,}\\S{1,}\\s{1,}", QRegularExpression::CaseInsensitiveOption)));
 		}
 	}
 	return "";
@@ -1782,7 +1772,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 		{
 			cfgfileCL = cfgfileCL.left(cfgfileCL.indexOf("#")).trimmed();
 		}
-		if (cfgfileCL.contains(QRegExp("^title\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^title\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -1793,23 +1783,23 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 				kernelpassed = false;
 			}
-			titleandparams.first[curindex] = QString(cfgfileCL).remove("title", Qt::CaseInsensitive).trimmed();
+			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegularExpression("title", QRegularExpression::CaseInsensitiveOption)).trimmed();
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^initrd\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^initrd\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^initrd", Qt::CaseInsensitive)).trimmed());
+			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^initrd", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.second.at(curindex).isEmpty())
 //				kernelandinitrd.second[curindex] = initrdLoc;
 			continue;
 		}
-//		if (cfgfileCL.contains(QRegExp("^module\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+//		if (cfgfileCL.contains(QRegularExpression("^module\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 //		{
-//			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^module", Qt::CaseInsensitive)).trimmed());
+//			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^module", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.second.at(curindex).isEmpty())
 //				kernelandinitrd.second[curindex] = initrdLoc;
 //		}
-		if (cfgfileCL.contains(QRegExp("^kernel\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^kernel\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -1820,11 +1810,11 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 //				kernelpassed = false;
 			}
-			if (cfgfileCL.contains(QRegExp("^kernel\\s{1,}\\S{1,}\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+			if (cfgfileCL.contains(QRegularExpression("^kernel\\s{1,}\\S{1,}\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 			{
-				titleandparams.second[curindex] = fixkernelbootoptions(QString(cfgfileCL).remove(QRegExp("^kernel\\s{1,}\\S{1,}\\s{1,}", Qt::CaseInsensitive)));
+				titleandparams.second[curindex] = fixkernelbootoptions(QString(cfgfileCL).remove(QRegularExpression("^kernel\\s{1,}\\S{1,}\\s{1,}", QRegularExpression::CaseInsensitiveOption)));
 			}
-			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^kernel", Qt::CaseInsensitive)).trimmed());
+			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^kernel", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.first.at(curindex).isEmpty())
 //				kernelandinitrd.first[curindex] = kernelLoc;
 			kernelpassed = true;
@@ -1836,7 +1826,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 
 QString tuxboot::getFirstTextBlock(QString fulltext)
 {
-	QStringList textblockL = fulltext.split(QRegExp("\\s{1,}")).filter(QRegExp("\\S{1,}"));
+	QStringList textblockL = fulltext.split(QRegularExpression("\\s{1,}")).filter(QRegularExpression("\\S{1,}"));
 	if (textblockL.isEmpty())
 		return "";
 	else
@@ -1866,25 +1856,23 @@ void tuxboot::loadgrub2env(QString cfgfile)
 					cfgfileCL.replace(QString("${%1}").arg(i.key()), i.value());
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".{1,}\"")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".*?\"")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.{1,})\"");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.*?)\"");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
@@ -1922,45 +1910,43 @@ QString tuxboot::getgrub2cfgargs(QString cfgfile, QString archivefile, QStringLi
 					cfgfileCL.replace(QString("${%1}").arg(i.key()), i.value());
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".{1,}\"")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".*?\"")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.{1,})\"");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.*?)\"");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^configfile\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^configfile\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^configfile\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^configfile\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforgrub2includesfile(includesfile, archivefile, archivefileconts, visitedincludes).trimmed();
 			if (!searchincfrs.isEmpty())
 				return searchincfrs;
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^source\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^source\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^source\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^source\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforgrub2includesfile(includesfile, archivefile, archivefileconts, visitedincludes).trimmed();
 			if (!searchincfrs.isEmpty())
 				return searchincfrs;
 		}
-		if (cfgfileCL.contains(QRegExp("^linux\\s{1,}\\S{1,}\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^linux\\s{1,}\\S{1,}\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegExp("^linux\\s{1,}\\S{1,}\\s{1,}", Qt::CaseInsensitive))).remove(QRegExp("initrd=\\S{0,}")).trimmed();
+			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegularExpression("^linux\\s{1,}\\S{1,}\\s{1,}", QRegularExpression::CaseInsensitiveOption))).remove(QRegularExpression("initrd=\\S{0,}")).trimmed();
 		}
 	}
 	return "";
@@ -1997,31 +1983,29 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 					cfgfileCL.replace(QString("${%1}").arg(i.key()), i.value());
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".{1,}\"")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\".*?\"")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.{1,})\"");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}\"(.*?)\"");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
-		if (cfgfileCL.contains(QRegExp("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
+		if (cfgfileCL.contains(QRegularExpression("^set\\s{1,}\\S{1,}\\s{0,}=\\s{0,}\\S{1,}")))
 		{
-			QRegExp setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
-			setrg.indexIn(cfgfileCL);
-			QStringList captxt = setrg.capturedTexts();
-			if (captxt.size() >= 2)
+			QRegularExpression setrg("^set\\s{1,}(\\S{1,})\\s{0,}=\\s{0,}(\\S{1,})");
+			QRegularExpressionMatch match = setrg.match(cfgfileCL);
+			if (match.hasMatch())
 			{
-				grub2vars[captxt.at(captxt.size()-2)] = captxt.at(captxt.size()-1);
+				grub2vars[match.captured(1)] = match.captured(2);
 				continue;
 			}
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^configfile\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^configfile\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^configfile\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^configfile\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforgrub2includesfileL(includesfile, archivefile, archivefileconts, visitedincludes);
 			if (!searchincfrs.first.first.isEmpty())
 			{
@@ -2032,9 +2016,9 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 			}
 			continue;
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^source\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^source\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^source\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^source\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforgrub2includesfileL(includesfile, archivefile, archivefileconts, visitedincludes);
 			if (!searchincfrs.first.first.isEmpty())
 			{
@@ -2045,7 +2029,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 			}
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^menuentry\\s{1,}\".{1,}\"", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^menuentry\\s{1,}\".*?\"", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -2056,23 +2040,23 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 				kernelpassed = false;
 			}
-			titleandparams.first[curindex] = QString(cfgfileCL).remove("menuentry", Qt::CaseInsensitive).remove("\"").remove("{").remove("}").trimmed();
+			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegularExpression("^menuentry", QRegularExpression::CaseInsensitiveOption)).remove("\"").remove("{").remove("}").trimmed();
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^initrd\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^initrd\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^initrd", Qt::CaseInsensitive)).trimmed());
+			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^initrd", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.second.at(curindex).isEmpty())
 //				kernelandinitrd.second[curindex] = initrdLoc;
 			continue;
 		}
-//		if (cfgfileCL.contains(QRegExp("^module\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+//		if (cfgfileCL.contains(QRegularExpression("^module\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 //		{
-//			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^module", Qt::CaseInsensitive)).trimmed());
+//			kernelandinitrd.second[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^module", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.second.at(curindex).isEmpty())
 //				kernelandinitrd.second[curindex] = initrdLoc;
 //		}
-		if (cfgfileCL.contains(QRegExp("^linux\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^linux\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -2083,11 +2067,11 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 //				kernelpassed = false;
 			}
-			if (cfgfileCL.contains(QRegExp("^linux\\s{1,}\\S{1,}\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+			if (cfgfileCL.contains(QRegularExpression("^linux\\s{1,}\\S{1,}\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 			{
-				titleandparams.second[curindex] = fixkernelbootoptions(QString(cfgfileCL).remove(QRegExp("^linux\\s{1,}\\S{1,}\\s{1,}", Qt::CaseInsensitive))).remove(QRegExp("initrd=\\S{0,}")).trimmed();
+				titleandparams.second[curindex] = fixkernelbootoptions(QString(cfgfileCL).remove(QRegularExpression("^linux\\s{1,}\\S{1,}\\s{1,}", QRegularExpression::CaseInsensitiveOption))).remove(QRegularExpression("initrd=\\S{0,}")).trimmed();
 			}
-			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^linux", Qt::CaseInsensitive)).trimmed());
+			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^linux", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.first.at(curindex).isEmpty())
 //				kernelandinitrd.first[curindex] = kernelLoc;
 			kernelpassed = true;
@@ -2112,23 +2096,23 @@ QString tuxboot::getcfgkernargs(QString cfgfile, QString archivefile, QStringLis
 		{
 			cfgfileCL = cfgfileCL.left(cfgfileCL.indexOf("#")).trimmed();
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^include\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^include\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^include\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^include\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforincludesfile(includesfile, archivefile, archivefileconts, visitedincludes).trimmed();
 			if (!searchincfrs.isEmpty())
 				return searchincfrs;
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^append\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^append\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^append\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^append\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforincludesfile(includesfile, archivefile, archivefileconts, visitedincludes).trimmed();
 			if (!searchincfrs.isEmpty())
 				return searchincfrs;
 		}
-		else if (cfgfileCL.contains(QRegExp("^\\s{0,}append\\s{1,}", Qt::CaseInsensitive)))
+		else if (cfgfileCL.contains(QRegularExpression("^\\s{0,}append\\s{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegExp("\\s{0,}append\\s{1,}", Qt::CaseInsensitive)).remove(QRegExp("\\s{0,1}initrd=\\S{0,}", Qt::CaseInsensitive)));
+			return fixkernelbootoptions(QString(cfgfileCL).remove(QRegularExpression("\\s{0,}append\\s{1,}", QRegularExpression::CaseInsensitiveOption)).remove(QRegularExpression("\\s{0,1}initrd=\\S{0,}", QRegularExpression::CaseInsensitiveOption)));
 		}
 	}
 	return "";
@@ -2169,9 +2153,9 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 		{
 			cfgfileCL = cfgfileCL.left(cfgfileCL.indexOf("#")).trimmed();
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^include\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^include\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^include\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^include\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforincludesfileL(includesfile, archivefile, archivefileconts, visitedincludes);
 			if (!searchincfrs.first.first.isEmpty())
 			{
@@ -2182,9 +2166,9 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 			}
 			continue;
 		}
-		if (!archivefileconts.isEmpty() && QRegExp("^append\\s{1,}\\S{1,}.cfg$", Qt::CaseInsensitive).exactMatch(cfgfileCL))
+		if (!archivefileconts.isEmpty() && QRegularExpression("^append\\s{1,}\\S{1,}.cfg$", QRegularExpression::CaseInsensitiveOption).match(cfgfileCL).hasMatch())
 		{
-			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegExp("^append\\s{1,}", Qt::CaseInsensitive))).trimmed();
+			includesfile = QDir::toNativeSeparators(QString(cfgfileCL).remove(QRegularExpression("^append\\s{1,}", QRegularExpression::CaseInsensitiveOption))).trimmed();
 			searchincfrs = searchforincludesfileL(includesfile, archivefile, archivefileconts, visitedincludes);
 			if (!searchincfrs.first.first.isEmpty())
 			{
@@ -2195,18 +2179,18 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 			}
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^menu label\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^menu label\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegExp("^menu label", Qt::CaseInsensitive)).trimmed();
+			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegularExpression("^menu label", QRegularExpression::CaseInsensitiveOption)).trimmed();
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^append\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^append\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
-			QString appendoptsL = QString(cfgfileCL).remove(QRegExp("^append", Qt::CaseInsensitive)).trimmed();
-			if (appendoptsL.contains(QRegExp("initrd=\\S{0,}", Qt::CaseInsensitive)))
+			QString appendoptsL = QString(cfgfileCL).remove(QRegularExpression("^append", QRegularExpression::CaseInsensitiveOption)).trimmed();
+			if (appendoptsL.contains(QRegularExpression("initrd=\\S{0,}", QRegularExpression::CaseInsensitiveOption)))
 			{
-				kernelandinitrd.second[curindex] = getFirstTextBlock(QString(appendoptsL).remove(QRegExp(".{0,}initrd=", Qt::CaseInsensitive)));
-				appendoptsL = QString(appendoptsL).remove(QRegExp("initrd=\\S{0,}", Qt::CaseInsensitive));
+				kernelandinitrd.second[curindex] = getFirstTextBlock(QString(appendoptsL).remove(QRegularExpression(".*?initrd=", QRegularExpression::CaseInsensitiveOption)));
+				appendoptsL = QString(appendoptsL).remove(QRegularExpression("initrd=\\S{0,}", QRegularExpression::CaseInsensitiveOption));
 //				if (kernelandinitrd.second.at(curindex).isEmpty())
 //					kernelandinitrd.second[curindex] = initrdLoc;
 //				else if (!kernelandinitrd.second.at(curindex).contains('/'))
@@ -2215,7 +2199,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 			titleandparams.second[curindex] = fixkernelbootoptions(appendoptsL);
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^label\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^label\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -2226,10 +2210,10 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 				kernelpassed = false;
 			}
-			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegExp("^label", Qt::CaseInsensitive)).trimmed();
+			titleandparams.first[curindex] = QString(cfgfileCL).remove(QRegularExpression("^label", QRegularExpression::CaseInsensitiveOption)).trimmed();
 			continue;
 		}
-		if (cfgfileCL.contains(QRegExp("^kernel\\s{1,}\\S{1,}", Qt::CaseInsensitive)))
+		if (cfgfileCL.contains(QRegularExpression("^kernel\\s{1,}\\S{1,}", QRegularExpression::CaseInsensitiveOption)))
 		{
 			if (kernelpassed)
 			{
@@ -2240,7 +2224,7 @@ QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > tuxboot
 				titleandparams.second.append("");
 //				kernelpassed = false;
 			}
-			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegExp("^kernel", Qt::CaseInsensitive)).trimmed());
+			kernelandinitrd.first[curindex] = getFirstTextBlock(QString(cfgfileCL).remove(QRegularExpression("^kernel", QRegularExpression::CaseInsensitiveOption)).trimmed());
 //			if (kernelandinitrd.first.at(curindex).isEmpty())
 //				kernelandinitrd.first[curindex] = kernelLoc;
 //			else if (!kernelandinitrd.first.at(curindex).contains('/'))
@@ -2374,30 +2358,17 @@ void tuxboot::downloadfile(QString fileurl, QString targetfile)
 		rmFile(targetfile);
 	}
 	QUrl dlurl(fileurl);
-	bool isftp = false;
-	if (dlurl.scheme() == "ftp")
-	{
-		isftp = true;
-	}
-	QHttp dlhttp;
-	QFtp dlftp;
+	QNetworkAccessManager nam;
+	QNetworkRequest req(dlurl);
+	QNetworkReply *reply = nam.get(req);
 	QEventLoop dlewait;
 	pdesc5->setText("");
 	pdesc4->setText(tr("Downloading files, please wait..."));
 	pdesc3->setText(tr("<b>Source:</b> <a href=\"%1\">%1</a>").arg(fileurl));
 	pdesc2->setText(tr("<b>Destination:</b> %1").arg(targetfile));
 	pdesc1->setText(tr("<b>Downloaded:</b> 0 bytes"));
-	QString realupath = QString(fileurl).remove(0, fileurl.indexOf(QString("://%1").arg(dlurl.host())) + QString("://%1").arg(dlurl.host()).length());
-	if (isftp)
-	{
-		connect(&dlftp, SIGNAL(done(bool)), &dlewait, SLOT(quit()));
-		connect(&dlftp, SIGNAL(dataTransferProgress(qint64, qint64)), this, SLOT(dlprogressupdate64(qint64, qint64)));
-	}
-	else
-	{
-		connect(&dlhttp, SIGNAL(done(bool)), &dlewait, SLOT(quit()));
-		connect(&dlhttp, SIGNAL(dataReadProgress(int, int)), this, SLOT(dlprogressupdate(int, int)));
-	}
+	connect(reply, SIGNAL(downloadProgress(qint64,qint64)), this, SLOT(dlprogressupdate64(qint64,qint64)));
+	connect(reply, SIGNAL(finished()), &dlewait, SLOT(quit()));
 	QFile dloutfile;
 	if (installType == tr("USB Drive"))
 	{
@@ -2408,38 +2379,8 @@ void tuxboot::downloadfile(QString fileurl, QString targetfile)
 		dloutfile.setFileName(targetfile);
 	}
 	dloutfile.open(QIODevice::WriteOnly);
-	if (isftp)
-	{
-		dlftp.connectToHost(dlurl.host());
-		dlftp.login();
-		dlftp.get(realupath, &dloutfile);
-	}
-	else
-	{
-		dlhttp.setHost(dlurl.host());
-		ubngetrequestheader dlrequest(dlurl.host(), realupath);
-		dlhttp.request(dlrequest, 0, &dloutfile);
-	}
 	dlewait.exec();
-	if (!isftp)
-	{
-		QHttpResponseHeader dlresponse(dlhttp.lastResponse());
-		int dlrstatus = dlresponse.statusCode();
-		if (dlrstatus >= 300 && dlrstatus < 400 && dlresponse.hasKey("Location"))
-		{
-			dloutfile.close();
-			rmFile(dloutfile);
-			downloadfile(dlresponse.value("Location"), targetfile);
-		}
-	}
-	if (isftp)
-	{
-		dlftp.close();
-	}
-	else
-	{
-		dlhttp.close();
-	}
+	dloutfile.write(reply->readAll());
 	dloutfile.close();
 	if (installType == tr("USB Drive"))
 	{
@@ -2572,26 +2513,16 @@ void tuxboot::cpprogressupdate64(qint64 dlbytes, qint64 maxbytes)
 QString tuxboot::downloadpagecontents(QString pageurl)
 {
 	QUrl pgurl(pageurl);
-	QHttp pghttp;
+	QNetworkAccessManager nam;
+	QNetworkRequest req(pgurl);
+	QNetworkReply *reply = nam.get(req);
 	QEventLoop pgwait;
-	connect(&pghttp, SIGNAL(done(bool)), &pgwait, SLOT(quit()));
-	pghttp.setHost(pgurl.host());
-	QString realpgupath = QString(pageurl).remove(0, pageurl.indexOf(QString("://%1").arg(pgurl.host())) + QString("://%1").arg(pgurl.host()).length());
-	ubngetrequestheader pgrequest(pgurl.host(), realpgupath);
-	pghttp.request(pgrequest);
+	connect(reply, SIGNAL(finished()), &pgwait, SLOT(quit()));
 	pgwait.exec();
-	QHttpResponseHeader pgresponse(pghttp.lastResponse());
-	int pgrstatus = pgresponse.statusCode();
-	if (pgrstatus >= 300 && pgrstatus < 400 && pgresponse.hasKey("Location"))
-	{
-		return downloadpagecontents(pgresponse.value("Location"));
-	}
-	else
-	{
-		return QString(pghttp.readAll());
-	}
+	return QString(reply->readAll());
 }
 
+/*
 QStringList tuxboot::lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
 {
 	QUrl ldfDirUrl(ldfDirStringUrl);
@@ -2610,11 +2541,12 @@ QStringList tuxboot::lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int
 	ldfFtp.close();
 	return nDirListStorL.nDirFileListSL;
 }
+*/
 
 QStringList tuxboot::lstHttpDirFiles(QString ldfDirStringUrl)
 {
 	QStringList relativefilelinksL;
-	QStringList relativelinksL = downloadpagecontents(ldfDirStringUrl).replace(">", ">\n").replace("<", "\n<").split("\n").filter(QRegExp("<a href=\"(?!\\?)\\S{1,}\">", Qt::CaseInsensitive)).replaceInStrings(QRegExp("<a href=\"", Qt::CaseInsensitive), "").replaceInStrings("\">", "");
+	QStringList relativelinksL = downloadpagecontents(ldfDirStringUrl).replace(">", ">\n").replace("<", "\n<").split("\n").filter(QRegularExpression("<a href=\"(?!\\?)\\S{1,}\">", QRegularExpression::CaseInsensitiveOption)).replaceInStrings(QRegularExpression("<a href=\"", QRegularExpression::CaseInsensitiveOption), "").replaceInStrings("\">", "");
 	for (int i = 0; i < relativelinksL.size(); ++i)
 	{
 		if (!relativelinksL.at(i).endsWith('/'))
@@ -2623,33 +2555,26 @@ QStringList tuxboot::lstHttpDirFiles(QString ldfDirStringUrl)
 	return relativefilelinksL;
 }
 
-QStringList tuxboot::lstNetDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize)
+QStringList tuxboot::lstNetDirFiles(QString ldfDirStringUrl)
 {
 	if (!ldfDirStringUrl.endsWith('/'))
 		ldfDirStringUrl += '/';
-	if (ldfDirStringUrl.startsWith("ftp"))
-	{
-		return lstFtpDirFiles(ldfDirStringUrl, ldfMinSize, ldfMaxSize);
-	}
-	else
-	{
-		return lstHttpDirFiles(ldfDirStringUrl);
-	}
+	return lstHttpDirFiles(ldfDirStringUrl);
 }
 
-QPair<QString, int> tuxboot::weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
+QPair<QString, int> tuxboot::weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegularExpression> ldfFileMatchExp)
 {
 	if (!ldfDirStringUrl.endsWith('/'))
 		ldfDirStringUrl += '/';
 	pdesc1->setText(tr("Searching in <a href=\"%1\">%1</a>").arg(ldfDirStringUrl));
-	QPair<QString, int> relativeFileUrl = filterBestMatch(lstNetDirFiles(ldfDirStringUrl, ldfMinSize, ldfMaxSize), ldfFileMatchExp);
+	QPair<QString, int> relativeFileUrl = filterBestMatch(lstNetDirFiles(ldfDirStringUrl), ldfFileMatchExp);
 	if (relativeFileUrl.first.startsWith('/'))
 		ldfDirStringUrl = ldfDirStringUrl.left(ldfDirStringUrl.indexOf('/', 8));
 	pdesc2->setText(tr("%1/%2 matches in <a href=\"%3\">%3</a>").arg(relativeFileUrl.second).arg(ldfFileMatchExp.size()).arg(ldfDirStringUrl));
 	return qMakePair(ldfDirStringUrl+relativeFileUrl.first, relativeFileUrl.second);
 }
 
-QString tuxboot::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp)
+QString tuxboot::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegularExpression> ldfFileMatchExp)
 {
 	QPair<QString, int> curRemoteFileUrlSP;
 	int hRegxMatch = 0;
@@ -2668,7 +2593,7 @@ QString tuxboot::fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSiz
 	return hRegxMatchString;
 }
 
-QPair<QString, int> tuxboot::filterBestMatch(QStringList ufStringList, QList<QRegExp> filterExpList)
+QPair<QString, int> tuxboot::filterBestMatch(QStringList ufStringList, QList<QRegularExpression> filterExpList)
 {
 	QString hRegxMatchString, hRegxMatchStringEnd;
 	int hRegxMatch = 0;
@@ -2897,11 +2822,11 @@ int tuxboot::letterToNumber(QChar lettertoconvert)
 {
 	if (lettertoconvert.isLower())
 	{
-		return static_cast<int>(lettertoconvert.toAscii() - 'a');
+		return static_cast<int>(lettertoconvert.toLatin1() - 'a');
 	}
 	if (lettertoconvert.isUpper())
 	{
-		return static_cast<int>(lettertoconvert.toAscii() - 'A');
+		return static_cast<int>(lettertoconvert.toLatin1() - 'A');
 	}
 	else
 	{
@@ -2989,7 +2914,7 @@ void tuxboot::configsysEdit()
 	"[grub]\n"
 	"device=ubnldr.exe\n"
 	"[windows]\n%1").arg(configsysOut.readAll());
-	confignwOut << configsysText << endl;
+	confignwOut << configsysText << Qt::endl;
 	if (!QFile::copy(QString("%1confignw.txt").arg(targetPath), QDir::toNativeSeparators(QString("%1config.sys").arg(targetDrive))))
 	{
 		rmFile(configsysFile);
@@ -3010,12 +2935,12 @@ void tuxboot::bootiniEdit()
 	QTextStream bootiniOut(&bootiniFile);
 	QStringList bootiniCurTextL;
 	bool btimustreplacetimeout = true;
-	QRegExp btichkistimeout("\\s{0,}timeout.{0,}", Qt::CaseInsensitive);
+	QRegularExpression btichkistimeout("\\s{0,}timeout.{0,}", QRegularExpression::CaseInsensitiveOption);
 	QString bootiniCurLine;
 	while (!bootiniOut.atEnd())
 	{
 		bootiniCurLine = bootiniOut.readLine();
-		if (btimustreplacetimeout && btichkistimeout.exactMatch(bootiniCurLine))
+		if (btimustreplacetimeout && btichkistimeout.match(bootiniCurLine).hasMatch())
 		{
 			bootiniCurTextL.append("timeout=15");
 			btimustreplacetimeout = false;
@@ -3027,7 +2952,7 @@ void tuxboot::bootiniEdit()
 	}
 	QString bootiniCurText = bootiniCurTextL.join("\n");
 	QString bootiniText = QString("%1\n%2=\"tuxboot\"").arg(bootiniCurText).arg(QDir::toNativeSeparators(QString("%1ubnldr.mbr").arg(targetDrive)));
-	bootnwOut << bootiniText << endl;
+	bootnwOut << bootiniText << Qt::endl;
 	if (!QFile::copy(QString("%1bootnw.txt").arg(targetPath), QDir::toNativeSeparators(QString("%1boot.ini").arg(targetDrive))))
 	{
 		rmFile(bootiniFile);
@@ -3044,7 +2969,7 @@ void tuxboot::vistabcdEdit()
 	QFile vbcdEditF1(QString("%1vbcdedit.bat").arg(targetPath));
 	vbcdEditF1.open(QIODevice::ReadWrite | QIODevice::Text);
 	QTextStream vbcdEditS1(&vbcdEditF1);
-	vbcdEditS1 << QString("bcdedit /create /d \"tuxboot\" /application bootsector > %1tmpbcdid").arg(targetPath) << endl;
+	vbcdEditS1 << QString("bcdedit /create /d \"tuxboot\" /application bootsector > %1tmpbcdid").arg(targetPath) << Qt::endl;
 	vbcdEditF1.close();
 	if (!warch64)
 		callexternapp(QString("%1vbcdedit.bat").arg(targetPath), "");
@@ -3080,7 +3005,7 @@ void tuxboot::vistabcdEdit()
 	"bcdedit /set {%1} path \\ubnldr.mbr\n"
 	"bcdedit /set {%1} device partition=%2\n"
 	"bcdedit /displayorder {%1} /addlast\n"
-	"bcdedit /timeout 30").arg(vbcdIdTL).arg(targetDev) << endl;
+	"bcdedit /timeout 30").arg(vbcdIdTL).arg(targetDev) << Qt::endl;
 	vbcdEditF2.close();
 	if (warch64)
 	{
@@ -3093,7 +3018,7 @@ void tuxboot::vistabcdEdit()
 	QFile vbcdundoF(QString("%1vbcdundo.bat").arg(targetPath));
 	vbcdundoF.open(QIODevice::ReadWrite | QIODevice::Text);
 	QTextStream vbcdundoS(&vbcdundoF);
-	vbcdundoS << QString("bcdedit /delete {%1}").arg(vbcdIdTL) << endl;
+	vbcdundoS << QString("bcdedit /delete {%1}").arg(vbcdIdTL) << Qt::endl;
 	vbcdundoF.close();
 }
 
@@ -3212,7 +3137,7 @@ void tuxboot::runinst()
 		installDir = ginstallDir;
 		targetDrive = QString("%1/").arg(locatemountpoint(targetDev));
 	}
-	rawtargetDev = QString(targetDev).remove(QRegExp("\\d$"));
+	rawtargetDev = QString(targetDev).remove(QRegularExpression("\\d$"));
 	#endif
 	devluid = getdevluid(targetDev);
 	kernelLine = "kernel";
@@ -3368,14 +3293,14 @@ void tuxboot::writegrub2cfg()
 	QTextStream bkmenulstout(&bkmenulst);
 	menulst.open(QIODevice::WriteOnly | QIODevice::Text);
 	QTextStream menulstout(&menulst);
-	QRegExp mlstchkistimeout("\\s{0,}set\\s{1,}timeout=\\d{1,}.{0,}", Qt::CaseInsensitive);
+	QRegularExpression mlstchkistimeout("\\s{0,}set\\s{1,}timeout=\\d{1,}.{0,}", QRegularExpression::CaseInsensitiveOption);
 	QStringList ecurmenulstTextL;
 	bool mlstmustreplacetimeout = true;
 	QString menulstCurLine;
 	while (!bkmenulstout.atEnd())
 	{
 		menulstCurLine = bkmenulstout.readLine();
-		if (mlstmustreplacetimeout && mlstchkistimeout.exactMatch(menulstCurLine))
+		if (mlstmustreplacetimeout && mlstchkistimeout.match(menulstCurLine).hasMatch())
 		{
 			ecurmenulstTextL.append("set timeout=15");
 			mlstmustreplacetimeout = false;
@@ -3398,21 +3323,20 @@ void tuxboot::writegrub2cfg()
 	).arg(kernelLine.replace("kernel", "linux")).arg(kernelParam).arg(kernelLoc).arg(kernelOpts).arg(initrdLine).arg(initrdLoc).arg(initrdOpts)
 	.arg(getGrub2Notation(targetDev)).arg(ecurmenulstText)
 	;
-	if (!extraoptionsPL.first.first.isEmpty())
-	{
-		for (int i = 0; i < extraoptionsPL.first.first.size(); ++i)
-		{
-			menulstxt.append(QString("\nmenuentry \"%1\" {\n"
-			"\tset root=%5\n"
-			"\tlinux %2 %4\n"
-			"\tinitrd %3\n"
-			"}\n").arg(QString(extraoptionsPL.second.first.at(i)).remove("^")).arg(extraoptionsPL.first.first.at(i)).arg(extraoptionsPL.first.second.at(i)).arg(extraoptionsPL.second.second.at(i))
-			.arg(getGrubNotation(targetDev))
-			);
-		}
-	}
-	menulstout << menulstxt << endl;
-	menulst.close();
+	    if (!extraoptionsPL.first.first.isEmpty())
+	    {
+	        for (int i = 0; i < extraoptionsPL.first.first.size(); ++i)
+	        {
+	            menulstxt.append(QString("\nmenuentry \"%1\" {\n"
+	            "\tset root=%5\n"
+	            "\tlinux %2 %4\n"
+	            "\tinitrd %3\n"
+	            "}\n").arg(QString(extraoptionsPL.second.first.at(i)).remove("^")).arg(extraoptionsPL.first.first.at(i)).arg(extraoptionsPL.first.second.at(i)).arg(extraoptionsPL.second.second.at(i))
+	            .arg(getGrubNotation(targetDev))
+	            );
+	        }
+	    }
+	    menulstout << menulstxt << Qt::endl;	menulst.close();
 }
 
 #endif
@@ -3475,8 +3399,8 @@ void tuxboot::runinsthdd()
 	menulst.open(QIODevice::WriteOnly | QIODevice::Text);
 	QTextStream menulstout(&menulst);
 	#ifdef Q_OS_UNIX
-	QRegExp mlstchkistimeout("\\s{0,}timeout\\s{1,}\\d{1,}.{0,}", Qt::CaseInsensitive);
-	QRegExp mlstchkishiddenmenu("\\s{0,}hiddenmenu.{0,}", Qt::CaseInsensitive);
+	QRegularExpression mlstchkistimeout("\\s{0,}timeout\\s{1,}\\d{1,}.{0,}", QRegularExpression::CaseInsensitiveOption);
+	QRegularExpression mlstchkishiddenmenu("\\s{0,}hiddenmenu.{0,}", QRegularExpression::CaseInsensitiveOption);
 	QStringList ecurmenulstTextL;
 	bool mlstmustreplacetimeout = true;
 	bool mlstmustreplacehiddenmenu = true;
@@ -3484,12 +3408,13 @@ void tuxboot::runinsthdd()
 	while (!bkmenulstout.atEnd())
 	{
 		menulstCurLine = bkmenulstout.readLine();
-		if (mlstmustreplacehiddenmenu && mlstchkishiddenmenu.exactMatch(menulstCurLine))
+		QRegularExpressionMatch mlstchkishiddenmenu_match = mlstchkishiddenmenu.match(menulstCurLine);
+		if (mlstmustreplacehiddenmenu && mlstchkishiddenmenu_match.hasMatch())
 		{
 			ecurmenulstTextL.append("#hiddenmenu");
 			mlstmustreplacehiddenmenu = false;
 		}
-		else if (mlstmustreplacetimeout && mlstchkistimeout.exactMatch(menulstCurLine))
+		else if (mlstmustreplacetimeout && mlstchkistimeout.match(menulstCurLine).hasMatch())
 		{
 			ecurmenulstTextL.append("timeout\t\t15");
 			mlstmustreplacetimeout = false;
@@ -3547,7 +3472,7 @@ void tuxboot::runinsthdd()
 			);
 		}
 	}
-	menulstout << menulstxt << endl;
+	menulstout << menulstxt << Qt::endl;
 	menulst.close();
 	#ifdef Q_OS_WIN32
 	QSettings install("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\tuxboot", QSettings::NativeFormat);
@@ -3556,23 +3481,16 @@ void tuxboot::runinsthdd()
 	install.setValue("UninstallString", QDir::toNativeSeparators(QString("%1unetbtin.exe").arg(targetDrive)));
 	//QSettings runonce("HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce", QSettings::NativeFormat);
 	//runonce.setValue("tuxboot Uninstaller", QDir::toNativeSeparators(QString("%1unetbtin.exe").arg(targetDrive)));
-	if (QSysInfo::WindowsVersion == QSysInfo::WV_32s || QSysInfo::WindowsVersion == QSysInfo::WV_95 || QSysInfo::WindowsVersion == QSysInfo::WV_98 || QSysInfo::WindowsVersion == QSysInfo::WV_Me)
+	if (QOperatingSystemVersion::current().type() == QOperatingSystemVersion::Windows)
 	{
-		configsysEdit();
-	}
-	else if (QSysInfo::WindowsVersion == QSysInfo::WV_NT || QSysInfo::WindowsVersion == QSysInfo::WV_2000 || QSysInfo::WindowsVersion == QSysInfo::WV_XP || QSysInfo::WindowsVersion == QSysInfo::WV_2003 )
-	{
-		bootiniEdit();
-	}
-	else if (QSysInfo::WindowsVersion == QSysInfo::WV_VISTA) //|| QSysInfo::WindowsVersion == QSysInfo::WV_WINDOWS7) // TODO when upgrading to latest Qt
-	{
-		vistabcdEdit();
-	}
-	else
-	{
-		configsysEdit();
-		bootiniEdit();
-		vistabcdEdit();
+		if (QOperatingSystemVersion::current().majorVersion() < 6) // Before Vista
+		{
+			bootiniEdit();
+		}
+		else // Vista and newer
+		{
+			vistabcdEdit();
+		}
 	}
 	#endif
 	#ifdef Q_OS_UNIX
@@ -3620,7 +3538,7 @@ void tuxboot::mvFile(const QString &fn, const QString &outfn)
 #endif
 }
 
-void tuxboot::replaceTextInFile(QString repfilepath, QRegExp replaceme, QString replacewith)
+void tuxboot::replaceTextInFile(QString repfilepath, QRegularExpression replaceme, QString replacewith)
 {
 	QFile repfileF(repfilepath);
 	randtmpfile nrepfileF(QFileInfo(repfilepath).canonicalPath(), "cfg");
@@ -3642,7 +3560,7 @@ void tuxboot::replaceTextInFile(QString repfilepath, QRegExp replaceme, QString 
 
 QString tuxboot::fixkernelbootoptions(const QString &cfgfileCL)
 {
-	return QString(cfgfileCL).replace("rootfstype=iso9660", "rootfstype=auto").replace(QRegExp("root=\\S{0,}CDLABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace(QRegExp("root=\\S{0,}LABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace("theme:sabayon", "theme:sabayon cdroot_type=vfat").trimmed();
+	return QString(cfgfileCL).replace("rootfstype=iso9660", "rootfstype=auto").replace(QRegularExpression("root=\\S{0,}CDLABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace(QRegularExpression("root=\\S{0,}LABEL=\\S{0,}"), QString("root=%1").arg(devluid)).replace("theme:sabayon", "theme:sabayon cdroot_type=vfat").trimmed();
 }
 
 void tuxboot::runinstusb()
@@ -3679,7 +3597,7 @@ void tuxboot::runinstusb()
 		isext2 = false;
 		if (!volidcommand.isEmpty())
 		{
-			if (callexternapp(volidcommand, QString("-t %2").arg(targetDev)).contains(QRegExp("(ext2|ext3|ext4)")))
+			if (callexternapp(volidcommand, QString("-t %2").arg(targetDev)).contains(QRegularExpression("(ext2|ext3|ext4)")))
 				isext2 = true;
 		}
 		else
@@ -3687,7 +3605,7 @@ void tuxboot::runinstusb()
 			QString tstrblk = callexternapp(blkidcommand, QString("-s TYPE %2").arg(targetDev));
 			if (tstrblk.contains('='))
 			{
-				if (tstrblk.contains(QRegExp("(ext2|ext3|ext4)")))
+				if (tstrblk.contains(QRegularExpression("(ext2|ext3|ext4)")))
 					isext2 = true;
 			}
 		}
@@ -3755,7 +3673,7 @@ void tuxboot::runinstusb()
 			"append %6%3 %4\n").arg(extraoptionsPL.second.first.at(i)).arg(extraoptionsPL.first.first.at(i)).arg(extraoptionsPL.first.second.at(i)).arg(extraoptionsPL.second.second.at(i)).arg(QString("ubnentry%1").arg(i)).arg(slinitrdLine));
 		}
 	}
-	syslinuxcfgout << syslinuxcfgtxt << endl;
+	syslinuxcfgout << syslinuxcfgtxt << Qt::endl;
 	syslinuxcfg.close();
 	}
 	else

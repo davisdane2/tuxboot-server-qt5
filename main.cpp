@@ -99,23 +99,22 @@ void ubnUninst()
 	uninstvar = chkinstL.value("Location");
 	QString uninstPath = uninstvar.value<QString>();
 	QString uninstsubDir = QDir::toNativeSeparators(QString("%1unetbtin/").arg(uninstPath));
-	if (QSysInfo::WindowsVersion == QSysInfo::WV_32s || QSysInfo::WindowsVersion == QSysInfo::WV_95 || QSysInfo::WindowsVersion == QSysInfo::WV_98 || QSysInfo::WindowsVersion == QSysInfo::WV_Me)
+	if (QOperatingSystemVersion::current().type() == QOperatingSystemVersion::Windows)
 	{
-		configsysUndo(uninstPath);
-	}
-	else if (QSysInfo::WindowsVersion == QSysInfo::WV_NT || QSysInfo::WindowsVersion == QSysInfo::WV_2000 || QSysInfo::WindowsVersion == QSysInfo::WV_XP || QSysInfo::WindowsVersion == QSysInfo::WV_2003 )
-	{
-		bootiniUndo(uninstPath);
-	}
-	else if (QSysInfo::WindowsVersion == QSysInfo::WV_VISTA)
-	{
-		vistabcdUndo(uninstPath);
-	}
-	else
-	{
-		configsysUndo(uninstPath);
-		bootiniUndo(uninstPath);
-		vistabcdUndo(uninstPath);
+		if (QOperatingSystemVersion::current().majorVersion() == 5) // 2000, XP, 2003
+		{
+			bootiniUndo(uninstPath);
+		}
+		else if (QOperatingSystemVersion::current().majorVersion() == 6 && QOperatingSystemVersion::current().minorVersion() == 0) // Vista
+		{
+			vistabcdUndo(uninstPath);
+		}
+		else // for other old versions, and for newer versions for now
+		{
+			configsysUndo(uninstPath);
+			bootiniUndo(uninstPath);
+			vistabcdUndo(uninstPath);
+		}
 	}
 	#endif
 	if (QFile::exists(QString("%1ubnfilel.txt").arg(uninstsubDir)))
@@ -167,7 +166,7 @@ void ubnUninst()
 QString checkforgraphicalsu(QString graphicalsu)
 {
 	QProcess whereiscommand;
-	whereiscommand.start(QString("which %1").arg(graphicalsu));
+	whereiscommand.start("which", QStringList() << graphicalsu);
 	whereiscommand.waitForFinished(-1);
 	QString commandbinpath = QString(whereiscommand.readAll()).trimmed();
 	if (!commandbinpath.isEmpty() && QFile::exists(commandbinpath)){
@@ -179,7 +178,7 @@ QString checkforgraphicalsu(QString graphicalsu)
 
 int main(int argc, char **argv)
 {
-	QApplication app(argc, argv, true);
+	QApplication app(argc, argv);
 	QTranslator custranldr;
 	QTranslator translator;
 	QString tnapplang;
@@ -291,7 +290,7 @@ int main(int argc, char **argv)
 	if (!disabledrootcheck)
 	{
 		QProcess whoamip;
-		whoamip.start("whoami");
+whoamip.start("whoami");
 		whoamip.waitForFinished();
 		if (QString(whoamip.readAll()).remove("\r").remove("\n") != "root")
 		{
@@ -317,31 +316,31 @@ int main(int argc, char **argv)
                                 //note: disable -k option for bug with ubuntu 10.10.; get HOME before su to avoid HOME path changed
                                 //QString suOption = "-k";
                                 //QProcess::startDetached(QString("%1 %2 %3 %4").arg(gksudolocation).arg(suOption).arg(app.applicationFilePath()).arg(argsconc));
-                                QProcess::startDetached(QString("%1 %2 %3").arg(gksudolocation).arg(app.applicationFilePath()).arg(argsconc));
+                                QProcess::startDetached(gksudolocation, QStringList() << app.applicationFilePath() << argsconc);
 				return 0;
 			}
 			QString gksulocation = checkforgraphicalsu("gksu");
 			if (gksulocation != "REQCNOTFOUND")
 			{
-                                QProcess::startDetached(QString("%1 %2 %3").arg(gksulocation).arg(app.applicationFilePath()).arg(argsconc));
+                                QProcess::startDetached(gksulocation, QStringList() << app.applicationFilePath() << argsconc);
 				return 0;
 			}
 			QString kdesulocation = checkforgraphicalsu("kdesu");
 			if (kdesulocation != "REQCNOTFOUND")
 			{
-				QProcess::startDetached(QString("%1 %2 %3").arg(kdesulocation).arg(app.applicationFilePath()).arg(argsconc));
+				QProcess::startDetached(kdesulocation, QStringList() << app.applicationFilePath() << argsconc);
 				return 0;
 			}
 			QString gnomesulocation = checkforgraphicalsu("gnomesu");
 			if (gnomesulocation != "REQCNOTFOUND")
 			{
-				QProcess::startDetached(QString("%1 %2 %3").arg(gnomesulocation).arg(app.applicationFilePath()).arg(argsconc));
+				QProcess::startDetached(gnomesulocation, QStringList() << app.applicationFilePath() << argsconc);
 				return 0;
 			}
 			QString kdesudolocation = checkforgraphicalsu("kdesudo");
 			if (kdesudolocation != "REQCNOTFOUND")
 			{
-				QProcess::startDetached(QString("%1 %2 %3").arg(kdesudolocation).arg(app.applicationFilePath()).arg(argsconc));
+				QProcess::startDetached(kdesudolocation, QStringList() << app.applicationFilePath() << argsconc);
 				return 0;
 			}
 			QMessageBox rootmsgb;

@@ -1,10 +1,18 @@
-tuxboot (0.7ubuntu1) UNRELEASED; urgency=medium
+tuxboot (0.8debian1) quantal; urgency=low
 
+  * fix sore issue
+  * fix debug message
+
+ -- Thomas Tsai <thomas@nchc.org.tw>  Mon, 01 Dec 2014 17:53:38 +0800
+
+tuxboot (0.7ubuntu1) quantal; urgency=medium
+
+  [ Ceasar Sun ]
   * update for makeboot process in Linux
   * fix ext2-4 bootable issue
   * add to create bootable flash with partition in NTFS, Btrfs, XFS
 
- -- Ceasar Sun <ceasar.sun@gmail.com>  Tue, 24 Jun 2014 11:37:47 +0800
+ -- Thomas Tsai <thomas@nchc.org.tw>  Mon, 01 Dec 2014 17:52:56 +0800
 
 tuxboot (0.6ubuntu1) quantal; urgency=low
 

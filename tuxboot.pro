@@ -15,9 +15,8 @@ SOURCES += main.cpp \
     tuxboot.cpp \
     distrolst.cpp \
     distrover.cpp
-QT += core \
-    gui \
-    network
+QT      -= gui
+QT      += widgets network
 TRANSLATIONS += i18n/tuxboot.ts \
     i18n/tuxboot_am.ts \
     i18n/tuxboot_ar.ts \

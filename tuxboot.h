@@ -11,8 +11,26 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 #define tuxboot_H
 
 #include <QtCore>
-#include <QtGui>
-#include <QtNetwork>
+#include <QApplication>
+#include <QWidget>
+#include <QMessageBox>
+#include <QTranslator>
+#include <QLocale>
+#include <QDir>
+#include <QFile>
+#include <QFileInfo>
+#include <QFileInfoList>
+#include <QProcess>
+#include <QSettings>
+#include <QStringList>
+#include <QTextStream>
+#include <QProgressDialog>
+#include <QNetworkAccessManager>
+#include <QNetworkRequest>
+#include <QNetworkReply>
+#include <QUrl>
+#include <QEventLoop>
+#include <QRegularExpression>
 #include <time.h>
 #include <QFile>
 //#include <QtDebug>
@@ -73,12 +91,6 @@ signals:
 	void finished();
 };
 
-class ubngetrequestheader : public QHttpRequestHeader
-{
-public:
-	ubngetrequestheader(QString urhost, QString urpath);
-};
-
 class randtmpfile : public QFile
 {
 public:
@@ -97,8 +109,11 @@ public:
 	bool searchsymlinks;
 
 public slots:
-	void sAppendSelfUrlInfoList(QUrlInfo curDirUrl);
+	//void sAppendSelfUrlInfoList(QUrlInfo curDirUrl);
 };
+
+#include <QFileDialog>
+#include <QRandomGenerator>
 
 class tuxboot : public QWidget, private Ui::tuxbootui
 {
@@ -165,9 +180,9 @@ public:
 	QString extractcfg(QString archivefile, QStringList archivefileconts);
 	QPair<QPair<QStringList, QStringList>, QPair<QStringList, QStringList> > extractcfgL(QString archivefile, QStringList archivefileconts);
 	QString getfullarchivepath(QString relativefilepath, QStringList archivefile);
-	QString filteroutlist(QString listofdata, QList<QRegExp> listofmatches);
-	QString filteroutlist(QStringList listofdata, QList<QRegExp> listofmatches);
-	QStringList filteroutlistL(QStringList listofdata, QList<QRegExp> listofmatches);
+	QString filteroutlist(QString listofdata, QList<QRegularExpression> listofmatches);
+	QString filteroutlist(QStringList listofdata, QList<QRegularExpression> listofmatches);
+	QStringList filteroutlistL(QStringList listofdata, QList<QRegularExpression> listofmatches);
 	void extractiso(QString isofile, QString exoutputdir);
 	void extractiso_krd10(QString isofile, QString exoutputdir);
 	void copyfilegui(QString src, QString dst);
@@ -188,12 +203,11 @@ public:
 	void downloadfile(QString fileurl, QString targetfile);
 	void checkisofile(QString md5url, QString targetisofile, QString isoname);
 	QString downloadpagecontents(QString pageurl);
-	QStringList lstFtpDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize);
 	QStringList lstHttpDirFiles(QString ldfDirStringUrl);
-	QStringList lstNetDirFiles(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize);
-	QPair<QString, int> weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp);
-	QString fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegExp> ldfFileMatchExp);
-	QPair<QString, int> filterBestMatch(QStringList ufStringList, QList<QRegExp> filterExpList);
+	QStringList lstNetDirFiles(QString ldfDirStringUrl);
+	QPair<QString, int> weightedFilterNetDir(QString ldfDirStringUrl, int ldfMinSize, int ldfMaxSize, QList<QRegularExpression> ldfFileMatchExp);
+	QString fileFilterNetDir(QStringList ldfDirStringUrlList, int ldfMinSize, int ldfMaxSize, QList<QRegularExpression> ldfFileMatchExp);
+	QPair<QString, int> filterBestMatch(QStringList ufStringList, QList<QRegularExpression> filterExpList);
 	void sysreboot();
 	static QString callexternapp(QString xexecFile, QString xexecParm);
 	QString getdevluid(QString voldrive);
@@ -203,7 +217,7 @@ public:
 	QStringList listcurdrives();
 	QStringList listsanedrives();
 	QStringList listalldrives();
-	void replaceTextInFile(QString repfilepath, QRegExp replaceme, QString replacewith);
+	void replaceTextInFile(QString repfilepath, QRegularExpression replaceme, QString replacewith);
 	QString fixkernelbootoptions(const QString &cfgfileCL);
 	#ifdef Q_OS_UNIX
 	QString locatecommand(QString commandtolocate, QString reqforinstallmode, QString packagename);
