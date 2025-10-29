@@ -5,3 +5,7 @@ ui_tuxboot.h
 Makefile
 Makefile.Debug
 Makefile.Release
+
+.gemini/
+gha-creds-*.json
+/.dane/
